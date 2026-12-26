@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:40:33.932Z",
+ "updatedAt": "2026-12-26T21:50:10.484Z",
  "groups": [
   {
    "id": "20th-century",
@@ -2475,9 +2475,25 @@
    ],
    "legacyId": "u52",
    "publisher": "countdownjapan.jp",
-   "attachments": [],
-   "summary": "中島健人のライブ・舞台情報。「COUNTDOWN JAPAN 26/27」について。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "チケット",
+     "url": "https://countdownjapan.jp/2627/ticket/resale/applyticket/",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://countdownjapan.jp/2627/ticket/resale/exhibitticket/",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://countdownjapan.jp/2627/ticket/archive/",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "国内最大の年越しフェス、12月26日・27日・29日・30日・31日、幕張メッセにて開催！",
+   "summaryKind": "page"
   },
   {
    "id": "u-bd3859c679849fb9",
@@ -6402,8 +6418,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2026-12-26T17:40:33.932Z",
-  "lastAttemptAt": "2026-12-26T17:40:33.932Z",
+  "lastFetchAt": "2026-12-26T21:50:10.484Z",
+  "lastAttemptAt": "2026-12-26T21:50:10.484Z",
   "sources": [
    {
     "name": "starto.jp news list",
@@ -6412,9 +6428,8 @@
    },
    {
     "name": "famikura-store",
-    "ok": false,
-    "items": 0,
-    "error": "zero items parsed (previously 10)"
+    "ok": true,
+    "items": 10
    },
    {
     "name": "corporate.starto.jp",
