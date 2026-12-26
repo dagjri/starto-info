@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T09:31:13.047Z",
+ "updatedAt": "2026-12-26T15:56:56.146Z",
  "groups": [
   {
    "id": "20th-century",
@@ -732,6 +732,17 @@
     "travis-japan:吉澤閑也",
     "travis-japan:松倉海斗",
     "travis-japan"
+   ]
+  },
+  {
+   "id": "u-aHR0cHM6Ly9zdGFy",
+   "date": "2026-12-26",
+   "category": "info",
+   "title": "弊社契約タレント 加藤シゲアキ（NEWS）活動再開に関するご報告",
+   "url": "https://starto.jp/s/p/news/detail/101158?page=0&artist=",
+   "targetIds": [
+    "news:加藤シゲアキ",
+    "news"
    ]
   },
   {
@@ -6124,5 +6135,26 @@
    "label": "ジュニア Official Website",
    "url": "https://jr-official.starto.jp/"
   }
- ]
+ ],
+ "meta": {
+  "lastFetchAt": "2026-12-26T15:56:56.146Z",
+  "lastAttemptAt": "2026-12-26T15:56:56.146Z",
+  "sources": [
+   {
+    "name": "starto.jp news list",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "name": "famikura-store",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "name": "corporate.starto.jp",
+    "ok": true,
+    "items": 4
+   }
+  ]
+ }
 }
