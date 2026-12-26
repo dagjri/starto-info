@@ -223,21 +223,46 @@ async function fetchSource(source) {
 async function main() {
   const data = JSON.parse(await readFile(dataPath, "utf8"));
   const before = JSON.stringify({ u: data.updates, s: data.schedules });
+  const prevMeta = data.meta || {};
+  const prevStatus = JSON.stringify(
+    (prevMeta.sources || []).map((s) => [s.name, s.ok])
+  );
 
   const fetched = [];
   let okSources = 0;
+  const sourceStatus = [];
   for (const source of SOURCES) {
     try {
       const items = await fetchSource(source);
       okSources++;
+      sourceStatus.push({ name: source.name, ok: true, items: items.length });
       console.log(source.name + ": " + items.length + " dated items");
       fetched.push(...items);
     } catch (err) {
+      sourceStatus.push({ name: source.name, ok: false });
       console.error(source.name + " failed, keeping existing data: " + err.message);
     }
   }
+  const nowIso = new Date().toISOString();
+  const statusChanged =
+    JSON.stringify(sourceStatus.map((s) => [s.name, s.ok])) !== prevStatus;
+  // Record fetch status in meta, but only write data.json when items
+  // changed or the success/failure status changed. Writing on every run
+  // just to bump timestamps would create a commit every 6 hours.
+  // So meta.lastFetchAt means "last fetch that was recorded", and
+  // data.updatedAt means "last time items changed".
+  data.meta = {
+    lastFetchAt: okSources > 0 ? nowIso : prevMeta.lastFetchAt || null,
+    lastAttemptAt: nowIso,
+    sources: sourceStatus,
+  };
   if (okSources === 0) {
-    console.log("All sources failed. data.json left unchanged.");
+    if (statusChanged) {
+      await writeFile(dataPath, JSON.stringify(data, null, 1) + "\n", "utf8");
+      console.log("All sources failed. Failure status recorded, items preserved.");
+    } else {
+      console.log("All sources failed. data.json left unchanged.");
+    }
     return;
   }
 
@@ -275,19 +300,25 @@ async function main() {
     a.date === b.date ? String(a.id).localeCompare(String(b.id)) : a.date < b.date ? 1 : -1
   );
   data.updates = data.updates.slice(0, 300);
-  const cutoff = new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10);
+  // Keep past schedules as history for about 6 months, capped in total.
+  const cutoff = new Date(Date.now() - 180 * 86400000).toISOString().slice(0, 10);
   data.schedules = data.schedules
     .filter((s) => s.date >= cutoff)
-    .sort((a, b) => (a.date < b.date ? -1 : 1));
+    .sort((a, b) => (a.date < b.date ? -1 : 1))
+    .slice(-300);
 
   const after = JSON.stringify({ u: data.updates, s: data.schedules });
-  if (after === before) {
+  if (after === before && !statusChanged) {
     console.log("No changes. data.json left unchanged.");
     return;
   }
-  data.updatedAt = new Date().toISOString();
+  if (after !== before) data.updatedAt = nowIso;
   await writeFile(dataPath, JSON.stringify(data, null, 1) + "\n", "utf8");
-  console.log("Added " + added + " new items. data.json updated.");
+  console.log(
+    after !== before
+      ? "Added " + added + " new items. data.json updated."
+      : "Fetch status changed. data.json meta updated."
+  );
 }
 
 main().catch((err) => {
