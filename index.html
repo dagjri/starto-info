@@ -31,52 +31,67 @@ html[data-theme="dark"]{
 html{-webkit-text-size-adjust:100%}
 body{
   font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
-  background:var(--bg);color:var(--ink);font-size:18px;line-height:1.7;
+  background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;
   padding-bottom:calc(64px + env(safe-area-inset-bottom));
 }
 a{color:inherit}
 button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 header{
   background:var(--bar);color:var(--bar-ink);
-  padding:calc(14px + env(safe-area-inset-top)) 16px 14px;
+  padding:calc(10px + env(safe-area-inset-top)) 16px 10px;
   display:flex;align-items:flex-start;gap:12px;
 }
 header .head-main{flex:1;min-width:0}
-header h1{font-size:24px;letter-spacing:.04em;line-height:1.3}
+header h1{font-size:21px;letter-spacing:.04em;line-height:1.3}
 header .sub{font-size:14px;color:#cccccc;margin-top:2px}
 .head-btns{display:flex;gap:8px}
 .head-btn{min-width:48px;min-height:48px;display:inline-flex;flex-direction:column;
   align-items:center;justify-content:center;gap:1px;color:var(--bar-ink);
   border:1px solid #555555;font-size:11px;font-weight:700}
 .head-btn svg{width:20px;height:20px}
-main{max-width:720px;margin:0 auto;padding:20px 18px 40px}
-section{margin-bottom:44px}
-h2{font-size:22px;margin-bottom:16px;padding-bottom:6px;border-bottom:3px solid var(--ink)}
+main{max-width:720px;margin:0 auto;padding:14px 16px 36px}
+section{margin-bottom:30px}
+h2{font-size:20px;margin-bottom:10px;padding-bottom:6px;border-bottom:3px solid var(--ink)}
 h3{font-size:16px;margin:20px 0 8px}
-.date-head{font-size:16px;font-weight:700;color:var(--muted);margin:28px 0 2px}
+.date-head{font-size:15px;font-weight:700;color:var(--muted);margin:18px 0 2px;white-space:nowrap}
 .card{background:var(--surface);padding:14px 16px;margin-bottom:10px}
-.item{display:block;text-decoration:none;padding:16px 0;border-bottom:1px solid var(--line)}
+.item{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
 .item:last-child{border-bottom:none}
-.item .meta{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);flex-wrap:wrap}
-.item .title{display:block;font-size:18px;font-weight:600;margin-top:4px;line-height:1.6}
+.item .meta{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.item .title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  overflow:hidden;font-size:16px;font-weight:600;margin-top:3px;line-height:1.5;
+  text-decoration:none}
+.summary{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  font-size:14px;color:var(--muted);line-height:1.55;margin-top:3px}
+.attachments{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px}
+.attachments .att-label{font-size:12px;font-weight:700;color:var(--muted)}
+.att-chip{display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:4px 10px;
+  border:1px solid var(--ink);background:var(--surface);font-size:13px;font-weight:600;
+  text-decoration:none}
+.att-chip svg{width:14px;height:14px;color:var(--muted);flex:none}
 .marker{display:inline-block;width:14px;height:14px;flex:none;background:var(--gray-marker);border:1px solid var(--line)}
 .marker.two{background:linear-gradient(90deg,var(--c1) 50%,var(--c2) 50%)}
 .cat{background:var(--chip);padding:1px 8px;font-size:13px;font-weight:700;color:var(--ink)}
 .new-badge{background:var(--ink);color:var(--on-ink);padding:1px 8px;font-size:12px;font-weight:700;letter-spacing:.06em}
 .read .title{color:var(--muted);font-weight:500}
 .countdown{display:inline-block;background:var(--ink);color:var(--on-ink);font-weight:700;
-  padding:2px 10px;font-size:15px;min-width:92px;text-align:center}
-.sched{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none}
+  padding:2px 8px;font-size:14px;min-width:92px;text-align:center;white-space:nowrap}
+.sched{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none}
 .sched:last-child{border-bottom:none}
 .sched .when{flex:none;width:92px;text-align:center}
-.sched .when .d{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.sched .when .d{display:block;font-size:13px;color:var(--muted);margin-top:4px;white-space:nowrap}
 .sched .meta{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted);flex-wrap:wrap}
-.sched .title{display:block;font-weight:600}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.sched .title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  overflow:hidden;font-weight:600;font-size:16px;line-height:1.5;text-decoration:none}
+.sched .body{flex:1;min-width:0}
+.filters{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;margin-bottom:8px;
+  padding-bottom:2px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters button{flex:none}
 .filters button{background:var(--surface);border:1px solid var(--line);
-  min-height:44px;padding:8px 16px;font-size:15px;font-weight:600}
+  min-height:44px;padding:8px 14px;font-size:14px;font-weight:600}
 .filters button.on{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
-.prompt{background:var(--surface);padding:18px 16px;margin-bottom:32px}
+.prompt{background:var(--surface);padding:14px 16px;margin-bottom:20px}
 .prompt p{margin-bottom:12px}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--on-ink);
   min-height:48px;padding:10px 20px;font-weight:700;text-decoration:none;font-size:16px}
@@ -87,7 +102,7 @@ h3{font-size:16px;margin:20px 0 8px}
 .clear-btn{min-height:52px;padding:8px 16px;border:2px solid var(--ink);background:var(--surface);font-weight:700;font-size:16px;flex:none}
 .search,.select{width:100%;min-height:52px;font-size:17px;padding:12px 14px;
   border:2px solid var(--ink);background:var(--surface);color:var(--ink);border-radius:0}
-.row{display:flex;align-items:center;gap:8px;min-height:60px;padding:10px 0;border-bottom:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:8px;min-height:54px;padding:8px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border-bottom:none}
 .row .name{flex:1;font-weight:600;text-align:left;min-height:44px;display:flex;align-items:center;gap:10px;min-width:0}
 .row .name .sub{font-size:13px;color:var(--muted);font-weight:500}
@@ -119,7 +134,7 @@ nav.tabs{
   border-top:1px solid var(--line);display:flex;
   padding-bottom:env(safe-area-inset-bottom);z-index:10;
 }
-nav.tabs button{flex:1;min-height:60px;display:flex;flex-direction:column;align-items:center;
+nav.tabs button{flex:1;min-height:56px;display:flex;flex-direction:column;align-items:center;
   justify-content:center;gap:2px;font-size:14px;font-weight:700;color:var(--muted);position:relative}
 nav.tabs button svg{width:24px;height:24px}
 nav.tabs button.on{color:var(--ink);box-shadow:inset 0 3px 0 var(--ink)}
@@ -129,8 +144,8 @@ nav.tabs button.on{color:var(--ink);box-shadow:inset 0 3px 0 var(--ink)}
 .notice{background:var(--surface);border-left:6px solid var(--ink);padding:16px;margin-bottom:24px}
 .notice p{margin-bottom:10px}
 .notice p:last-child{margin-bottom:0}
-.status{font-size:14px;color:var(--muted);margin-bottom:16px;line-height:1.6}
-.status .warn{display:block;background:var(--surface);border-left:6px solid var(--ink);
+.status{font-size:13px;color:var(--muted);margin-bottom:10px;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.status .warn{display:block;white-space:normal;background:var(--surface);border-left:6px solid var(--ink);
   color:var(--ink);padding:10px 12px;margin-top:8px;font-weight:600}
 .filter-box{background:var(--surface);padding:14px 16px;margin-bottom:12px}
 .filter-box label{display:block;font-size:14px;font-weight:700;margin:14px 0 6px}
@@ -395,15 +410,38 @@ function statusHtml(){
     html += '<span class="warn">最新データを取得できなかったため、前回取得したデータを表示しています。</span>';
   return html + "</div>";
 }
+function summaryHtml(item){
+  var text = item.summary || "";
+  if (!text) {
+    text = personLabel(item) + "の" +
+      (CAT_LABEL[item.category || item.kind] || "お知らせ") +
+      "情報。詳細は公式ページで確認できます。";
+  }
+  return '<p class="summary">' + esc(text) + "</p>";
+}
+function attachmentsHtml(item){
+  var chips = ['<a class="att-chip" href="' + esc(item.url) +
+    '" target="_blank" rel="noopener">' + ICONS.external +
+    esc(item.publisher || "公式ページ") + "</a>"];
+  (item.attachments || []).forEach(function(a){
+    if (!a || !a.url || a.url === item.url) return;
+    chips.push('<a class="att-chip" href="' + esc(a.url) +
+      '" target="_blank" rel="noopener">' + ICONS.external +
+      esc(a.label || "資料") + "</a>");
+  });
+  return '<div class="attachments"><span class="att-label">添付資料</span>' +
+    chips.join("") + "</div>";
+}
 function updateItemHtml(u){
   var isRead = state.read.indexOf(u.id) >= 0;
   var t = targetById((u.targetIds || [])[0]);
-  return '<a class="item' + (isRead ? " read" : "") + '" href="' + esc(u.url) +
-    '" target="_blank" rel="noopener" data-read="' + esc(u.id) + '">' +
+  return '<div class="item' + (isRead ? " read" : "") + '">' +
     '<span class="meta">' + markerHtml(t) + "<span>" + esc(personLabel(u)) + "</span>" +
     '<span class="cat">' + esc(CAT_LABEL[u.category] || "お知らせ") + "</span>" +
     (isRead ? "" : '<span class="new-badge">NEW</span>') + "</span>" +
-    '<span class="title">' + esc(u.title) + "</span></a>";
+    '<a class="title" href="' + esc(u.url) + '" target="_blank" rel="noopener" ' +
+    'data-read="' + esc(u.id) + '">' + esc(u.title) + "</a>" +
+    summaryHtml(u) + attachmentsHtml(u) + "</div>";
 }
 function timelineHtml(items, emptyText){
   if (!items.length)
@@ -415,13 +453,15 @@ function timelineHtml(items, emptyText){
 }
 function scheduleItemHtml(s){
   var t = targetById((s.targetIds || [])[0]);
-  return '<a class="sched" href="' + esc(s.url) + '" target="_blank" rel="noopener">' +
+  return '<div class="sched">' +
     '<span class="when"><span class="countdown">' + countdownLabel(s.date) + "</span>" +
     '<span class="d">' + fmtDate(s.date) + "</span></span>" +
-    '<span><span class="meta">' +
+    '<span class="body"><span class="meta">' +
     markerHtml(t) + "<span>" + esc(personLabel(s)) + "</span>" +
     '<span class="cat">' + esc(CAT_LABEL[s.kind] || "予定") + "</span></span>" +
-    '<span class="title">' + esc(s.title) + "</span></span></a>";
+    '<a class="title" href="' + esc(s.url) + '" target="_blank" rel="noopener">' +
+    esc(s.title) + "</a>" + summaryHtml(s) + attachmentsHtml(s) +
+    "</span></div>";
 }
 function scopedSchedules(){
   return state.data.schedules
@@ -515,6 +555,7 @@ function filteredUpdates(){
     })
     .filter(function(u){
       return !kw || normalizeKana(u.title).indexOf(normalizeKana(kw)) >= 0 ||
+        normalizeKana(u.summary || "").indexOf(normalizeKana(kw)) >= 0 ||
         normalizeKana(personLabel(u)).indexOf(normalizeKana(kw)) >= 0;
     })
     .sort(function(a,b){ return a.date < b.date ? 1 : -1; });
@@ -662,6 +703,24 @@ function registeredRowHtml(t, index, total){
       (index === total - 1 ? " disabled" : "") + ' aria-label="下へ">' + ICONS.down + "</button>" +
     regButton(t.id) + "</div>";
 }
+/* Moving across the favorite boundary also moves the favorite flag,
+   otherwise the sort would immediately undo the move. */
+function moveRegistered(order, favorites, id, dir){
+  var idx = order.indexOf(id);
+  var swap = idx + dir;
+  if (idx < 0 || swap < 0 || swap >= order.length)
+    return {order: order, favorites: favorites};
+  var nextOrder = order.slice();
+  var tmp = nextOrder[idx]; nextOrder[idx] = nextOrder[swap]; nextOrder[swap] = tmp;
+  var nextFav = favorites.slice();
+  var favIdx = nextFav.indexOf(id) >= 0;
+  var favSwap = nextFav.indexOf(order[swap]) >= 0;
+  if (favIdx !== favSwap) {
+    if (favSwap) nextFav.push(id);
+    else nextFav = nextFav.filter(function(f){ return f !== id; });
+  }
+  return {order: nextOrder, favorites: nextFav};
+}
 function sortedRegistered(){
   return state.registered.map(targetById).filter(Boolean).sort(function(a, b){
     var fa = state.favorites.indexOf(a.id) >= 0 ? 0 : 1;
@@ -758,7 +817,7 @@ function personHtml(){
       return l.kind !== "work" || l.label.indexOf(t.name) >= 0;
     });
   }
-  var html = '<button class="back" data-nav="register">' + ICONS.back + "戻る</button>" +
+  var html = '<button class="back" data-back="1">' + ICONS.back + "戻る</button>" +
     '<div class="person-head">' + markerHtml(t) + "<h2>" + esc(t.name) + "</h2></div>" +
     (t.group && t.kind === "member" ? '<p style="color:var(--muted)">' + esc(t.group.name) + "</p>" : "") +
     '<p style="margin:12px 0 24px">' + regButton(t.id) + "</p>";
@@ -903,6 +962,36 @@ function bindSearchInput(id, onValue){
     onValue(input.value);
   });
 }
+var ROUTES = {home:"home", schedule:"schedule", register:"register",
+  howto:"usage", usage:"usage"};
+function routeHash(view, personId){
+  if (view === "person") return "#/person/" + encodeURIComponent(personId || "");
+  if (view === "usage") return "#/howto";
+  return "#/" + view;
+}
+function parseRoute(hash){
+  var parts = String(hash || "").replace(/^#\/?/, "").split("/");
+  if (parts[0] === "person" && parts[1])
+    return {view: "person", personId: decodeURIComponent(parts.slice(1).join("/"))};
+  return {view: ROUTES[parts[0]] || "home", personId: null};
+}
+function navigate(view, personId){
+  var hash = routeHash(view, personId);
+  if (location.hash === hash) {
+    state.view = view; state.personId = personId || null;
+    window.scrollTo(0, 0); render();
+  } else {
+    location.hash = hash;
+  }
+}
+window.addEventListener("hashchange", function(){
+  var route = parseRoute(location.hash);
+  state.view = route.view;
+  state.personId = route.personId;
+  state.message = "";
+  window.scrollTo(0, 0);
+  render();
+});
 function render(){
   var app = document.getElementById("app");
   var sub = document.getElementById("head-sub");
@@ -971,8 +1060,7 @@ document.getElementById("share-btn").addEventListener("click", function(){
   var url = location.href.split("#")[0];
   function done(){
     state.message = "URLをコピーしました。友達に送ってね。";
-    if (state.view !== "home") state.view = "home";
-    render();
+    if (state.view !== "home") navigate("home"); else render();
   }
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(url).then(done).catch(function(){
@@ -987,9 +1075,14 @@ document.getElementById("share-btn").addEventListener("click", function(){
 document.addEventListener("click", function(e){
   var nav = e.target.closest("[data-nav]");
   if (nav) {
-    state.view = nav.getAttribute("data-nav");
     state.message = "";
-    window.scrollTo(0,0); render(); return;
+    navigate(nav.getAttribute("data-nav"));
+    return;
+  }
+  if (e.target.closest("[data-back]")) {
+    if (history.length > 1) history.back();
+    else navigate("register");
+    return;
   }
   var mode = e.target.closest("[data-mode]");
   if (mode) {
@@ -1075,16 +1168,13 @@ document.addEventListener("click", function(e){
   }
   var move = e.target.closest("[data-move]");
   if (move && !move.disabled) {
-    var mid = move.getAttribute("data-move-id");
-    var dir = Number(move.getAttribute("data-move"));
     var order = sortedRegistered().map(function(t){ return t.id; });
-    var idx = order.indexOf(mid);
-    var swap = idx + dir;
-    if (idx >= 0 && swap >= 0 && swap < order.length) {
-      var tmp = order[idx]; order[idx] = order[swap]; order[swap] = tmp;
-      state.registered = order;
-      save("starto-info-registered", state.registered);
-    }
+    var moved = moveRegistered(order, state.favorites,
+      move.getAttribute("data-move-id"), Number(move.getAttribute("data-move")));
+    state.registered = moved.order;
+    state.favorites = moved.favorites;
+    save("starto-info-registered", state.registered);
+    save("starto-info-favorites", state.favorites);
     render(); return;
   }
   if (e.target.closest("[data-export]")) {
@@ -1125,8 +1215,8 @@ document.addEventListener("click", function(e){
   }
   var person = e.target.closest("[data-person]");
   if (person) {
-    state.personId = person.getAttribute("data-person");
-    state.view = "person"; window.scrollTo(0,0); render(); return;
+    navigate("person", person.getAttribute("data-person"));
+    return;
   }
   var read = e.target.closest("[data-read]");
   if (read) {
@@ -1141,12 +1231,25 @@ document.addEventListener("click", function(e){
 function applyData(data){
   state.data = data;
   targetCache = null;
+  /* Item ids changed to unique hashes; carry read state over via legacyId. */
+  var legacy = {};
+  (data.updates || []).concat(data.schedules || []).forEach(function(it){
+    if (it.legacyId) legacy[it.legacyId] = it.id;
+  });
+  var migrated = state.read.map(function(id){ return legacy[id] || id; });
+  if (JSON.stringify(migrated) !== JSON.stringify(state.read)) {
+    state.read = migrated;
+    save("starto-info-read", state.read);
+  }
   var valid = {};
   targets().forEach(function(t){ valid[t.id] = true; });
   state.registered = state.registered.filter(function(id){ return valid[id]; });
   state.favorites = state.favorites.filter(function(id){ return valid[id]; });
   render();
 }
+var initialRoute = parseRoute(location.hash);
+state.view = initialRoute.view;
+state.personId = initialRoute.personId;
 renderHeadButtons();
 renderTabs();
 fetch("data.json", {cache:"no-cache"})

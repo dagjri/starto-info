@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:01:31.569Z",
+ "updatedAt": "2026-12-26T16:43:53.158Z",
  "groups": [
   {
    "id": "20th-century",
@@ -886,7 +886,22 @@
  ],
  "updates": [
   {
-   "id": "u-aHR0cHM6Ly90ZHAu",
+   "id": "u-141aa272e1549fe0",
+   "date": "2026-12-26",
+   "category": "info",
+   "title": "弊社契約タレント 加藤シゲアキ（NEWS）活動再開に関するご報告",
+   "url": "https://starto.jp/s/p/news/detail/101158?page=0&artist=",
+   "targetIds": [
+    "news:加藤シゲアキ"
+   ],
+   "legacyId": "u-aHR0cHM6Ly9zdGFy",
+   "publisher": "STARTO公式",
+   "attachments": [],
+   "summary": "体調不良により活動を休止しておりました弊社契約タレント 加藤シゲアキは、明日12月27日…",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-e69a44b6f3e1fdac",
    "date": "2026-12-26",
    "category": "live",
    "title": "加藤シゲアキ クリエイティブプロデューサー・原作・脚本 松倉海斗 吉澤閑也 主演「AmberS -アンバース-」公演決定！",
@@ -895,120 +910,190 @@
     "news:加藤シゲアキ",
     "travis-japan:吉澤閑也",
     "travis-japan:松倉海斗"
-   ]
+   ],
+   "legacyId": "u-aHR0cHM6Ly90ZHAu",
+   "publisher": "テレビ朝日",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://tdp.tv-asahi.co.jp/ambers2027/assets-ambers2027-r02/sns.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "クリエイティブプロデューサー・原作・脚本：加藤シゲアキ 演出：河原雅彦 主演：松倉海斗 吉澤閑也 2027年4月〜5月 EXシアター有明にて再演",
+   "summaryKind": "page"
   },
   {
-   "id": "u-aHR0cHM6Ly9zdGFy",
-   "date": "2026-12-26",
-   "category": "info",
-   "title": "弊社契約タレント 加藤シゲアキ（NEWS）活動再開に関するご報告",
-   "url": "https://starto.jp/s/p/news/detail/101158?page=0&artist=",
-   "targetIds": [
-    "news:加藤シゲアキ"
-   ]
-  },
-  {
-   "id": "u1",
-   "date": "2026-12-25",
-   "category": "release",
-   "title": "増田貴久 出演 映画「踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ！」2027年3月24日(水) Blu-ray/DVD 発売決定！",
-   "url": "https://movie-product.ponycanyon.co.jp/item190/",
-   "targetIds": [
-    "news:増田貴久"
-   ]
-  },
-  {
-   "id": "u2",
-   "date": "2026-12-25",
-   "category": "release",
-   "title": "中島健人 3rd Album「THE KENTY」2027年3月10日(水) 発売決定！",
-   "url": "https://KentoNakajima.lnk.to/THE_KENTY_PKG",
-   "targetIds": [
-    "solo-kento"
-   ]
-  },
-  {
-   "id": "u3",
-   "date": "2026-12-25",
-   "category": "info",
-   "title": "TWiiNEファンクラブ入会受付開始",
-   "url": "https://www.familyclub.jp/information/view/id/2736",
-   "targetIds": [
-    "twiine"
-   ]
-  },
-  {
-   "id": "u4",
+   "id": "u-557f4877b6d58583",
    "date": "2026-12-25",
    "category": "live",
    "title": "中島健人「\"THE KENTY\" LIVE TOUR 2027 -SUPER DIAMOND-」公演決定！",
    "url": "https://starto.jp/s/p/live/10644",
    "targetIds": [
     "solo-kento"
-   ]
+   ],
+   "legacyId": "u4",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/e83/83c5f005228fec82c180a64da06ec.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "【中島健人】日程：2027.04.01-2027.09.05／公演スケジュール・会場・チケット情報を掲載しております。",
+   "summaryKind": "page"
   },
   {
-   "id": "u-aHR0cHM6Ly9zdGFy",
+   "id": "u-6f9ae5c2cd55bef9",
+   "date": "2026-12-25",
+   "category": "release",
+   "title": "中島健人 3rd Album「THE KENTY」2027年3月10日(水) 発売決定！",
+   "url": "https://KentoNakajima.lnk.to/THE_KENTY_PKG",
+   "targetIds": [
+    "solo-kento"
+   ],
+   "legacyId": "u2",
+   "publisher": "kentonakajima.lnk.to",
+   "attachments": [],
+   "summary": "中島健人のリリース情報。「THE KENTY」について、2027年3月10日の日程が案内されています。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-7d246f101ee10e19",
+   "date": "2026-12-25",
+   "category": "release",
+   "title": "増田貴久 出演 映画「踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ！」2027年3月24日(水) Blu-ray/DVD 発売決定！",
+   "url": "https://movie-product.ponycanyon.co.jp/item190/",
+   "targetIds": [
+    "news:増田貴久"
+   ],
+   "legacyId": "u1",
+   "publisher": "ポニーキャニオン",
+   "attachments": [],
+   "summary": "日本を代表する唯一無二のシリーズ『踊る大捜査線』。前作から14年ぶりとなる待望の劇場版最新作が、ついにBlu-ray＆DVDで登場！",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-94faa4b44ff750fc",
+   "date": "2026-12-25",
+   "category": "info",
+   "title": "TWiiNEファンクラブ入会受付開始",
+   "url": "https://www.familyclub.jp/information/view/id/2736",
+   "targetIds": [
+    "twiine"
+   ],
+   "legacyId": "u3",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "TWiiNEのお知らせ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-086b95b1c094c5e3",
    "date": "2026-12-24",
    "category": "info",
    "title": "藤井流星・小瀧望の新ユニット「TWiiNE」結成に関するお知らせ",
    "url": "https://starto.jp/s/p/news/detail/101155?page=0&artist=",
    "targetIds": [
     "twiine"
-   ]
+   ],
+   "legacyId": "u-aHR0cHM6Ly9zdGFy",
+   "publisher": "STARTO公式",
+   "attachments": [],
+   "summary": "弊社所属タレントの藤井流星・小瀧望が2026年12月24日に 新ユニット「TWiiNE」(読み：ツ",
+   "summaryKind": "page"
   },
   {
-   "id": "u6",
+   "id": "u-b2365ea648786af4",
    "date": "2026-12-24",
    "category": "info",
    "title": "TWiiNEファンクラブ発足のご案内",
    "url": "https://www.familyclub.jp/information/view/id/2735",
    "targetIds": [
     "twiine"
-   ]
+   ],
+   "legacyId": "u6",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "TWiiNEのお知らせ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u10",
-   "date": "2026-12-23",
-   "category": "goods",
-   "title": "「Travis Japan Concert Tour 2027 Jewelry Basket」神奈川公演グッズ販売情報",
-   "url": "https://starto.jp/s/p/live/10616?tab=goods",
-   "targetIds": [
-    "travis-japan"
-   ]
-  },
-  {
-   "id": "u53",
-   "date": "2026-12-23",
-   "category": "goods",
-   "title": "なにわ男子 新写真12月31日(木)より販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6171",
-   "targetIds": [
-    "naniwa-danshi"
-   ]
-  },
-  {
-   "id": "u7",
+   "id": "u-38c337f0aefffac4",
    "date": "2026-12-23",
    "category": "release",
    "title": "King & Prince 8th Album「FUSION」2027年2月24日(水) 発売決定！",
    "url": "https://www.universal-music.co.jp/king-and-prince/news/2026-12-23/",
    "targetIds": [
     "king-and-prince"
-   ]
+   ],
+   "legacyId": "u7",
+   "publisher": "ユニバーサルミュージック",
+   "attachments": [
+    {
+     "label": "チケット",
+     "url": "https://www.uconnect-ticket.jp/",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "King & Princeの8枚目のオリジナルアルバム『FUSION』が2027年2月24日（水）に発売決定！ デビュー“10年目”に突入する2027年の幕開け…",
+   "summaryKind": "page"
   },
   {
-   "id": "u8",
+   "id": "u-6fad8940d1bff9af",
    "date": "2026-12-23",
    "category": "goods",
-   "title": "「なにわ男子 DOME LIVE 2026-2027 「ND⁵⁺」 ～あけおめぇ 初夢ぇ Stay with MEE～」大阪公演グッズ販売情報",
-   "url": "https://starto.jp/s/p/live/10617?tab=goods",
+   "title": "なにわ男子 新写真12月31日(木)より販売決定！",
+   "url": "https://famikura-store.jp/s/j/diary/detail/6171",
    "targetIds": [
     "naniwa-danshi"
-   ]
+   ],
+   "legacyId": "u53",
+   "publisher": "ファミクラストア",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "なにわ男子のグッズ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u9",
+   "id": "u-822f6ac8dae09216",
+   "date": "2026-12-23",
+   "category": "goods",
+   "title": "「Travis Japan Concert Tour 2027 Jewelry Basket」神奈川公演グッズ販売情報",
+   "url": "https://starto.jp/s/p/live/10616?tab=goods",
+   "targetIds": [
+    "travis-japan"
+   ],
+   "legacyId": "u10",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/388/71c449aad8e6f47e31c45bb05a768.png",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/p/travisjapan27ip-kmfa/",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://t.pia.jp/help/",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "【Travis Japan】日程：2027.01.04-2027.05.23／公演スケジュール・会場・チケット・グッズ情報を掲載しております。",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-e1002e4d7b17fa16",
    "date": "2026-12-23",
    "category": "appearance",
    "title": "ジェシー 田中樹 MC「ジェシー&樹のJ3 ～予測不能ジャーニー～」2027年1月1日(金・祝) TBSにて放送決定！",
@@ -1016,510 +1101,1046 @@
    "targetIds": [
     "sixtones:ジェシー",
     "sixtones:田中樹"
-   ]
+   ],
+   "legacyId": "u9",
+   "publisher": "TBS",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.tbs.co.jp/onair/__media__/17062.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "ジェシー・田中樹の出演情報。「ジェシー&樹のJ3 ～予測不能ジャーニー～」について、2027年1月1日の日程が案内されています。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u19",
+   "id": "u-ebf2bd77597d97b0",
+   "date": "2026-12-23",
+   "category": "goods",
+   "title": "「なにわ男子 DOME LIVE 2026-2027 「ND⁵⁺」 ～あけおめぇ 初夢ぇ Stay with MEE～」大阪公演グッズ販売情報",
+   "url": "https://starto.jp/s/p/live/10617?tab=goods",
+   "targetIds": [
+    "naniwa-danshi"
+   ],
+   "legacyId": "u8",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/92e/759d8dcb281c9d423f72143875123.png",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/p/naniwadanshi2627ip-o/",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://t.pia.jp/help/",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/p/naniwadanshi2627ip-t/",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "【なにわ男子】日程：2026.12.31-2027.01.16／公演スケジュール・会場・チケット・グッズ情報を掲載しております。",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-1716ace808f563aa",
    "date": "2026-12-22",
    "category": "release",
    "title": "松村北斗 出演 Netflixシリーズ「九条の大罪」2027年4月23日(金) Blu-ray/DVD BOX 発売決定！",
    "url": "https://sinsofkujo.toho-movie.jp/",
    "targetIds": [
     "sixtones:松村北斗"
-   ]
+   ],
+   "legacyId": "u19",
+   "publisher": "東宝",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://sinsofkujo.toho-movie.jp/assets/images/share2.jpg",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/093967?from=official",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://animate-ticket.com/events/380?utm_source=official&utm_medium=referral&utm_campaign=official_site_380",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "2027年1月8日（金）公開！原作：真鍋昌平×主演：柳楽優弥×ドラマキャスト再集結で完全新作を映画化！モンスターコンテンツ「九条の大罪」がスクリーンで牙をむく—",
+   "summaryKind": "page"
   },
   {
-   "id": "u26",
+   "id": "u-234d84d123d3b811",
    "date": "2026-12-22",
    "category": "goods",
    "title": "「 Hey! Say! JUMP DOME TOUR 2026-2027 Juliet」大阪公演グッズ販売情報",
    "url": "https://starto.jp/s/p/live/10602?tab=goods",
    "targetIds": [
     "hey-say-jump"
-   ]
+   ],
+   "legacyId": "u26",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/9ff/679a9a8182cebea72ab07c30403e3.jpg",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/p/heysayjump2627ip-to/",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://t.pia.jp/help/",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "【Hey! Say! JUMP】日程：2026.12.12-2027.01.12／公演スケジュール・会場・チケット・グッズ情報を掲載しております。",
+   "summaryKind": "page"
   },
   {
-   "id": "u20",
-   "date": "2026-12-21",
-   "category": "release",
-   "title": "Aぇ! group 3rd Album「ENJOYN」 2027年2月17日(水) 発売決定！",
-   "url": "https://sp.universal-music.co.jp/aegroup/enjoyn/",
-   "targetIds": [
-    "ae-group"
-   ]
-  },
-  {
-   "id": "u21",
-   "date": "2026-12-21",
-   "category": "release",
-   "title": "なにわ男子 12th Single「Love Is Blind」2027年2月17日(水) 発売決定！",
-   "url": "https://web.storm-labels.co.jp/s/st/discography/LCCA-6325",
-   "targetIds": [
-    "naniwa-danshi"
-   ]
-  },
-  {
-   "id": "u27",
-   "date": "2026-12-21",
-   "category": "live",
-   "title": "「Aぇ! group LIVE TOUR 2027 ENJOYN」公演決定！",
-   "url": "https://starto.jp/s/p/live/10642",
-   "targetIds": [
-    "ae-group"
-   ]
-  },
-  {
-   "id": "u28",
+   "id": "u-0f1a6c7820ac3f27",
    "date": "2026-12-21",
    "category": "goods",
    "title": "「 Hey! Say! JUMP DOME TOUR 2026-2027 Juliet」東京公演グッズ販売情報",
    "url": "https://starto.jp/s/p/live/10602?tab=goods",
    "targetIds": [
     "hey-say-jump"
-   ]
+   ],
+   "legacyId": "u28",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/9ff/679a9a8182cebea72ab07c30403e3.jpg",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/p/heysayjump2627ip-to/",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://t.pia.jp/help/",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "【Hey! Say! JUMP】日程：2026.12.12-2027.01.12／公演スケジュール・会場・チケット・グッズ情報を掲載しております。",
+   "summaryKind": "page"
   },
   {
-   "id": "u33",
+   "id": "u-5280ed1ee56f0812",
+   "date": "2026-12-21",
+   "category": "release",
+   "title": "Aぇ! group 3rd Album「ENJOYN」 2027年2月17日(水) 発売決定！",
+   "url": "https://sp.universal-music.co.jp/aegroup/enjoyn/",
+   "targetIds": [
+    "ae-group"
+   ],
+   "legacyId": "u20",
+   "publisher": "ユニバーサルミュージック",
+   "attachments": [],
+   "summary": "Aぇ! groupのリリース情報。「ENJOYN」について、2027年2月17日の日程が案内されています。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-a916d9462986bc4a",
    "date": "2026-12-21",
    "category": "live",
-   "title": "今江大地 主演「天海を割る」公演決定！",
-   "url": "https://www.faberandludens.com/tenkai.html",
+   "title": "「Aぇ! group LIVE TOUR 2027 ENJOYN」公演決定！",
+   "url": "https://starto.jp/s/p/live/10642",
    "targetIds": [
-    "solo-imae"
-   ]
+    "ae-group"
+   ],
+   "legacyId": "u27",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/f0b/65d61321616bb8e0e8e3d77951d07.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "【Aぇ! group】日程：2027.02.26-2027.06.06／公演スケジュール・会場・チケット情報を掲載しております。",
+   "summaryKind": "page"
   },
   {
-   "id": "u54",
+   "id": "u-b47e89b8df220059",
+   "date": "2026-12-21",
+   "category": "release",
+   "title": "なにわ男子 12th Single「Love Is Blind」2027年2月17日(水) 発売決定！",
+   "url": "https://web.storm-labels.co.jp/s/st/discography/LCCA-6325",
+   "targetIds": [
+    "naniwa-danshi"
+   ],
+   "legacyId": "u21",
+   "publisher": "Storm Labels",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://web.storm-labels.co.jp/images/45/2e2/497a2212ea72f3d73c7a895e38b6c-10.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "Storm Labels公式サイト。最新ニュース、CD・DVD・Blu-rayのディスコグラフィー、メディア・ライブ・プロフィールなど各情報を掲載。",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-e10eacda5d2a0b93",
    "date": "2026-12-21",
    "category": "goods",
    "title": "木村拓哉 新写真12月29日(火)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6165",
    "targetIds": [
     "solo-kimura"
-   ]
+   ],
+   "legacyId": "u54",
+   "publisher": "ファミクラストア",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "木村拓哉のグッズ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u34",
-   "date": "2026-12-20",
+   "id": "u-e58ff1b26514dcff",
+   "date": "2026-12-21",
    "category": "live",
-   "title": "神山智洋 主演 ミュージカル『THE LOVERS』公演決定！",
-   "url": "https://starto.jp/s/p/live/10640",
+   "title": "今江大地 主演「天海を割る」公演決定！",
+   "url": "https://www.faberandludens.com/tenkai.html",
    "targetIds": [
-    "solo-kamiyama"
-   ]
+    "solo-imae"
+   ],
+   "legacyId": "u33",
+   "publisher": "faberandludens.com",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://static.wixstatic.com/media/0c821c_baae1549252f42bf88812b4f033f23c0~mv2.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "ファーベルとルーデンスの新作舞台『天海を割る』。2027年6月30日〜7月5日、池袋・シアターグリーン BIG TREE THEATER。作・演出は寺本晃輔。",
+   "summaryKind": "page"
   },
   {
-   "id": "u63",
+   "id": "u-e452d1fda6921a36",
    "date": "2026-12-20",
    "category": "appearance",
    "title": "深澤辰哉 MC「カッコつけたい男たち」12月29日(火) TBSにて放送決定！",
    "url": "https://www.tbs.co.jp/onair/kakkotsuketaimens/",
    "targetIds": [
     "snow-man:深澤辰哉"
-   ]
+   ],
+   "legacyId": "u63",
+   "publisher": "TBS",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.tbs.co.jp/onair/__media__/16225.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "深澤辰哉の出演情報。「カッコつけたい男たち」について。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u64",
+   "id": "u-f0bc0218f8438274",
+   "date": "2026-12-20",
+   "category": "live",
+   "title": "神山智洋 主演 ミュージカル『THE LOVERS』公演決定！",
+   "url": "https://starto.jp/s/p/live/10640",
+   "targetIds": [
+    "solo-kamiyama"
+   ],
+   "legacyId": "u34",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/c62/a2eedf68f1d56e73dab77989f92cc.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "【主演：神山智洋】日程：2027.03.27-2027.04.29／公演スケジュール・会場・チケット情報を掲載しております。",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-ae3af4e01c671cfb",
    "date": "2026-12-19",
    "category": "appearance",
    "title": "「横山裕の開運！SUPER新年会2027」カンテレ/フジテレビ系にて2027年1月3日(日) 放送決定！",
    "url": "https://www.ktv.jp/supershinnenkai/",
    "targetIds": [
     "super-eight:横山裕"
-   ]
+   ],
+   "legacyId": "u64",
+   "publisher": "カンテレ",
+   "attachments": [],
+   "summary": "横山裕の出演情報。「横山裕の開運！SUPER新年会2027」について、2027年1月3日の日程が案内されています。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u11",
-   "date": "2026-12-18",
-   "category": "info",
-   "title": "中間淳太ファンクラブ入会受付開始",
-   "url": "https://www.familyclub.jp/information/view/id/2697",
-   "targetIds": [
-    "solo-nakama"
-   ]
-  },
-  {
-   "id": "u12",
-   "date": "2026-12-18",
-   "category": "info",
-   "title": "桐山照史ファンクラブ入会受付開始",
-   "url": "https://www.familyclub.jp/information/view/id/2698",
-   "targetIds": [
-    "solo-kiriyama"
-   ]
-  },
-  {
-   "id": "u13",
+   "id": "u-33ecb6171e553eb5",
    "date": "2026-12-18",
    "category": "info",
    "title": "重岡大毅ファンクラブ入会受付開始",
    "url": "https://www.familyclub.jp/information/view/id/2699",
    "targetIds": [
     "solo-shigeoka"
-   ]
+   ],
+   "legacyId": "u13",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "重岡大毅のお知らせ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u22",
+   "id": "u-472a7e25369f3da0",
    "date": "2026-12-18",
-   "category": "release",
-   "title": "丸山隆平 出演「LOST10」2027年5月7日(金) Blu-ray/DVD BOX 発売決定！",
-   "url": "https://www.tbs.co.jp/lost10/",
+   "category": "info",
+   "title": "中間淳太ファンクラブ入会受付開始",
+   "url": "https://www.familyclub.jp/information/view/id/2697",
    "targetIds": [
-    "super-eight:丸山隆平"
-   ]
+    "solo-nakama"
+   ],
+   "legacyId": "u11",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "中間淳太のお知らせ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u23",
-   "date": "2026-12-18",
-   "category": "release",
-   "title": "西畑大吾 主演「時給三〇〇円の死神」2027年4月7日(水) Blu-ray/DVD 発売決定！",
-   "url": "https://gaga.ne.jp/jikyu-300movie/",
-   "targetIds": [
-    "naniwa-danshi:西畑大吾"
-   ]
-  },
-  {
-   "id": "u24",
-   "date": "2026-12-18",
-   "category": "release",
-   "title": "20th Century 新曲「表裏」テレビ東京系ドラマ9「地検のS」主題歌決定＆2027年1月15日(金) 配信リリース決定！",
-   "url": "https://mentrecording.jp/20thcentury/news/detail.php?id=1137849",
-   "targetIds": [
-    "20th-century"
-   ]
-  },
-  {
-   "id": "u25",
-   "date": "2026-12-18",
-   "category": "release",
-   "title": "安田章大 主演「平行と垂直」2027年4月21日(水) Blu-ray/DVD 発売決定！",
-   "url": "https://www.toei-video.co.jp/heikoutosuichoku/",
-   "targetIds": [
-    "super-eight:安田章大"
-   ]
-  },
-  {
-   "id": "u55",
+   "id": "u-4aac39e4e4c7c2ed",
    "date": "2026-12-18",
    "category": "goods",
    "title": "20th Century 新商品12月26日(土)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6124",
    "targetIds": [
     "20th-century"
-   ]
+   ],
+   "legacyId": "u55",
+   "publisher": "ファミクラストア",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "・チケットファイル 500円(税込) シックな装いに身を包み、洗練されたビジュアルが印象的なチケットファイル。",
+   "summaryKind": "page"
   },
   {
-   "id": "u30",
+   "id": "u-818633ba02ac20a7",
+   "date": "2026-12-18",
+   "category": "release",
+   "title": "西畑大吾 主演「時給三〇〇円の死神」2027年4月7日(水) Blu-ray/DVD 発売決定！",
+   "url": "https://gaga.ne.jp/jikyu-300movie/",
+   "targetIds": [
+    "naniwa-danshi:西畑大吾"
+   ],
+   "legacyId": "u23",
+   "publisher": "ギャガ",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://gaga.ne.jp/jikyu-300movie/assets/images/og3.png",
+     "kind": "image"
+    },
+    {
+     "label": "動画",
+     "url": "https://youtu.be/Q4jwVNJXlOk",
+     "kind": "video"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/092268",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/092268?from=official",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "主演：西畑大吾 福本莉子 監督：酒井麻衣『ストロベリームーン 余命半年の恋』原作：藤まる『時給三〇〇円の死神』（双葉文庫）脚本：福田果歩『366日』 2026秋…",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-d1abf4e9f4cfe967",
+   "date": "2026-12-18",
+   "category": "release",
+   "title": "20th Century 新曲「表裏」テレビ東京系ドラマ9「地検のS」主題歌決定＆2027年1月15日(金) 配信リリース決定！",
+   "url": "https://mentrecording.jp/20thcentury/news/detail.php?id=1137849",
+   "targetIds": [
+    "20th-century"
+   ],
+   "legacyId": "u24",
+   "publisher": "MENT RECORDING",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "http://mentrecording.jp/20thcentury/sns.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "「20th Century Live Tour 2026 ～唄う人 踊る人～」の映像作品が発売決定！さらに、",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-d70455277ca8a4c4",
+   "date": "2026-12-18",
+   "category": "release",
+   "title": "丸山隆平 出演「LOST10」2027年5月7日(金) Blu-ray/DVD BOX 発売決定！",
+   "url": "https://www.tbs.co.jp/lost10/",
+   "targetIds": [
+    "super-eight:丸山隆平"
+   ],
+   "legacyId": "u22",
+   "publisher": "TBS",
+   "attachments": [],
+   "summary": "小駒（横浜流星） がついに ハルネ（斉藤由貴） の身柄を確保し、取り調べが本格的に始動。しかし、核心に迫れるかと思いきや、",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-d880e93d48d70937",
+   "date": "2026-12-18",
+   "category": "release",
+   "title": "安田章大 主演「平行と垂直」2027年4月21日(水) Blu-ray/DVD 発売決定！",
+   "url": "https://www.toei-video.co.jp/heikoutosuichoku/",
+   "targetIds": [
+    "super-eight:安田章大"
+   ],
+   "legacyId": "u25",
+   "publisher": "東映",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://toei-video.co.jp/heikoutosuichoku/images/og2.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "ずっと、ふたりで生きてきた 障がいを持つ兄と、ともに歩んできた妹ーー安田章大が製作を熱望した心に響く物語 出演：安田章大 のん 伊島空 高山トモヒロ 谷村美月…",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-f511e22aecfcc9ac",
+   "date": "2026-12-18",
+   "category": "info",
+   "title": "桐山照史ファンクラブ入会受付開始",
+   "url": "https://www.familyclub.jp/information/view/id/2698",
+   "targetIds": [
+    "solo-kiriyama"
+   ],
+   "legacyId": "u12",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "桐山照史のお知らせ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-2a1736bded25a03c",
    "date": "2026-12-17",
    "category": "goods",
    "title": "「Kis-My-Ft2 DOME TOUR 2026-2027 fan IS・・・・・・」グッズ会場販売情報",
    "url": "https://starto.jp/s/p/live/10594?tab=goods",
    "targetIds": [
     "kis-my-ft2"
-   ]
+   ],
+   "legacyId": "u30",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/be2/16d297c88833f1abed1fec89b0926.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "【Kis-My-Ft2】日程：2026.12.25-2027.02.23／公演スケジュール・会場・チケット・グッズ情報を掲載しております。",
+   "summaryKind": "page"
   },
   {
-   "id": "u56",
+   "id": "u-2e3b08a62f41a843",
    "date": "2026-12-17",
    "category": "goods",
    "title": "Kis-My-Ft2 新写真12月25日(金)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6025",
    "targetIds": [
     "kis-my-ft2"
-   ]
+   ],
+   "legacyId": "u56",
+   "publisher": "ファミクラストア",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "Kis-My-Ft2のグッズ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u65",
+   "id": "u-a7fa76cb6d34fef7",
    "date": "2026-12-17",
    "category": "appearance",
    "title": "猪狩蒼弥 2027年1月よりTBS系にて放送開始「台風の目」出演決定！",
    "url": "https://www.tbs.co.jp/taifunome_TBS/",
    "targetIds": [
     "key-to-lit:猪狩蒼弥"
-   ]
+   ],
+   "legacyId": "u65",
+   "publisher": "TBS",
+   "attachments": [],
+   "summary": "裕福で仲睦まじいと近所でも評判の波呂家。国際線のパイロットを引退した父と料理教室を営む母、大学生の妹に囲まれ、",
+   "summaryKind": "page"
   },
   {
-   "id": "u14",
-   "date": "2026-12-16",
-   "category": "info",
-   "title": "中間淳太ファンクラブ発足のご案内",
-   "url": "https://www.familyclub.jp/information/view/id/2694",
-   "targetIds": [
-    "solo-nakama"
-   ]
-  },
-  {
-   "id": "u15",
-   "date": "2026-12-16",
-   "category": "info",
-   "title": "桐山照史ファンクラブ発足のご案内",
-   "url": "https://www.familyclub.jp/information/view/id/2695",
-   "targetIds": [
-    "solo-kiriyama"
-   ]
-  },
-  {
-   "id": "u16",
-   "date": "2026-12-16",
-   "category": "info",
-   "title": "重岡大毅ファンクラブ発足のご案内",
-   "url": "https://www.familyclub.jp/information/view/id/2696",
-   "targetIds": [
-    "solo-shigeoka"
-   ]
-  },
-  {
-   "id": "u57",
-   "date": "2026-12-16",
-   "category": "goods",
-   "title": "ふぉ～ゆ～ 新商品12月24日(木)より販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6127",
-   "targetIds": [
-    "four-yu"
-   ]
-  },
-  {
-   "id": "u58",
+   "id": "u-11fc5f604d1c399f",
    "date": "2026-12-16",
    "category": "goods",
    "title": "中島健人 新写真12月24日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6143",
    "targetIds": [
     "solo-kento"
-   ]
+   ],
+   "legacyId": "u58",
+   "publisher": "ファミクラストア",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "中島健人のグッズ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u36",
-   "date": "2026-12-15",
-   "category": "live",
-   "title": "藤井直樹 出演『波と暮らして』『ラストパイ』公演決定！",
-   "url": "https://starto.jp/s/p/live/10639",
+   "id": "u-3a423b882f039e03",
+   "date": "2026-12-16",
+   "category": "info",
+   "title": "中間淳太ファンクラブ発足のご案内",
+   "url": "https://www.familyclub.jp/information/view/id/2694",
    "targetIds": [
-    "solo-fujii"
-   ]
+    "solo-nakama"
+   ],
+   "legacyId": "u14",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "中間淳太のお知らせ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u44",
+   "id": "u-a3f6dd63de873d96",
+   "date": "2026-12-16",
+   "category": "goods",
+   "title": "ふぉ～ゆ～ 新商品12月24日(木)より販売決定！",
+   "url": "https://famikura-store.jp/s/j/diary/detail/6127",
+   "targetIds": [
+    "four-yu"
+   ],
+   "legacyId": "u57",
+   "publisher": "ファミクラストア",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "ふぉ〜ゆ〜のグッズ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-b0b97e3630425733",
+   "date": "2026-12-16",
+   "category": "info",
+   "title": "桐山照史ファンクラブ発足のご案内",
+   "url": "https://www.familyclub.jp/information/view/id/2695",
+   "targetIds": [
+    "solo-kiriyama"
+   ],
+   "legacyId": "u15",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "桐山照史のお知らせ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-d7727391b1766cb9",
+   "date": "2026-12-16",
+   "category": "info",
+   "title": "重岡大毅ファンクラブ発足のご案内",
+   "url": "https://www.familyclub.jp/information/view/id/2696",
+   "targetIds": [
+    "solo-shigeoka"
+   ],
+   "legacyId": "u16",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "重岡大毅のお知らせ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-cf18f37f9726e63f",
    "date": "2026-12-15",
    "category": "appearance",
    "title": "佐藤アツヒロ FamiMallファンクラブ会員限定「アツヒロのクリスマス生配信」12月24日(木)19:00からFAMILY CLUB onlineにて生配信！",
    "url": "https://online.familyclub.jp/s/jno/page/fco_satoatsuhiro_Xmas",
    "targetIds": [
     "solo-sato-atsuhiro"
-   ]
+   ],
+   "legacyId": "u44",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "「アツヒロのクリスマス生配信」の開催が決定いたしました！クリスマスイブは一緒に楽しい時間を過ごしましょう | FAMILY CLUB online",
+   "summaryKind": "page"
   },
   {
-   "id": "u59",
+   "id": "u-e887b230fb5cfbe7",
+   "date": "2026-12-15",
+   "category": "live",
+   "title": "藤井直樹 出演『波と暮らして』『ラストパイ』公演決定！",
+   "url": "https://starto.jp/s/p/live/10639",
+   "targetIds": [
+    "solo-fujii"
+   ],
+   "legacyId": "u36",
+   "publisher": "STARTO公式",
+   "attachments": [],
+   "summary": "【出演：藤井直樹】日程：2027.04.16-2027.04.25／公演スケジュール・会場・チケット情報を掲載しております。",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-fdb621a42d3194e0",
    "date": "2026-12-15",
    "category": "goods",
    "title": "Kis-My-Ft2 新写真12月23日(水)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6069",
    "targetIds": [
     "kis-my-ft2"
-   ]
+   ],
+   "legacyId": "u59",
+   "publisher": "ファミクラストア",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "Kis-My-Ft2のグッズ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u-aHR0cHM6Ly9mYW1p",
-   "date": "2026-12-14",
-   "category": "goods",
-   "title": "【MERCH MARKET】「Travis Japan Concert Tour 2027 Jewelry Basket」オフィシャルグッズ",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6148?cd=shop_info",
-   "targetIds": [
-    "travis-japan"
-   ]
-  },
-  {
-   "id": "u31",
-   "date": "2026-12-14",
-   "category": "goods",
-   "title": "「Snow Man DOME TOUR 2026-2027 ALL SUITE」東京公演グッズ販売情報",
-   "url": "https://starto.jp/s/p/live/10578?tab=goods",
-   "targetIds": [
-    "snow-man"
-   ]
-  },
-  {
-   "id": "u72",
+   "id": "u-cbfa88448984d01b",
    "date": "2026-12-14",
    "category": "appearance",
    "title": "上田竜也 主演「嬉野洋菓子店へようこそ」2027年初夏 公開決定！",
    "url": "https://ureshino-movie.com/",
    "targetIds": [
     "solo-ueda"
-   ]
+   ],
+   "legacyId": "u72",
+   "publisher": "ureshino-movie.com",
+   "attachments": [],
+   "summary": "阪元裕吾監督（『ベイビーわるきゅーれ』シリーズ）×上田竜也初タッグ作！2027年にスイーツ界の新たな主役、誕生！？",
+   "summaryKind": "page"
   },
   {
-   "id": "u37",
-   "date": "2026-12-13",
-   "category": "live",
-   "title": "濵田崇裕 主演 ミュージカル『ヘブン・キャン・ウェイト』公演決定！",
-   "url": "https://starto.jp/s/p/live/10638",
+   "id": "u-f64fdcd9250c8050",
+   "date": "2026-12-14",
+   "category": "goods",
+   "title": "「Snow Man DOME TOUR 2026-2027 ALL SUITE」東京公演グッズ販売情報",
+   "url": "https://starto.jp/s/p/live/10578?tab=goods",
    "targetIds": [
-    "solo-hamada"
-   ]
+    "snow-man"
+   ],
+   "legacyId": "u31",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/0e6/19a59639ea2e7c38bf65354e5ac38.png",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/p/snowman2627ip-hafto/",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://t.pia.jp/help/",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "【Snow Man】日程：2026.10.30-2027.01.07／公演スケジュール・会場・チケット・グッズ情報を掲載しております。",
+   "summaryKind": "page"
   },
   {
-   "id": "u66",
+   "id": "u-f7bf90004f882131",
+   "date": "2026-12-14",
+   "category": "goods",
+   "title": "【MERCH MARKET】「Travis Japan Concert Tour 2027 Jewelry Basket」オフィシャルグッズ",
+   "url": "https://famikura-store.jp/s/j/diary/detail/6148?cd=shop_info",
+   "targetIds": [
+    "travis-japan"
+   ],
+   "legacyId": "u-aHR0cHM6Ly9mYW1p",
+   "publisher": "ファミクラストア",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "Travis Japanのグッズ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-8da816b807c041cd",
    "date": "2026-12-13",
    "category": "appearance",
    "title": "小島健 出演「DYS CASCADE-連鎖する猟奇殺人-」MBS/TBSにて2027年1月6日(水)より放送決定！",
    "url": "https://www.mbs.jp/dyscascade/",
    "targetIds": [
     "ae-group:小島健"
-   ]
+   ],
+   "legacyId": "u66",
+   "publisher": "MBS",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.mbs.jp/dyscascade/images/og-image2.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "高梨臨が女性刑事役で単独主演！過去から現在へ猟奇殺人が連鎖する、戦慄のクライム・サスペンスが幕を開ける！2027年1月5日（火）よりMBS/TBSドラマイズム枠…",
+   "summaryKind": "page"
   },
   {
-   "id": "u67",
+   "id": "u-a4cecf9ce8f0e2e5",
+   "date": "2026-12-13",
+   "category": "live",
+   "title": "濵田崇裕 主演 ミュージカル『ヘブン・キャン・ウェイト』公演決定！",
+   "url": "https://starto.jp/s/p/live/10638",
+   "targetIds": [
+    "solo-hamada"
+   ],
+   "legacyId": "u37",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/656/e9431ff1a40579ec95f3a27133e0c.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "【主演：濵田崇裕】日程：2027.03.09-2027.04.11／公演スケジュール・会場・チケット情報を掲載しております。",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-4e204d702767be5e",
    "date": "2026-12-12",
    "category": "appearance",
    "title": "髙地優吾 2027年1月9日(土)より日本テレビ系で放送開始「カフネ」出演決定！",
    "url": "https://www.ntv.co.jp/cafune/",
    "targetIds": [
     "sixtones:髙地優吾"
-   ]
+   ],
+   "legacyId": "u67",
+   "publisher": "日本テレビ",
+   "attachments": [],
+   "summary": "「一緒に生きよう。あなたがいると、きっとおいしい。」――。傷つき、人生に迷うふたりが、「食」を通じて前を向くあたたかな再生の物語…2025年本屋大賞受賞作、",
+   "summaryKind": "page"
   },
   {
-   "id": "u38",
-   "date": "2026-12-11",
-   "category": "appearance",
-   "title": "相葉雅紀 出演 READING HIGH noir『THANATOS～タナトス～』12月20日(日)17:00 最終公演をFAMILY CLUB onlineにて生配信！",
-   "url": "https://online.familyclub.jp/s/jno/page/fco_RHnoir_thanatos2026",
-   "targetIds": [
-    "solo-aiba"
-   ]
-  },
-  {
-   "id": "u60",
-   "date": "2026-12-11",
-   "category": "goods",
-   "title": "Hey! Say! JUMP 新写真12月19日(土)より販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6077",
-   "targetIds": [
-    "hey-say-jump"
-   ]
-  },
-  {
-   "id": "u68",
-   "date": "2026-12-11",
-   "category": "appearance",
-   "title": "今江大地 出演「今江大地の日本全国ラーメンTimeオーバー」北陸朝日放送にて12月14日(月) 放送決定！",
-   "url": "https://www.hab.co.jp/information/ramentimeover/",
-   "targetIds": [
-    "solo-imae"
-   ]
-  },
-  {
-   "id": "u82",
+   "id": "u-34d8a7e292a3bfd4",
    "date": "2026-12-11",
    "category": "info",
    "title": "弊社契約タレント 加藤シゲアキ（NEWS）に関するご報告",
    "url": "https://starto.jp/s/p/news/detail/101099?artist=",
    "targetIds": [
     "news:加藤シゲアキ"
-   ]
+   ],
+   "legacyId": "u82",
+   "publisher": "STARTO公式",
+   "attachments": [],
+   "summary": "弊社契約タレント加藤シゲアキにつきまして、体調不良により一定期間活動を休止し、治療に",
+   "summaryKind": "page"
   },
   {
-   "id": "u62",
+   "id": "u-5db2574333e1f8c6",
+   "date": "2026-12-11",
+   "category": "appearance",
+   "title": "今江大地 出演「今江大地の日本全国ラーメンTimeオーバー」北陸朝日放送にて12月14日(月) 放送決定！",
+   "url": "https://www.hab.co.jp/information/ramentimeover/",
+   "targetIds": [
+    "solo-imae"
+   ],
+   "legacyId": "u68",
+   "publisher": "hab.co.jp",
+   "attachments": [
+    {
+     "label": "詳しくはこちら",
+     "url": "https://www.hab.co.jp/_wp/wp-content/uploads/2026/12/d07f5e8d7e2eba7a5851d8bf0842c2c4.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "summary": "テレビ朝日系列【HAB北陸朝日放送】公式サイト。テレビ番組、アナウンサー紹介、ニュース、天気、イベント、プレゼント情報など、",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-856d09f70cba1a7c",
+   "date": "2026-12-11",
+   "category": "goods",
+   "title": "Hey! Say! JUMP 新写真12月19日(土)より販売決定！",
+   "url": "https://famikura-store.jp/s/j/diary/detail/6077",
+   "targetIds": [
+    "hey-say-jump"
+   ],
+   "legacyId": "u60",
+   "publisher": "ファミクラストア",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "Hey! Say! JUMPのグッズ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-de1ef88e51c673c5",
+   "date": "2026-12-11",
+   "category": "appearance",
+   "title": "相葉雅紀 出演 READING HIGH noir『THANATOS～タナトス～』12月20日(日)17:00 最終公演をFAMILY CLUB onlineにて生配信！",
+   "url": "https://online.familyclub.jp/s/jno/page/fco_RHnoir_thanatos2026",
+   "targetIds": [
+    "solo-aiba"
+   ],
+   "legacyId": "u38",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "相葉雅紀の出演情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-a4f9b54237ab37fc",
    "date": "2026-12-08",
    "category": "goods",
    "title": "中島健人 新写真12月16日(水)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/5969",
    "targetIds": [
     "solo-kento"
-   ]
+   ],
+   "legacyId": "u62",
+   "publisher": "ファミクラストア",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "中島健人のグッズ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u69",
+   "id": "u-bb4a8f829a0c0105",
    "date": "2026-12-08",
    "category": "appearance",
    "title": "宮舘涼太 2027年1月よりテレビ朝日系にて放送開始「アンガー０～怒曜ワイド劇場～」出演決定！",
    "url": "https://www.tv-asahi.co.jp/anger-zero/",
    "targetIds": [
     "snow-man:宮舘涼太"
-   ]
+   ],
+   "legacyId": "u69",
+   "publisher": "テレビ朝日",
+   "attachments": [],
+   "summary": "宮舘涼太の出演情報。「アンガー０～怒曜ワイド劇場～」について。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u17",
-   "date": "2026-12-07",
-   "category": "info",
-   "title": "濵田崇裕ファンクラブ入会受付開始",
-   "url": "https://www.familyclub.jp/information/view/id/2660",
-   "targetIds": [
-    "solo-hamada"
-   ]
-  },
-  {
-   "id": "u18",
-   "date": "2026-12-07",
-   "category": "info",
-   "title": "神山智洋ファンクラブ入会受付開始",
-   "url": "https://www.familyclub.jp/information/view/id/2661",
-   "targetIds": [
-    "solo-kamiyama"
-   ]
-  },
-  {
-   "id": "u39",
+   "id": "u-2e21ab7c92c00a35",
    "date": "2026-12-07",
    "category": "live",
    "title": "佐久間大介 主演「Reading Echoes『The Great Gatsby』― 彼が手に入れたすべては、たった一つの夢のためだった ―」公演決定！",
    "url": "https://starto.jp/s/p/live/10636",
    "targetIds": [
     "snow-man:佐久間大介"
-   ]
+   ],
+   "legacyId": "u39",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/6fd/aa820de3f1cca9216fb9cfffc6222.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "【主演：佐久間大介】日程：2027.02.12-2027.02.14／公演スケジュール・会場・チケット情報を掲載しております。",
+   "summaryKind": "page"
   },
   {
-   "id": "u70",
+   "id": "u-89223d8b9fc0ebec",
    "date": "2026-12-07",
    "category": "appearance",
    "title": "宮舘涼太 出演「다테님(ダテニム) Datenim」2027年1月3日(日) 日本テレビにて放送決定！",
    "url": "https://www.ntv.co.jp/topics/articles/19o0u8t6qc6ejbiup8.html",
    "targetIds": [
     "snow-man:宮舘涼太"
-   ]
+   ],
+   "legacyId": "u70",
+   "publisher": "日本テレビ",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.ntv.co.jp/topics/articles/images/x2hjptyzn8z5iqesz3r0z0z5fqvgg5.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "これまで音楽番組やバラエティ番組でSnow Manの宮舘涼太は熱い視線をK-POPアーティストから送られ、例外なく宮舘の存在感に魅了されてきた。",
+   "summaryKind": "page"
   },
   {
-   "id": "u71",
+   "id": "u-89c7590576fc6d1d",
    "date": "2026-12-07",
    "category": "appearance",
    "title": "「KEY TO LITのオールナイトニッポンX」12月19日(土) 放送決定！",
    "url": "https://news.1242.com/article/557274",
    "targetIds": [
     "key-to-lit"
-   ]
+   ],
+   "legacyId": "u71",
+   "publisher": "ニッポン放送",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://news.1242.com/wp-content/uploads/2026/12/44fe839cd679b51d6a1317e4f92d081d.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "ニッポン放送で、5人組グループ・KEY TO LITがパーソナリティを務める特別番組『KEY TO LITのオールナイトニッポンＸ（クロス）』 の放送が決定した…",
+   "summaryKind": "page"
   },
   {
-   "id": "u45",
+   "id": "u-a6e7080fcb19d9dc",
+   "date": "2026-12-07",
+   "category": "info",
+   "title": "濵田崇裕ファンクラブ入会受付開始",
+   "url": "https://www.familyclub.jp/information/view/id/2660",
+   "targetIds": [
+    "solo-hamada"
+   ],
+   "legacyId": "u17",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "濵田崇裕のお知らせ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-c342aa24a463cff1",
+   "date": "2026-12-07",
+   "category": "info",
+   "title": "神山智洋ファンクラブ入会受付開始",
+   "url": "https://www.familyclub.jp/information/view/id/2661",
+   "targetIds": [
+    "solo-kamiyama"
+   ],
+   "legacyId": "u18",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "神山智洋のお知らせ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-ddf5335a98210ec8",
    "date": "2026-12-03",
    "category": "live",
    "title": "中丸雄一 12月6日(日)開催「環境・最強・スタジアムBDF(バイオディーゼル)プロジェクトステージ」 出演決定！",
    "url": "https://www.vegalta.co.jp/",
    "targetIds": [
     "solo-nakamaru"
-   ]
+   ],
+   "legacyId": "u45",
+   "publisher": "vegalta.co.jp",
+   "attachments": [],
+   "summary": "中丸雄一のライブ・舞台情報。「環境・最強・スタジアムBDF(バイオディーゼル)プロジェクトステージ」について。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u46",
+   "id": "u-72bfa9ff4fa1a86b",
    "date": "2026-12-02",
    "category": "live",
    "title": "Aぇ! group 2027年2月7日(日) 開催「ユニ春！ライブ 2027」出演決定！",
    "url": "https://www.usj.co.jp/web/ja/jp/events/students/spring-2027/live",
    "targetIds": [
     "ae-group"
-   ]
+   ],
+   "legacyId": "u46",
+   "publisher": "usj.co.jp",
+   "attachments": [],
+   "summary": "異なる表情を持つさまざまなエリアは、感動がいっぱいの別世界。ハリウッドの超大作映画をテーマにした興奮のライドや人気キャラクターたちのショーなど、",
+   "summaryKind": "page"
   },
   {
-   "id": "u47",
+   "id": "u-c3051133f39f2e8c",
    "date": "2026-12-01",
    "category": "live",
    "title": "加藤シゲアキがファシリテーターを務める音楽ライブ「S-POP LIVE」第3回 2027年2月6日(土) 開催決定！",
    "url": "https://s-poplive.jp/",
    "targetIds": [
     "news:加藤シゲアキ"
-   ]
+   ],
+   "legacyId": "u47",
+   "publisher": "s-poplive.jp",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://s-poplive.jp/assets/common/img/meta/og.jpg?y=27",
+     "kind": "image"
+    },
+    {
+     "label": "動画",
+     "url": "https://youtu.be/54HEW9hCRyE",
+     "kind": "video"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/t/s-poplive-vol3/",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "加藤シゲアキのライブ・舞台情報。「S-POP LIVE」について、2027年2月6日の日程が案内されています。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u73",
+   "id": "u-deb8444cff3704d2",
    "date": "2026-12-01",
    "category": "appearance",
    "title": "松田元太 猪狩蒼弥 2027年3月19日(金) 公開 映画「マッシュル」 出演決定！",
@@ -1527,222 +2148,446 @@
    "targetIds": [
     "travis-japan:松田元太",
     "key-to-lit:猪狩蒼弥"
-   ]
+   ],
+   "legacyId": "u73",
+   "publisher": "東宝",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://mashle.toho-movie.jp/images/og3.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "2027年3月19日（金）公開！週刊少年ジャンプ（集英社）にて連載された全世界累計発行部数1,200万部を誇る甲本一の大人気漫画「マッシュル-MASHLE-」が…",
+   "summaryKind": "page"
   },
   {
-   "id": "u48",
+   "id": "u-10039fc66452f8a2",
    "date": "2026-11-29",
    "category": "live",
    "title": "佐藤アツヒロ「Acoustic Event White Kiss Atsuhiro Sato 2027」公演決定！",
    "url": "https://kyodotokyo.com/WhiteKiss2027/",
    "targetIds": [
     "solo-sato-atsuhiro"
-   ]
+   ],
+   "legacyId": "u48",
+   "publisher": "kyodotokyo.com",
+   "attachments": [
+    {
+     "label": "チケット",
+     "url": "https://tickets.kyodotokyo.com/WhiteKiss2027",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "佐藤アツヒロのライブ・舞台情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u83",
+   "id": "u-de09170af3610522",
    "date": "2026-11-29",
    "category": "info",
    "title": "timeleszのカウントダウン公演への出演について",
    "url": "https://starto.jp/s/p/news/detail/101029?artist=",
    "targetIds": [
     "timelesz"
-   ]
+   ],
+   "legacyId": "u83",
+   "publisher": "STARTO公式",
+   "attachments": [],
+   "summary": "いつも弊社所属アーティストを応援いただき、誠にありがとうございます。 弊社主催の年末のカウントダウン公演につきまして、timeleszの今後の活動",
+   "summaryKind": "page"
   },
   {
-   "id": "u74",
+   "id": "u-b95ffa1c3c456bc2",
    "date": "2026-11-27",
    "category": "appearance",
    "title": "ラウール 2027年3月12日(金) 公開「ダーウィンズゲーム」出演決定！",
    "url": "https://darwinsgame-movie.com/",
    "targetIds": [
     "snow-man:ラウール"
-   ]
+   ],
+   "legacyId": "u74",
+   "publisher": "darwinsgame-movie.com",
+   "attachments": [
+    {
+     "label": "チケット",
+     "url": "https://animate-ticket.com/events/392",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "累計発行部数1000万部超えの大人気漫画『ダーウィンズゲーム』を実写映画化！出演：中川大志、Kōki,、畑芽育、神尾楓珠、山本耕史 3月12日（金）全国公開",
+   "summaryKind": "page"
   },
   {
-   "id": "u40",
+   "id": "u-3ee37df4709575fc",
    "date": "2026-11-24",
    "category": "live",
    "title": "「ふぉ〜ゆ〜シン喜劇2027」公演スケジュール&会員チケット情報",
    "url": "https://starto.jp/s/p/live/10629",
    "targetIds": [
     "four-yu"
-   ]
+   ],
+   "legacyId": "u40",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/c76/d902ebced7d6a9b6f27b92ba6af95.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "【主演：ふぉ〜ゆ〜】日程：2027.03.26-2027.04.11／公演スケジュール・会場・チケット情報を掲載しております。",
+   "summaryKind": "page"
   },
   {
-   "id": "u75",
+   "id": "u-4049109dc5b9d070",
    "date": "2026-11-24",
    "category": "appearance",
    "title": "原嘉孝 ナレーション出演「アジア制覇への軌跡 -バレーボール男子日本代表 GRIT-」2027年1月22日(金) 公開決定！",
    "url": "https://volley-movie.jp/",
    "targetIds": [
     "timelesz:原嘉孝"
-   ]
+   ],
+   "legacyId": "u75",
+   "publisher": "volley-movie.jp",
+   "attachments": [
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/094870",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "【バレーボール男子日本代表】日本中を沸かせたあの熱気と興奮がスクリーンによみがえる！ 2026年の闘いに密着したドキュメンタリー映画。",
+   "summaryKind": "page"
   },
   {
-   "id": "u41",
-   "date": "2026-11-18",
-   "category": "live",
-   "title": "冨岡健翔 出演「CRAZY THOUGHT」公演決定！",
-   "url": "https://www.boulevard-tokyo.com/new-work/",
-   "targetIds": [
-    "solo-tomioka"
-   ]
-  },
-  {
-   "id": "u76",
+   "id": "u-52b05caac46b8101",
    "date": "2026-11-18",
    "category": "appearance",
    "title": "大橋和也 主演「踊れ！アニソンボーイズ」2027年5月14日(金) 公開決定！",
    "url": "https://www.culture-pub.jp/anisonboys_movie/",
    "targetIds": [
     "naniwa-danshi:大橋和也"
-   ]
+   ],
+   "legacyId": "u76",
+   "publisher": "文化放送",
+   "attachments": [],
+   "summary": "大橋和也主演最新作。暴走族総長、目指せ！アニソンダンスバトルで高校生日本一！全力夢中の青春エンターテインメント誕生！",
+   "summaryKind": "page"
   },
   {
-   "id": "u42",
+   "id": "u-6322f15dda076bfe",
+   "date": "2026-11-18",
+   "category": "live",
+   "title": "冨岡健翔 出演「CRAZY THOUGHT」公演決定！",
+   "url": "https://www.boulevard-tokyo.com/new-work/",
+   "targetIds": [
+    "solo-tomioka"
+   ],
+   "legacyId": "u41",
+   "publisher": "boulevard-tokyo.com",
+   "attachments": [],
+   "summary": "冨岡健翔のライブ・舞台情報。「CRAZY THOUGHT」について。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
+  },
+  {
+   "id": "u-243ee56739b3ef34",
    "date": "2026-11-17",
    "category": "live",
    "title": "丸山隆平 主演 ブロードウェイミュージカル『ヘドウィグ・アンド・アングリーインチ』公演スケジュール&会員チケット情報",
    "url": "https://starto.jp/s/p/live/10628",
    "targetIds": [
     "super-eight:丸山隆平"
-   ]
+   ],
+   "legacyId": "u42",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/b8d/0ae07720f88bb96899e5a6aef39ee.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "【主演：丸山隆平】日程：2027.02.20-2027.03.29／公演スケジュール・会場・チケット情報を掲載しております。",
+   "summaryKind": "page"
   },
   {
-   "id": "u84",
+   "id": "u-c250eb4cf67a0fe1",
    "date": "2026-11-10",
    "category": "info",
    "title": "加藤シゲアキに関するご報告",
    "url": "https://starto.jp/s/p/news/detail/100466?artist=",
    "targetIds": [
     "news:加藤シゲアキ"
-   ]
+   ],
+   "legacyId": "u84",
+   "publisher": "STARTO公式",
+   "attachments": [],
+   "summary": "⽴冬の候、皆様におかれましてはますますご清祥のこととお慶び申し上げます。 平素は格別のご⾼配を賜り、厚く御礼申し上げます。 私事で恐縮ではご",
+   "summaryKind": "page"
   },
   {
-   "id": "u49",
+   "id": "u-5636991e39e6f5a2",
    "date": "2026-11-07",
    "category": "live",
    "title": "ふぉ～ゆ～「あなたの空ケースに、CDを埋めさせてください。」開催決定！",
    "url": "https://www.teichiku.co.jp/artist/4U/",
    "targetIds": [
     "four-yu"
-   ]
+   ],
+   "legacyId": "u49",
+   "publisher": "teichiku.co.jp",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.teichiku.co.jp/artist/4U/images/private/main-image.jpg?_=1789717438044",
+     "kind": "image"
+    }
+   ],
+   "summary": "堂本光一氏プロデュース メジャーデビューシングル『BLOOM WORLD』リリース＆カラオケ楽曲大量配信記念！ JOYSOUNDでうたスキにログインし、",
+   "summaryKind": "page"
   },
   {
-   "id": "u50",
-   "date": "2026-11-06",
-   "category": "live",
-   "title": "小山慶一郎「CHOI集会 〜ごちそうさま〜 全国!? Zeppツアー in クリスマス 2026」神奈川・大阪・福岡公演 一般プレイガイド情報",
-   "url": "https://starto.jp/s/p/live/10585?tab=ticket",
-   "targetIds": [
-    "news:小山慶一郎"
-   ]
-  },
-  {
-   "id": "u85",
+   "id": "u-16f60bc97147fab4",
    "date": "2026-11-06",
    "category": "info",
    "title": "佐々木大光（KEY TO LIT）に関するご報告",
    "url": "https://starto.jp/s/p/news/detail/100775?artist=",
    "targetIds": [
     "key-to-lit:佐々木大光"
-   ]
+   ],
+   "legacyId": "u85",
+   "publisher": "STARTO公式",
+   "attachments": [],
+   "summary": "平素は格別のご高配を賜り厚く御礼申し上げます。 弊社契約タレントの佐々木大光につきまして、先日、急な膝の違和感を覚えたため、医師の診察を受け",
+   "summaryKind": "page"
   },
   {
-   "id": "u77",
+   "id": "u-42193b49fa976bdc",
+   "date": "2026-11-06",
+   "category": "live",
+   "title": "小山慶一郎「CHOI集会 〜ごちそうさま〜 全国!? Zeppツアー in クリスマス 2026」神奈川・大阪・福岡公演 一般プレイガイド情報",
+   "url": "https://starto.jp/s/p/live/10585?tab=ticket",
+   "targetIds": [
+    "news:小山慶一郎"
+   ],
+   "legacyId": "u50",
+   "publisher": "STARTO公式",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/9c3/bbb0b836eea623bd22be7ddac7a74.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "【小山慶一郎】日程：2026.12.08-2026.12.25／公演スケジュール・会場・チケット情報を掲載しております。",
+   "summaryKind": "page"
+  },
+  {
+   "id": "u-67ef1e3abd40c667",
    "date": "2026-11-05",
    "category": "appearance",
    "title": "松村北斗 主演「まだ見ぬ君へ」2027年4月2日(金) 公開決定！",
    "url": "https://movies.shochiku.co.jp/madaminukimie/",
    "targetIds": [
     "sixtones:松村北斗"
-   ]
+   ],
+   "legacyId": "u77",
+   "publisher": "松竹",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://movies.shochiku.co.jp/madaminukimie/images/og.png",
+     "kind": "image"
+    }
+   ],
+   "summary": "2027年4月2日（金）公開！大林利江子による小説『副音声 まだ見ぬ君へ』（河出書房新社）映画化が決定！2027 年春、日本中が優しい涙に包まれる――。",
+   "summaryKind": "page"
   },
   {
-   "id": "u52",
+   "id": "u-7171d582621496b3",
    "date": "2026-10-28",
    "category": "live",
    "title": "中島健人「COUNTDOWN JAPAN 26/27」12月30日(水) 出演決定！",
    "url": "https://countdownjapan.jp",
    "targetIds": [
     "solo-kento"
-   ]
+   ],
+   "legacyId": "u52",
+   "publisher": "countdownjapan.jp",
+   "attachments": [],
+   "summary": "中島健人のライブ・舞台情報。「COUNTDOWN JAPAN 26/27」について。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback"
   },
   {
-   "id": "u78",
+   "id": "u-bd3859c679849fb9",
    "date": "2026-10-26",
    "category": "appearance",
    "title": "髙橋海人 初主演映画「プリズム」2027年3月5日(金) 公開決定！",
    "url": "https://www.culture-pub.jp/prism/",
    "targetIds": [
     "king-and-prince:髙橋海人"
-   ]
+   ],
+   "legacyId": "u78",
+   "publisher": "文化放送",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.culture-pub.jp/prism/images/ogimg2.jpg",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/094998",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/094998?from=official",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "髙橋海人、映画初主演！生きる希望を失った元ダンサーと受刑者たち─ダンスを通じて人生を取り戻そうとする「再生と絆」の物語。原案・監督：針生悠伺。",
+   "summaryKind": "page"
   },
   {
-   "id": "u501",
+   "id": "u-d6414d62235d59c3",
    "date": "2026-10-25",
    "category": "live",
    "title": "Aぇ! group「あっちこっちAぇ! 感謝祭 祝・全国制覇ニッポンAぇ! とこアワード」2027年1月28日(木) 公演決定！",
    "url": "https://www.asahi.co.jp/acchikocchi/event/",
    "targetIds": [
     "ae-group"
-   ]
+   ],
+   "legacyId": "u501",
+   "publisher": "asahi.co.jp",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.asahi.co.jp/acchikocchi/event/img/og.png",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/v/acchikocchi27tv/",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/t/acchikocchi-event/",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "1日限りのスペシャルイベント『あっちこっちAぇ! 感謝祭 祝・全国制覇ニッポンAぇ! とこアワード』2027年1月28日（木）開催！」",
+   "summaryKind": "page"
   },
   {
-   "id": "u502",
+   "id": "u-b8e0ddfa6b0974fa",
    "date": "2026-10-23",
    "category": "appearance",
    "title": "なにわ男子「5th Anniversary なにわ男子とふぁむmeeting」11月12日(木) 18:00からFAMILY CLUB onlineにて生配信！",
    "url": "https://online.familyclub.jp/s/jno/page/fco_naniwatofammeeting",
    "targetIds": [
     "naniwa-danshi"
-   ]
+   ],
+   "legacyId": "u502",
+   "publisher": "FAMILY CLUB",
+   "attachments": [],
+   "summary": "なにわ男子となにふぁむだけの楽しい時間を過ごしましょう！！！！！！！ | FAMILY CLUB online",
+   "summaryKind": "page"
   },
   {
-   "id": "u79",
+   "id": "u-2283b36e3c70e2dc",
    "date": "2026-09-23",
    "category": "appearance",
    "title": "佐野晶哉 11月27日(金) 公開 映画「君の話」出演決定！",
    "url": "https://movies.shochiku.co.jp/kimino-hanashi/",
    "targetIds": [
     "ae-group:佐野晶哉"
-   ]
+   ],
+   "legacyId": "u79",
+   "publisher": "松竹",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://movies.shochiku.co.jp/kimino-hanashi/images/og3.png",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/093817",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "絶賛上映中！北村匠海＆出口夏希 目の前に現れたのは、「記憶の中」にしか存在しないはずの彼女。これは、忘れることのできない愛の物語。",
+   "summaryKind": "page"
   },
   {
-   "id": "u80",
+   "id": "u-08a017f29ef85413",
    "date": "2026-09-17",
    "category": "appearance",
    "title": "永瀬廉 出演「ハッピーリスト」2027年2月5日(金) 公開決定！",
    "url": "https://happylist.asmik-ace.co.jp",
    "targetIds": [
     "king-and-prince:永瀬廉"
-   ]
+   ],
+   "legacyId": "u80",
+   "publisher": "happylist.asmik-ace.co.jp",
+   "attachments": [
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/094216?from=official",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/094216",
+     "kind": "ticket"
+    }
+   ],
+   "summary": "2027年2月5日(金)全国公開｜阿部寛×#永瀬廉 初共演 40年ぶりに社会へでた《人生の新人》と、夢も目標も持てずにいる《人生の迷子》岬。",
+   "summaryKind": "page"
   },
   {
-   "id": "u86",
+   "id": "u-64ddf124f78be892",
    "date": "2026-08-30",
    "category": "info",
    "title": "弊社契約タレント藤井流星・小瀧望（WEST.）に関するご報告",
    "url": "https://starto.jp/s/p/news/detail/100714?artist=",
    "targetIds": [
     "twiine"
-   ]
+   ],
+   "legacyId": "u86",
+   "publisher": "STARTO公式",
+   "attachments": [],
+   "summary": "平素は格別のご高配を賜り厚く御礼申し上げます。 弊社契約タレントの藤井流星および小瀧望は、 WEST.を脱退することとなりましたのでご報告申",
+   "summaryKind": "page"
   }
  ],
  "schedules": [
   {
-   "id": "s14",
+   "id": "s-5a7454a6bcf00dae",
    "date": "2026-12-29",
    "kind": "broadcast",
    "title": "深澤辰哉 MC「カッコつけたい男たち」12月29日(火) TBSにて放送決定！",
    "url": "https://www.tbs.co.jp/onair/kakkotsuketaimens/",
    "targetIds": [
     "snow-man:深澤辰哉"
+   ],
+   "legacyId": "s14",
+   "publisher": "TBS",
+   "summary": "深澤辰哉の出演情報。「カッコつけたい男たち」について。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.tbs.co.jp/onair/__media__/16225.jpg",
+     "kind": "image"
+    }
    ]
   },
   {
-   "id": "s4",
+   "id": "s-43d2cb5c9a138a41",
    "date": "2027-01-01",
    "kind": "broadcast",
    "title": "ジェシー 田中樹 MC「ジェシー&樹のJ3 ～予測不能ジャーニー～」2027年1月1日(金・祝) TBSにて放送決定！",
@@ -1750,110 +2595,238 @@
    "targetIds": [
     "sixtones:ジェシー",
     "sixtones:田中樹"
+   ],
+   "legacyId": "s4",
+   "publisher": "TBS",
+   "summary": "ジェシー・田中樹の出演情報。「ジェシー&樹のJ3 ～予測不能ジャーニー～」について、2027年1月1日の日程が案内されています。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.tbs.co.jp/onair/__media__/17062.jpg",
+     "kind": "image"
+    }
    ]
   },
   {
-   "id": "s15",
+   "id": "s-3411b0471c8c0d94",
    "date": "2027-01-03",
    "kind": "broadcast",
    "title": "「横山裕の開運！SUPER新年会2027」カンテレ/フジテレビ系にて2027年1月3日(日) 放送決定！",
    "url": "https://www.ktv.jp/supershinnenkai/",
    "targetIds": [
     "super-eight:横山裕"
-   ]
+   ],
+   "legacyId": "s15",
+   "publisher": "カンテレ",
+   "summary": "横山裕の出演情報。「横山裕の開運！SUPER新年会2027」について、2027年1月3日の日程が案内されています。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback",
+   "attachments": []
   },
   {
-   "id": "s18",
+   "id": "s-591014c5a4b7252d",
    "date": "2027-01-03",
    "kind": "broadcast",
    "title": "宮舘涼太 出演「다테님(ダテニム) Datenim」2027年1月3日(日) 日本テレビにて放送決定！",
    "url": "https://www.ntv.co.jp/topics/articles/19o0u8t6qc6ejbiup8.html",
    "targetIds": [
     "snow-man:宮舘涼太"
+   ],
+   "legacyId": "s18",
+   "publisher": "日本テレビ",
+   "summary": "これまで音楽番組やバラエティ番組でSnow Manの宮舘涼太は熱い視線をK-POPアーティストから送られ、例外なく宮舘の存在感に魅了されてきた。",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.ntv.co.jp/topics/articles/images/x2hjptyzn8z5iqesz3r0z0z5fqvgg5.jpg",
+     "kind": "image"
+    }
    ]
   },
   {
-   "id": "s16",
+   "id": "s-efed16e970e093a0",
    "date": "2027-01-06",
    "kind": "broadcast",
    "title": "小島健 出演「DYS CASCADE-連鎖する猟奇殺人-」MBS/TBSにて2027年1月6日(水)より放送決定！",
    "url": "https://www.mbs.jp/dyscascade/",
    "targetIds": [
     "ae-group:小島健"
+   ],
+   "legacyId": "s16",
+   "publisher": "MBS",
+   "summary": "高梨臨が女性刑事役で単独主演！過去から現在へ猟奇殺人が連鎖する、戦慄のクライム・サスペンスが幕を開ける！2027年1月5日（火）よりMBS/TBSドラマイズム枠…",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.mbs.jp/dyscascade/images/og-image2.jpg",
+     "kind": "image"
+    }
    ]
   },
   {
-   "id": "s17",
+   "id": "s-963844363d91dde8",
    "date": "2027-01-09",
    "kind": "broadcast",
    "title": "髙地優吾 2027年1月9日(土)より日本テレビ系で放送開始「カフネ」出演決定！",
    "url": "https://www.ntv.co.jp/cafune/",
    "targetIds": [
     "sixtones:髙地優吾"
-   ]
+   ],
+   "legacyId": "s17",
+   "publisher": "日本テレビ",
+   "summary": "「一緒に生きよう。あなたがいると、きっとおいしい。」――。傷つき、人生に迷うふたりが、「食」を通じて前を向くあたたかな再生の物語…2025年本屋大賞受賞作、",
+   "summaryKind": "page",
+   "attachments": []
   },
   {
-   "id": "s10",
+   "id": "s-b112a4a878b96003",
    "date": "2027-01-15",
    "kind": "release",
    "title": "20th Century 新曲「表裏」テレビ東京系ドラマ9「地検のS」主題歌決定＆2027年1月15日(金) 配信リリース決定！",
    "url": "https://mentrecording.jp/20thcentury/news/detail.php?id=1137849",
    "targetIds": [
     "20th-century"
+   ],
+   "legacyId": "s10",
+   "publisher": "MENT RECORDING",
+   "summary": "「20th Century Live Tour 2026 ～唄う人 踊る人～」の映像作品が発売決定！さらに、",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "http://mentrecording.jp/20thcentury/sns.png",
+     "kind": "image"
+    }
    ]
   },
   {
-   "id": "s21",
+   "id": "s-614dc1b2932d26c5",
    "date": "2027-01-22",
    "kind": "appearance",
    "title": "原嘉孝 ナレーション出演「アジア制覇への軌跡 -バレーボール男子日本代表 GRIT-」2027年1月22日(金) 公開決定！",
    "url": "https://volley-movie.jp/",
    "targetIds": [
     "timelesz:原嘉孝"
+   ],
+   "legacyId": "s21",
+   "publisher": "volley-movie.jp",
+   "summary": "【バレーボール男子日本代表】日本中を沸かせたあの熱気と興奮がスクリーンによみがえる！ 2026年の闘いに密着したドキュメンタリー映画。",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/094870",
+     "kind": "ticket"
+    }
    ]
   },
   {
-   "id": "s144",
+   "id": "s-fe21628252e4415d",
    "date": "2027-01-28",
    "kind": "live",
    "title": "Aぇ! group「あっちこっちAぇ! 感謝祭 祝・全国制覇ニッポンAぇ! とこアワード」2027年1月28日(木) 公演決定！",
    "url": "https://www.asahi.co.jp/acchikocchi/event/",
    "targetIds": [
     "ae-group"
+   ],
+   "legacyId": "s144",
+   "publisher": "asahi.co.jp",
+   "summary": "1日限りのスペシャルイベント『あっちこっちAぇ! 感謝祭 祝・全国制覇ニッポンAぇ! とこアワード』2027年1月28日（木）開催！」",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.asahi.co.jp/acchikocchi/event/img/og.png",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/v/acchikocchi27tv/",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/t/acchikocchi-event/",
+     "kind": "ticket"
+    }
    ]
   },
   {
-   "id": "s25",
+   "id": "s-8065260d9b60cc0c",
    "date": "2027-02-05",
    "kind": "appearance",
    "title": "永瀬廉 出演「ハッピーリスト」2027年2月5日(金) 公開決定！",
    "url": "https://happylist.asmik-ace.co.jp",
    "targetIds": [
     "king-and-prince:永瀬廉"
+   ],
+   "legacyId": "s25",
+   "publisher": "happylist.asmik-ace.co.jp",
+   "summary": "2027年2月5日(金)全国公開｜阿部寛×#永瀬廉 初共演 40年ぶりに社会へでた《人生の新人》と、夢も目標も持てずにいる《人生の迷子》岬。",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/094216?from=official",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/094216",
+     "kind": "ticket"
+    }
    ]
   },
   {
-   "id": "s13",
+   "id": "s-b7d1b100d30b4774",
    "date": "2027-02-06",
    "kind": "live",
    "title": "加藤シゲアキがファシリテーターを務める音楽ライブ「S-POP LIVE」第3回 2027年2月6日(土) 開催決定！",
    "url": "https://s-poplive.jp/",
    "targetIds": [
     "news:加藤シゲアキ"
+   ],
+   "legacyId": "s13",
+   "publisher": "s-poplive.jp",
+   "summary": "加藤シゲアキのライブ・舞台情報。「S-POP LIVE」について、2027年2月6日の日程が案内されています。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://s-poplive.jp/assets/common/img/meta/og.jpg?y=27",
+     "kind": "image"
+    },
+    {
+     "label": "動画",
+     "url": "https://youtu.be/54HEW9hCRyE",
+     "kind": "video"
+    },
+    {
+     "label": "チケット",
+     "url": "https://w.pia.jp/t/s-poplive-vol3/",
+     "kind": "ticket"
+    }
    ]
   },
   {
-   "id": "s12",
+   "id": "s-1b77fa39ba1e6a58",
    "date": "2027-02-07",
    "kind": "live",
    "title": "Aぇ! group 2027年2月7日(日) 開催「ユニ春！ライブ 2027」出演決定！",
    "url": "https://www.usj.co.jp/web/ja/jp/events/students/spring-2027/live",
    "targetIds": [
     "ae-group"
-   ]
+   ],
+   "legacyId": "s12",
+   "publisher": "usj.co.jp",
+   "summary": "異なる表情を持つさまざまなエリアは、感動がいっぱいの別世界。ハリウッドの超大作映画をテーマにした興奮のライドや人気キャラクターたちのショーなど、",
+   "summaryKind": "page",
+   "attachments": []
   },
   {
-   "id": "s26",
+   "id": "s-d2e096ae7bfcfed8",
    "date": "2027-02-11",
    "kind": "appearance",
    "title": "道枝駿佑 主演 映画「リバイアサン」2027年2月11日(木・祝) 公開決定！",
@@ -1861,70 +2834,150 @@
    "targetIds": [
     "naniwa-danshi:道枝駿佑",
     "acees:作間龍斗"
+   ],
+   "legacyId": "s26",
+   "publisher": "東宝",
+   "summary": "2027年2月11日(木・祝)公開！希望に満ちた38名の生徒たちの、生存不可能な宇宙を舞台に起こる＜生存率1/38＞の生き残りゲーム。誰を信じ、",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/094115?from=official",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://animate-ticket.com/events/405",
+     "kind": "ticket"
+    }
    ]
   },
   {
-   "id": "s6",
+   "id": "s-4c01a8a25f6bbc59",
    "date": "2027-02-17",
    "kind": "release",
    "title": "Aぇ! group 3rd Album「ENJOYN」 2027年2月17日(水) 発売決定！",
    "url": "https://sp.universal-music.co.jp/aegroup/enjoyn/",
    "targetIds": [
     "ae-group"
-   ]
+   ],
+   "legacyId": "s6",
+   "publisher": "ユニバーサルミュージック",
+   "summary": "Aぇ! groupのリリース情報。「ENJOYN」について、2027年2月17日の日程が案内されています。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback",
+   "attachments": []
   },
   {
-   "id": "s7",
+   "id": "s-1e41f513e989c6e9",
    "date": "2027-02-17",
    "kind": "release",
    "title": "なにわ男子 12th Single「Love Is Blind」2027年2月17日(水) 発売決定！",
    "url": "https://web.storm-labels.co.jp/s/st/discography/LCCA-6325",
    "targetIds": [
     "naniwa-danshi"
+   ],
+   "legacyId": "s7",
+   "publisher": "Storm Labels",
+   "summary": "Storm Labels公式サイト。最新ニュース、CD・DVD・Blu-rayのディスコグラフィー、メディア・ライブ・プロフィールなど各情報を掲載。",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://web.storm-labels.co.jp/images/45/2e2/497a2212ea72f3d73c7a895e38b6c-10.jpg",
+     "kind": "image"
+    }
    ]
   },
   {
-   "id": "s3",
+   "id": "s-c578634896814c7a",
    "date": "2027-02-24",
    "kind": "release",
    "title": "King & Prince 8th Album「FUSION」2027年2月24日(水) 発売決定！",
    "url": "https://www.universal-music.co.jp/king-and-prince/news/2026-12-23/",
    "targetIds": [
     "king-and-prince"
+   ],
+   "legacyId": "s3",
+   "publisher": "ユニバーサルミュージック",
+   "summary": "King & Princeの8枚目のオリジナルアルバム『FUSION』が2027年2月24日（水）に発売決定！ デビュー“10年目”に突入する2027年の幕開け…",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "チケット",
+     "url": "https://www.uconnect-ticket.jp/",
+     "kind": "ticket"
+    }
    ]
   },
   {
-   "id": "s24",
+   "id": "s-a4433f601db25da2",
    "date": "2027-03-05",
    "kind": "appearance",
    "title": "髙橋海人 初主演映画「プリズム」2027年3月5日(金) 公開決定！",
    "url": "https://www.culture-pub.jp/prism/",
    "targetIds": [
     "king-and-prince:髙橋海人"
+   ],
+   "legacyId": "s24",
+   "publisher": "文化放送",
+   "summary": "髙橋海人、映画初主演！生きる希望を失った元ダンサーと受刑者たち─ダンスを通じて人生を取り戻そうとする「再生と絆」の物語。原案・監督：針生悠伺。",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://www.culture-pub.jp/prism/images/ogimg2.jpg",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/094998",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/094998?from=official",
+     "kind": "ticket"
+    }
    ]
   },
   {
-   "id": "s2",
+   "id": "s-1599ed9ed7c3c58d",
    "date": "2027-03-10",
    "kind": "release",
    "title": "中島健人 3rd Album「THE KENTY」2027年3月10日(水) 発売決定！",
    "url": "https://KentoNakajima.lnk.to/THE_KENTY_PKG",
    "targetIds": [
     "solo-kento"
-   ]
+   ],
+   "legacyId": "s2",
+   "publisher": "kentonakajima.lnk.to",
+   "summary": "中島健人のリリース情報。「THE KENTY」について、2027年3月10日の日程が案内されています。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback",
+   "attachments": []
   },
   {
-   "id": "s20",
+   "id": "s-4b913af3d649be42",
    "date": "2027-03-12",
    "kind": "appearance",
    "title": "ラウール 2027年3月12日(金) 公開「ダーウィンズゲーム」出演決定！",
    "url": "https://darwinsgame-movie.com/",
    "targetIds": [
     "snow-man:ラウール"
+   ],
+   "legacyId": "s20",
+   "publisher": "darwinsgame-movie.com",
+   "summary": "累計発行部数1000万部超えの大人気漫画『ダーウィンズゲーム』を実写映画化！出演：中川大志、Kōki,、畑芽育、神尾楓珠、山本耕史 3月12日（金）全国公開",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "チケット",
+     "url": "https://animate-ticket.com/events/392",
+     "kind": "ticket"
+    }
    ]
   },
   {
-   "id": "s19",
+   "id": "s-6c1c24d0a5d9107d",
    "date": "2027-03-19",
    "kind": "appearance",
    "title": "松田元太 猪狩蒼弥 2027年3月19日(金) 公開 映画「マッシュル」 出演決定！",
@@ -1932,77 +2985,172 @@
    "targetIds": [
     "travis-japan:松田元太",
     "key-to-lit:猪狩蒼弥"
+   ],
+   "legacyId": "s19",
+   "publisher": "東宝",
+   "summary": "2027年3月19日（金）公開！週刊少年ジャンプ（集英社）にて連載された全世界累計発行部数1,200万部を誇る甲本一の大人気漫画「マッシュル-MASHLE-」が…",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://mashle.toho-movie.jp/images/og3.png",
+     "kind": "image"
+    }
    ]
   },
   {
-   "id": "s1",
+   "id": "s-40c09ca425b7f9c7",
    "date": "2027-03-24",
    "kind": "release",
    "title": "増田貴久 出演 映画「踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ！」2027年3月24日(水) Blu-ray/DVD 発売決定！",
    "url": "https://movie-product.ponycanyon.co.jp/item190/",
    "targetIds": [
     "news:増田貴久"
-   ]
+   ],
+   "legacyId": "s1",
+   "publisher": "ポニーキャニオン",
+   "summary": "日本を代表する唯一無二のシリーズ『踊る大捜査線』。前作から14年ぶりとなる待望の劇場版最新作が、ついにBlu-ray＆DVDで登場！",
+   "summaryKind": "page",
+   "attachments": []
   },
   {
-   "id": "s23",
+   "id": "s-f77ad3f9b0ea9d6e",
    "date": "2027-04-02",
    "kind": "appearance",
    "title": "松村北斗 主演「まだ見ぬ君へ」2027年4月2日(金) 公開決定！",
    "url": "https://movies.shochiku.co.jp/madaminukimie/",
    "targetIds": [
     "sixtones:松村北斗"
+   ],
+   "legacyId": "s23",
+   "publisher": "松竹",
+   "summary": "2027年4月2日（金）公開！大林利江子による小説『副音声 まだ見ぬ君へ』（河出書房新社）映画化が決定！2027 年春、日本中が優しい涙に包まれる――。",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://movies.shochiku.co.jp/madaminukimie/images/og.png",
+     "kind": "image"
+    }
    ]
   },
   {
-   "id": "s9",
+   "id": "s-33cf6ba6f309c587",
    "date": "2027-04-07",
    "kind": "release",
    "title": "西畑大吾 主演「時給三〇〇円の死神」2027年4月7日(水) Blu-ray/DVD 発売決定！",
    "url": "https://gaga.ne.jp/jikyu-300movie/",
    "targetIds": [
     "naniwa-danshi:西畑大吾"
+   ],
+   "legacyId": "s9",
+   "publisher": "ギャガ",
+   "summary": "主演：西畑大吾 福本莉子 監督：酒井麻衣『ストロベリームーン 余命半年の恋』原作：藤まる『時給三〇〇円の死神』（双葉文庫）脚本：福田果歩『366日』 2026秋…",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://gaga.ne.jp/jikyu-300movie/assets/images/og3.png",
+     "kind": "image"
+    },
+    {
+     "label": "動画",
+     "url": "https://youtu.be/Q4jwVNJXlOk",
+     "kind": "video"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/092268",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/092268?from=official",
+     "kind": "ticket"
+    }
    ]
   },
   {
-   "id": "s11",
+   "id": "s-f4bd8fc0c2f0b335",
    "date": "2027-04-21",
    "kind": "release",
    "title": "安田章大 主演「平行と垂直」2027年4月21日(水) Blu-ray/DVD 発売決定！",
    "url": "https://www.toei-video.co.jp/heikoutosuichoku/",
    "targetIds": [
     "super-eight:安田章大"
+   ],
+   "legacyId": "s11",
+   "publisher": "東映",
+   "summary": "ずっと、ふたりで生きてきた 障がいを持つ兄と、ともに歩んできた妹ーー安田章大が製作を熱望した心に響く物語 出演：安田章大 のん 伊島空 高山トモヒロ 谷村美月…",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://toei-video.co.jp/heikoutosuichoku/images/og2.jpg",
+     "kind": "image"
+    }
    ]
   },
   {
-   "id": "s5",
+   "id": "s-8df5979833002791",
    "date": "2027-04-23",
    "kind": "release",
    "title": "松村北斗 出演 Netflixシリーズ「九条の大罪」2027年4月23日(金) Blu-ray/DVD BOX 発売決定！",
    "url": "https://sinsofkujo.toho-movie.jp/",
    "targetIds": [
     "sixtones:松村北斗"
+   ],
+   "legacyId": "s5",
+   "publisher": "東宝",
+   "summary": "2027年1月8日（金）公開！原作：真鍋昌平×主演：柳楽優弥×ドラマキャスト再集結で完全新作を映画化！モンスターコンテンツ「九条の大罪」がスクリーンで牙をむく—",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://sinsofkujo.toho-movie.jp/assets/images/share2.jpg",
+     "kind": "image"
+    },
+    {
+     "label": "チケット",
+     "url": "https://ticket.moviewalker.jp/film/093967?from=official",
+     "kind": "ticket"
+    },
+    {
+     "label": "チケット",
+     "url": "https://animate-ticket.com/events/380?utm_source=official&utm_medium=referral&utm_campaign=official_site_380",
+     "kind": "ticket"
+    }
    ]
   },
   {
-   "id": "s8",
+   "id": "s-25f3d021e5d561a4",
    "date": "2027-05-07",
    "kind": "release",
    "title": "丸山隆平 出演「LOST10」2027年5月7日(金) Blu-ray/DVD BOX 発売決定！",
    "url": "https://www.tbs.co.jp/lost10/",
    "targetIds": [
     "super-eight:丸山隆平"
-   ]
+   ],
+   "legacyId": "s8",
+   "publisher": "TBS",
+   "summary": "小駒（横浜流星） がついに ハルネ（斉藤由貴） の身柄を確保し、取り調べが本格的に始動。しかし、核心に迫れるかと思いきや、",
+   "summaryKind": "page",
+   "attachments": []
   },
   {
-   "id": "s22",
+   "id": "s-1ab7ecc6f0defcb3",
    "date": "2027-05-14",
    "kind": "appearance",
    "title": "大橋和也 主演「踊れ！アニソンボーイズ」2027年5月14日(金) 公開決定！",
    "url": "https://www.culture-pub.jp/anisonboys_movie/",
    "targetIds": [
     "naniwa-danshi:大橋和也"
-   ]
+   ],
+   "legacyId": "s22",
+   "publisher": "文化放送",
+   "summary": "大橋和也主演最新作。暴走族総長、目指せ！アニソンダンスバトルで高校生日本一！全力夢中の青春エンターテインメント誕生！",
+   "summaryKind": "page",
+   "attachments": []
   }
  ],
  "links": [
@@ -5194,8 +6342,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2026-12-26T16:01:31.569Z",
-  "lastAttemptAt": "2026-12-26T16:01:31.569Z",
+  "lastFetchAt": "2026-12-26T16:43:53.158Z",
+  "lastAttemptAt": "2026-12-26T16:43:53.158Z",
   "sources": [
    {
     "name": "starto.jp news list",
