@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>STARTO.INFO</title>
+<meta name="description" content="登録したSTARTOの人の新着情報と公式リンクをまとめる非公式サイト">
+<style>
+:root{
+  --bg:#f4f4f4; --surface:#ffffff; --ink:#111111; --muted:#555555;
+  --line:#dddddd; --bar:#111111; --bar-ink:#ffffff; --chip:#eeeeee;
+  --gray-marker:#9a9a9a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
+  background:var(--bg);color:var(--ink);font-size:17px;line-height:1.65;
+  padding-bottom:calc(64px + env(safe-area-inset-bottom));
+}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+header{
+  background:var(--bar);color:var(--bar-ink);
+  padding:calc(14px + env(safe-area-inset-top)) 16px 14px;
+}
+header h1{font-size:24px;letter-spacing:.04em;line-height:1.3}
+header .sub{font-size:14px;color:#cccccc;margin-top:2px}
+main{max-width:720px;margin:0 auto;padding:16px 16px 32px}
+section{margin-bottom:32px}
+h2{font-size:20px;margin-bottom:12px;padding-bottom:6px;border-bottom:3px solid var(--ink)}
+h3{font-size:16px;margin:20px 0 8px}
+.date-head{font-size:15px;font-weight:700;color:var(--muted);margin:18px 0 4px}
+.card{background:var(--surface);padding:14px 16px;margin-bottom:10px}
+.item{display:block;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:none}
+.item .meta{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);flex-wrap:wrap}
+.item .title{font-size:17px;font-weight:600;margin-top:2px;line-height:1.55}
+.marker{display:inline-block;width:14px;height:14px;flex:none;background:var(--gray-marker);border:1px solid #bbbbbb}
+.marker.two{background:linear-gradient(90deg,var(--c1) 50%,var(--c2) 50%)}
+.cat{background:var(--chip);padding:1px 8px;font-size:13px;font-weight:700;color:var(--ink)}
+.new-badge{background:var(--ink);color:#fff;padding:1px 8px;font-size:12px;font-weight:700;letter-spacing:.06em}
+.read .title{color:var(--muted);font-weight:500}
+.countdown{display:inline-block;background:var(--ink);color:#fff;font-weight:700;
+  padding:2px 10px;font-size:15px;min-width:92px;text-align:center}
+.sched{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.sched:last-child{border-bottom:none}
+.sched .when{flex:none;width:92px;text-align:center}
+.sched .when .d{font-size:14px;color:var(--muted);margin-top:4px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.filters button{background:var(--surface);border:1px solid var(--line);
+  min-height:44px;padding:8px 16px;font-size:15px;font-weight:600}
+.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.prompt{background:var(--surface);padding:18px 16px;margin-bottom:32px}
+.prompt p{margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;
+  min-height:48px;padding:10px 20px;font-weight:700;text-decoration:none;font-size:16px}
+.btn svg{width:20px;height:20px}
+.search{width:100%;min-height:52px;font-size:17px;padding:12px 14px;
+  border:2px solid var(--ink);background:var(--surface);color:var(--ink)}
+.row{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:none}
+.row .name{flex:1;font-weight:600;text-align:left;min-height:44px;display:flex;align-items:center;gap:10px}
+.row .name .sub{font-size:13px;color:var(--muted);font-weight:500}
+.toggle{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;color:var(--muted)}
+.toggle svg{width:22px;height:22px;transition:transform .15s}
+.toggle.open svg{transform:rotate(90deg)}
+.reg-btn{min-height:44px;padding:8px 16px;border:2px solid var(--ink);font-weight:700;font-size:15px;background:var(--surface)}
+.reg-btn.on{background:var(--ink);color:#fff}
+.members{padding-left:24px}
+.empty{color:var(--muted);padding:16px 0}
+.link-row{display:flex;align-items:center;gap:10px;min-height:52px;padding:10px 0;
+  border-bottom:1px solid var(--line);text-decoration:none}
+.link-row:last-child{border-bottom:none}
+.link-row .label{flex:1;line-height:1.5}
+.link-row svg{width:18px;height:18px;color:var(--muted);flex:none}
+.person-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.person-head .marker{width:22px;height:22px}
+.person-head h2{border:none;margin:0;padding:0;font-size:24px}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;margin-bottom:8px}
+.back svg{width:20px;height:20px}
+footer{max-width:720px;margin:0 auto;padding:0 16px 24px;color:var(--muted);font-size:13px}
+nav.tabs{
+  position:fixed;left:0;right:0;bottom:0;background:var(--surface);
+  border-top:1px solid var(--line);display:flex;
+  padding-bottom:env(safe-area-inset-bottom);z-index:10;
+}
+nav.tabs button{flex:1;min-height:60px;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:2px;font-size:13px;font-weight:700;color:var(--muted)}
+nav.tabs button svg{width:24px;height:24px}
+nav.tabs button.on{color:var(--ink);box-shadow:inset 0 3px 0 var(--ink)}
+.notice{background:var(--surface);border-left:6px solid var(--ink);padding:16px;margin-bottom:24px}
+@media (min-width:721px){ main{padding-top:24px} }
+</style>
+</head>
+<body>
+<header>
+  <h1>STARTO.INFO</h1>
+  <div class="sub" id="head-sub">読み込み中</div>
+</header>
+<main id="app"><p class="empty">読み込み中です。</p></main>
+<footer>
+  <p>STARTO.INFOは非公式のファンサイトです。情報は公開されている公式サイトをもとにしています。ファンクラブ会員ページや有料webの中身は自動検知できません。</p>
+</footer>
+<nav class="tabs" id="tabs" aria-label="メインメニュー"></nav>
+
+<script>
+"use strict";
+/* STARTO.INFO static site. Data comes from data.json next to this file. */
+var CATEGORIES = [
+  ["all", "すべて"],
+  ["live", "ライブ・舞台"],
+  ["release", "リリース"],
+  ["appearance", "出演"],
+  ["goods", "グッズ"],
+  ["info", "お知らせ"]
+];
+var CAT_LABEL = {live:"ライブ・舞台", release:"リリース", appearance:"出演",
+  goods:"グッズ", info:"お知らせ", broadcast:"出演"};
+var LINK_SECTIONS = [
+  ["公式情報", ["official"]],
+  ["ファンクラブ・web", ["fc", "fcweb"]],
+  ["動画・SNS", ["video", "sns"]],
+  ["グッズ", ["goods"]],
+  ["作品公式", ["work"]]
+];
+var ICONS = {
+  home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>',
+  calendar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  userPlus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><circle cx="10" cy="8" r="4"/><path d="M3 21c0-4 3-6 7-6s7 2 7 6"/><path d="M19 5v6M16 8h6"/></svg>',
+  info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>',
+  chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="m9 5 7 7-7 7"/></svg>',
+  back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="m15 5-7 7 7 7"/></svg>',
+  external: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M14 4h6v6M20 4 11 13"/><path d="M19 13v7H4V5h7"/></svg>'
+};
+var state = {
+  data: null, view: "home", personId: null, category: "all",
+  query: "", openGroups: {},
+  registered: load("starto-info-registered", []),
+  read: load("starto-info-read", [])
+};
+function load(key, fallback){
+  try { var v = JSON.parse(localStorage.getItem(key)); return Array.isArray(v) ? v : fallback; }
+  catch (e) { return fallback; }
+}
+function save(key, value){
+  try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
+}
+function esc(s){
+  return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+  });
+}
+function targets(){
+  var list = [];
+  state.data.groups.forEach(function(g){
+    list.push({id:g.id, name:g.name, kind:"group", group:g});
+    g.members.forEach(function(m){
+      list.push({id:g.id + ":" + m.name, name:m.name, kind:"member", group:g, member:m});
+    });
+  });
+  state.data.solos.forEach(function(s){
+    list.push({id:s.id, name:s.name, kind:"solo"});
+  });
+  return list;
+}
+function targetById(id){
+  var all = targets();
+  for (var i = 0; i < all.length; i++) if (all[i].id === id) return all[i];
+  return null;
+}
+function markerHtml(t){
+  var m = t && t.member;
+  if (m && m.colors && m.colors.length === 2)
+    return '<span class="marker two" style="--c1:' + esc(m.colors[0]) + ';--c2:' + esc(m.colors[1]) + '"></span>';
+  if (m && m.color)
+    return '<span class="marker" style="background:' + esc(m.color) + '"></span>';
+  return '<span class="marker"></span>';
+}
+function isRegistered(id){ return state.registered.indexOf(id) >= 0; }
+function matchesRegistered(item){
+  if (!state.registered.length) return false;
+  return (item.targetIds || []).some(function(id){ return isRegistered(id); });
+}
+function personLabel(item){
+  var ids = item.targetIds || [];
+  var names = [];
+  ids.forEach(function(id){
+    var t = targetById(id);
+    if (t && t.kind !== "group") names.push(t.name);
+  });
+  if (!names.length) {
+    ids.forEach(function(id){
+      var t = targetById(id);
+      if (t) names.push(t.name);
+    });
+  }
+  return names.slice(0, 3).join("・") || "STARTO";
+}
+function fmtDate(iso){
+  var p = iso.split("-");
+  return Number(p[0]) + "年" + Number(p[1]) + "月" + Number(p[2]) + "日";
+}
+function daysUntil(iso){
+  var now = new Date(); now.setHours(0,0,0,0);
+  var d = new Date(iso + "T00:00:00");
+  return Math.round((d - now) / 86400000);
+}
+function countdownLabel(iso){
+  var n = daysUntil(iso);
+  if (n === 0) return "今日";
+  if (n === 1) return "明日";
+  if (n > 1) return "あと" + n + "日";
+  return fmtDate(iso);
+}
+function groupByDate(items){
+  var map = {}, order = [];
+  items.forEach(function(it){
+    if (!map[it.date]) { map[it.date] = []; order.push(it.date); }
+    map[it.date].push(it);
+  });
+  return order.map(function(d){ return {date:d, items:map[d]}; });
+}
+function updateItemHtml(u){
+  var isRead = state.read.indexOf(u.id) >= 0;
+  var t = targetById((u.targetIds || [])[0]);
+  return '<a class="item' + (isRead ? " read" : "") + '" href="' + esc(u.url) +
+    '" target="_blank" rel="noopener" data-read="' + esc(u.id) + '">' +
+    '<span class="meta">' + markerHtml(t) + "<span>" + esc(personLabel(u)) + "</span>" +
+    '<span class="cat">' + esc(CAT_LABEL[u.category] || "お知らせ") + "</span>" +
+    (isRead ? "" : '<span class="new-badge">NEW</span>') + "</span>" +
+    '<span class="title">' + esc(u.title) + "</span></a>";
+}
+function timelineHtml(items){
+  if (!items.length) return '<p class="empty">登録した人の新着はまだありません。</p>';
+  return groupByDate(items).map(function(g){
+    return '<div class="date-head">' + fmtDate(g.date) + "</div>" +
+      g.items.map(updateItemHtml).join("");
+  }).join("");
+}
+function scheduleItemHtml(s){
+  var t = targetById((s.targetIds || [])[0]);
+  return '<a class="sched" href="' + esc(s.url) + '" target="_blank" rel="noopener">' +
+    '<span class="when"><span class="countdown">' + countdownLabel(s.date) + "</span>" +
+    '<span class="d">' + fmtDate(s.date) + "</span></span>" +
+    '<span><span class="meta" style="display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted)">' +
+    markerHtml(t) + "<span>" + esc(personLabel(s)) + "</span>" +
+    '<span class="cat">' + esc(CAT_LABEL[s.kind] || "予定") + "</span></span>" +
+    '<span class="title" style="font-weight:600">' + esc(s.title) + "</span></span></a>";
+}
+function upcomingSchedules(){
+  return state.data.schedules
+    .filter(function(s){ return daysUntil(s.date) >= 0 && matchesRegistered(s); })
+    .sort(function(a,b){ return a.date < b.date ? -1 : 1; });
+}
+function filtersHtml(){
+  return '<div class="filters">' + CATEGORIES.map(function(c){
+    return '<button data-cat="' + c[0] + '"' +
+      (state.category === c[0] ? ' class="on"' : "") + ">" + c[1] + "</button>";
+  }).join("") + "</div>";
+}
+function filteredUpdates(){
+  return state.data.updates
+    .filter(matchesRegistered)
+    .filter(function(u){ return state.category === "all" || u.category === state.category; })
+    .sort(function(a,b){ return a.date < b.date ? 1 : -1; });
+}
+function homeHtml(){
+  var html = "";
+  if (!state.registered.length) {
+    html += '<div class="prompt"><p>推しを登録すると、その人の新着と近い予定だけがここに出ます。登録はこの端末に保存されます。</p>' +
+      '<button class="btn" data-nav="register">' + ICONS.userPlus + "推しを登録する</button></div>";
+  }
+  var near = upcomingSchedules().slice(0, 2);
+  html += "<section><h2>近い予定</h2>";
+  html += near.length ? near.map(scheduleItemHtml).join("")
+    : '<p class="empty">登録した人の近い予定はまだありません。</p>';
+  html += "</section><section><h2>新着</h2>" + filtersHtml() +
+    timelineHtml(filteredUpdates()) + "</section>";
+  return html;
+}
+function scheduleHtml(){
+  var items = upcomingSchedules();
+  var html = "<section><h2>近い予定</h2>";
+  if (!items.length) return html + '<p class="empty">登録した人の近い予定はまだありません。</p></section>';
+  html += groupByDate(items).map(function(g){
+    return '<div class="date-head">' + fmtDate(g.date) + "</div>" +
+      g.items.map(scheduleItemHtml).join("");
+  }).join("");
+  return html + "</section>";
+}
+function regButton(id){
+  var on = isRegistered(id);
+  return '<button class="reg-btn' + (on ? " on" : "") + '" data-reg="' + esc(id) + '">' +
+    (on ? "登録中" : "登録") + "</button>";
+}
+function rowHtml(t, sub){
+  return '<div class="row"><button class="name" data-person="' + esc(t.id) + '">' +
+    markerHtml(t) + "<span>" + esc(t.name) +
+    (sub ? ' <span class="sub">' + esc(sub) + "</span>" : "") +
+    "</span></button>" + regButton(t.id) + "</div>";
+}
+function registerHtml(){
+  var q = state.query.trim();
+  var html = "<section><h2>推し登録</h2>" +
+    '<input class="search" id="search" type="search" placeholder="例: 西畑大吾" value="' +
+    esc(state.query) + '" aria-label="名前で検索">';
+  function match(name){ return !q || name.indexOf(q) >= 0; }
+  var reg = state.registered.map(targetById).filter(Boolean);
+  if (reg.length && !q) {
+    html += "<h3>登録中</h3>" + reg.map(function(t){
+      return rowHtml(t, t.group ? t.group.name : "");
+    }).join("");
+  }
+  [["debut", "デビュー組"], ["junior", "ジュニア"]].forEach(function(sec){
+    var groups = state.data.groups.filter(function(g){ return g.section === sec[0]; });
+    var body = "";
+    groups.forEach(function(g){
+      var members = g.members.filter(function(m){ return match(m.name); });
+      if (!match(g.name) && !members.length) return;
+      var open = q ? true : !!state.openGroups[g.id];
+      body += '<div class="row"><button class="toggle' + (open ? " open" : "") +
+        '" data-toggle="' + esc(g.id) + '" aria-label="メンバーを開く">' + ICONS.chevron + "</button>" +
+        '<button class="name" data-person="' + esc(g.id) + '">' + markerHtml({}) +
+        "<span>" + esc(g.name) + ' <span class="sub">' + g.members.length + "人</span></span></button>" +
+        regButton(g.id) + "</div>";
+      if (open) {
+        body += '<div class="members">' + members.map(function(m){
+          return rowHtml({id:g.id + ":" + m.name, name:m.name, kind:"member", group:g, member:m});
+        }).join("") + "</div>";
+      }
+    });
+    if (body) html += "<h3>" + sec[1] + "</h3>" + body;
+  });
+  var solos = state.data.solos.filter(function(s){ return match(s.name); });
+  if (solos.length) {
+    html += "<h3>ソロ・俳優</h3>" + solos.map(function(s){
+      return rowHtml({id:s.id, name:s.name, kind:"solo"});
+    }).join("");
+  }
+  if (q && !reg.length && html.indexOf('class="row"') < 0)
+    html += '<p class="empty">見つかりませんでした。</p>';
+  return html + "</section>";
+}
+function personHtml(){
+  var t = targetById(state.personId);
+  if (!t) return '<p class="empty">見つかりませんでした。</p>';
+  var key = t.kind === "solo" ? t.id : t.group.id;
+  var links = state.data.links.filter(function(l){ return l.artistKey === key; });
+  var html = '<button class="back" data-nav="register">' + ICONS.back + "戻る</button>" +
+    '<div class="person-head">' + markerHtml(t) + "<h2>" + esc(t.name) + "</h2></div>" +
+    (t.group && t.kind === "member" ? '<p style="color:var(--muted)">' + esc(t.group.name) + "</p>" : "") +
+    '<p style="margin:12px 0 24px">' + regButton(t.id) + "</p>";
+  var mine = state.data.updates.filter(function(u){
+    return (u.targetIds || []).indexOf(t.id) >= 0 ||
+      (t.kind === "member" && (u.targetIds || []).indexOf(t.group.id) >= 0);
+  }).sort(function(a,b){ return a.date < b.date ? 1 : -1; });
+  if (mine.length) html += "<section><h2>新着</h2>" + timelineHtml(mine.slice(0, 20)) + "</section>";
+  LINK_SECTIONS.forEach(function(sec){
+    var items = links.filter(function(l){ return sec[1].indexOf(l.kind) >= 0; });
+    if (!items.length) return;
+    html += "<section><h2>" + sec[0] + "</h2>" + items.map(function(l){
+      return '<a class="link-row" href="' + esc(l.url) + '" target="_blank" rel="noopener">' +
+        '<span class="label">' + esc(l.label) + "</span>" + ICONS.external + "</a>";
+    }).join("") + "</section>";
+  });
+  if (!links.length)
+    html += '<p class="empty">公式リンクはまだ登録されていません。</p>';
+  return html;
+}
+function usageHtml(){
+  return "<section><h2>使い方</h2>" +
+    '<div class="card"><p>「推し登録」でグループや個人を登録すると、ホームにその人の新着と近い予定だけが出ます。</p></div>' +
+    '<div class="card"><p>登録と既読はこの端末のブラウザに保存されます。友達の端末とは共有されません。</p></div>' +
+    '<div class="card"><p>新着は公開されている公式情報をもとに、6時間ごとに自動で更新されます。</p></div>' +
+    '<div class="card"><p>ファンクラブ会員ページや有料webの中身は自動検知できません。人物ページのリンクから確認してください。</p></div>' +
+    "</section>";
+}
+function renderTabs(){
+  var tabs = [["home", "ホーム", ICONS.home], ["schedule", "近い予定", ICONS.calendar],
+    ["register", "推し登録", ICONS.userPlus], ["usage", "使い方", ICONS.info]];
+  document.getElementById("tabs").innerHTML = tabs.map(function(t){
+    var on = state.view === t[0] || (state.view === "person" && t[0] === "register");
+    return '<button data-nav="' + t[0] + '"' + (on ? ' class="on"' : "") + ">" +
+      t[2] + "<span>" + t[1] + "</span></button>";
+  }).join("");
+}
+function render(){
+  var app = document.getElementById("app");
+  var sub = document.getElementById("head-sub");
+  if (!state.data) return;
+  sub.textContent = "登録中 " + state.registered.length + "件";
+  if (state.view === "home") app.innerHTML = homeHtml();
+  else if (state.view === "schedule") app.innerHTML = scheduleHtml();
+  else if (state.view === "register") app.innerHTML = registerHtml();
+  else if (state.view === "person") app.innerHTML = personHtml();
+  else app.innerHTML = usageHtml();
+  renderTabs();
+  var search = document.getElementById("search");
+  if (search) {
+    search.addEventListener("input", function(){
+      state.query = search.value;
+      var pos = search.selectionStart;
+      render();
+      var again = document.getElementById("search");
+      if (again) { again.focus(); again.setSelectionRange(pos, pos); }
+    });
+  }
+}
+document.addEventListener("click", function(e){
+  var nav = e.target.closest("[data-nav]");
+  if (nav) { state.view = nav.getAttribute("data-nav"); window.scrollTo(0,0); render(); return; }
+  var cat = e.target.closest("[data-cat]");
+  if (cat) { state.category = cat.getAttribute("data-cat"); render(); return; }
+  var reg = e.target.closest("[data-reg]");
+  if (reg) {
+    var id = reg.getAttribute("data-reg");
+    var i = state.registered.indexOf(id);
+    if (i >= 0) state.registered.splice(i, 1); else state.registered.push(id);
+    save("starto-info-registered", state.registered);
+    render(); return;
+  }
+  var tog = e.target.closest("[data-toggle]");
+  if (tog) {
+    var gid = tog.getAttribute("data-toggle");
+    state.openGroups[gid] = !state.openGroups[gid];
+    render(); return;
+  }
+  var person = e.target.closest("[data-person]");
+  if (person) {
+    state.personId = person.getAttribute("data-person");
+    state.view = "person"; window.scrollTo(0,0); render(); return;
+  }
+  var read = e.target.closest("[data-read]");
+  if (read) {
+    var rid = read.getAttribute("data-read");
+    if (state.read.indexOf(rid) < 0) {
+      state.read.push(rid);
+      save("starto-info-read", state.read);
+    }
+  }
+});
+fetch("data.json", {cache:"no-cache"})
+  .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(function(data){
+    state.data = data;
+    var valid = {};
+    targets().forEach(function(t){ valid[t.id] = true; });
+    state.registered = state.registered.filter(function(id){ return valid[id]; });
+    render();
+  })
+  .catch(function(){
+    document.getElementById("head-sub").textContent = "";
+    document.getElementById("app").innerHTML =
+      '<div class="notice"><p>データを読み込めませんでした。通信環境を確認して、ページを再読み込みしてください。</p></div>';
+    renderTabs();
+  });
+</script>
+</body>
+</html>
