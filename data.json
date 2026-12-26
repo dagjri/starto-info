@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:43:53.158Z",
+ "updatedAt": "2026-12-26T17:40:33.932Z",
  "groups": [
   {
    "id": "20th-century",
@@ -985,9 +985,15 @@
    ],
    "legacyId": "u3",
    "publisher": "FAMILY CLUB",
-   "attachments": [],
-   "summary": "TWiiNEのお知らせ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "グッズ",
+     "url": "https://famikura-store.jp/",
+     "kind": "goods"
+    }
+   ],
+   "summary": "FAMILY CLUB公式サイト｜最新情報を掲載しています。",
+   "summaryKind": "page"
   },
   {
    "id": "u-086b95b1c094c5e3",
@@ -1015,9 +1021,15 @@
    ],
    "legacyId": "u6",
    "publisher": "FAMILY CLUB",
-   "attachments": [],
-   "summary": "TWiiNEのお知らせ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "グッズ",
+     "url": "https://famikura-store.jp/",
+     "kind": "goods"
+    }
+   ],
+   "summary": "FAMILY CLUB公式サイト｜最新情報を掲載しています。",
+   "summaryKind": "page"
   },
   {
    "id": "u-38c337f0aefffac4",
@@ -1058,8 +1070,8 @@
      "kind": "image"
     }
    ],
-   "summary": "なにわ男子のグッズ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "summary": "いつもファミクラストアをご利用いただき、誠にありがとうございます。 ただいまのお時間はサービスを一時停止しております。 恐れ入りますが、",
+   "summaryKind": "page"
   },
   {
    "id": "u-822f6ac8dae09216",
@@ -1318,8 +1330,8 @@
      "kind": "image"
     }
    ],
-   "summary": "木村拓哉のグッズ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "summary": "いつもファミクラストアをご利用いただき、誠にありがとうございます。 ただいまのお時間はサービスを一時停止しております。 恐れ入りますが、",
+   "summaryKind": "page"
   },
   {
    "id": "u-e58ff1b26514dcff",
@@ -1410,9 +1422,15 @@
    ],
    "legacyId": "u13",
    "publisher": "FAMILY CLUB",
-   "attachments": [],
-   "summary": "重岡大毅のお知らせ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "グッズ",
+     "url": "https://famikura-store.jp/",
+     "kind": "goods"
+    }
+   ],
+   "summary": "FAMILY CLUB公式サイト｜最新情報を掲載しています。",
+   "summaryKind": "page"
   },
   {
    "id": "u-472a7e25369f3da0",
@@ -1425,9 +1443,15 @@
    ],
    "legacyId": "u11",
    "publisher": "FAMILY CLUB",
-   "attachments": [],
-   "summary": "中間淳太のお知らせ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "グッズ",
+     "url": "https://famikura-store.jp/",
+     "kind": "goods"
+    }
+   ],
+   "summary": "FAMILY CLUB公式サイト｜最新情報を掲載しています。",
+   "summaryKind": "page"
   },
   {
    "id": "u-4aac39e4e4c7c2ed",
@@ -1554,9 +1578,15 @@
    ],
    "legacyId": "u12",
    "publisher": "FAMILY CLUB",
-   "attachments": [],
-   "summary": "桐山照史のお知らせ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "グッズ",
+     "url": "https://famikura-store.jp/",
+     "kind": "goods"
+    }
+   ],
+   "summary": "FAMILY CLUB公式サイト｜最新情報を掲載しています。",
+   "summaryKind": "page"
   },
   {
    "id": "u-2a1736bded25a03c",
@@ -1597,8 +1627,8 @@
      "kind": "image"
     }
    ],
-   "summary": "Kis-My-Ft2のグッズ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "summary": "いつもファミクラストアをご利用いただき、誠にありがとうございます。 ただいまのお時間はサービスを一時停止しております。 恐れ入りますが、",
+   "summaryKind": "page"
   },
   {
    "id": "u-a7fa76cb6d34fef7",
@@ -1633,8 +1663,8 @@
      "kind": "image"
     }
    ],
-   "summary": "中島健人のグッズ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "summary": "いつもファミクラストアをご利用いただき、誠にありがとうございます。 ただいまのお時間はサービスを一時停止しております。 恐れ入りますが、",
+   "summaryKind": "page"
   },
   {
    "id": "u-3a423b882f039e03",
@@ -1647,9 +1677,15 @@
    ],
    "legacyId": "u14",
    "publisher": "FAMILY CLUB",
-   "attachments": [],
-   "summary": "中間淳太のお知らせ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "グッズ",
+     "url": "https://famikura-store.jp/",
+     "kind": "goods"
+    }
+   ],
+   "summary": "FAMILY CLUB公式サイト｜最新情報を掲載しています。",
+   "summaryKind": "page"
   },
   {
    "id": "u-a3f6dd63de873d96",
@@ -1669,8 +1705,8 @@
      "kind": "image"
     }
    ],
-   "summary": "ふぉ〜ゆ〜のグッズ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "summary": "いつもファミクラストアをご利用いただき、誠にありがとうございます。 ただいまのお時間はサービスを一時停止しております。 恐れ入りますが、",
+   "summaryKind": "page"
   },
   {
    "id": "u-b0b97e3630425733",
@@ -1683,9 +1719,15 @@
    ],
    "legacyId": "u15",
    "publisher": "FAMILY CLUB",
-   "attachments": [],
-   "summary": "桐山照史のお知らせ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "グッズ",
+     "url": "https://famikura-store.jp/",
+     "kind": "goods"
+    }
+   ],
+   "summary": "FAMILY CLUB公式サイト｜最新情報を掲載しています。",
+   "summaryKind": "page"
   },
   {
    "id": "u-d7727391b1766cb9",
@@ -1698,9 +1740,15 @@
    ],
    "legacyId": "u16",
    "publisher": "FAMILY CLUB",
-   "attachments": [],
-   "summary": "重岡大毅のお知らせ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "グッズ",
+     "url": "https://famikura-store.jp/",
+     "kind": "goods"
+    }
+   ],
+   "summary": "FAMILY CLUB公式サイト｜最新情報を掲載しています。",
+   "summaryKind": "page"
   },
   {
    "id": "u-cf18f37f9726e63f",
@@ -1750,8 +1798,8 @@
      "kind": "image"
     }
    ],
-   "summary": "Kis-My-Ft2のグッズ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "summary": "いつもファミクラストアをご利用いただき、誠にありがとうございます。 ただいまのお時間はサービスを一時停止しております。 恐れ入りますが、",
+   "summaryKind": "page"
   },
   {
    "id": "u-cbfa88448984d01b",
@@ -1817,8 +1865,8 @@
      "kind": "image"
     }
    ],
-   "summary": "Travis Japanのグッズ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "summary": "いつもファミクラストアをご利用いただき、誠にありがとうございます。 ただいまのお時間はサービスを一時停止しております。 恐れ入りますが、",
+   "summaryKind": "page"
   },
   {
    "id": "u-8da816b807c041cd",
@@ -1931,8 +1979,8 @@
      "kind": "image"
     }
    ],
-   "summary": "Hey! Say! JUMPのグッズ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "summary": "いつもファミクラストアをご利用いただき、誠にありがとうございます。 ただいまのお時間はサービスを一時停止しております。 恐れ入りますが、",
+   "summaryKind": "page"
   },
   {
    "id": "u-de1ef88e51c673c5",
@@ -1967,8 +2015,8 @@
      "kind": "image"
     }
    ],
-   "summary": "中島健人のグッズ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "summary": "いつもファミクラストアをご利用いただき、誠にありがとうございます。 ただいまのお時間はサービスを一時停止しております。 恐れ入りますが、",
+   "summaryKind": "page"
   },
   {
    "id": "u-bb4a8f829a0c0105",
@@ -2059,9 +2107,15 @@
    ],
    "legacyId": "u17",
    "publisher": "FAMILY CLUB",
-   "attachments": [],
-   "summary": "濵田崇裕のお知らせ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "グッズ",
+     "url": "https://famikura-store.jp/",
+     "kind": "goods"
+    }
+   ],
+   "summary": "FAMILY CLUB公式サイト｜最新情報を掲載しています。",
+   "summaryKind": "page"
   },
   {
    "id": "u-c342aa24a463cff1",
@@ -2074,9 +2128,15 @@
    ],
    "legacyId": "u18",
    "publisher": "FAMILY CLUB",
-   "attachments": [],
-   "summary": "神山智洋のお知らせ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "グッズ",
+     "url": "https://famikura-store.jp/",
+     "kind": "goods"
+    }
+   ],
+   "summary": "FAMILY CLUB公式サイト｜最新情報を掲載しています。",
+   "summaryKind": "page"
   },
   {
    "id": "u-ddf5335a98210ec8",
@@ -6342,8 +6402,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2026-12-26T16:43:53.158Z",
-  "lastAttemptAt": "2026-12-26T16:43:53.158Z",
+  "lastFetchAt": "2026-12-26T17:40:33.932Z",
+  "lastAttemptAt": "2026-12-26T17:40:33.932Z",
   "sources": [
    {
     "name": "starto.jp news list",
@@ -6352,8 +6412,9 @@
    },
    {
     "name": "famikura-store",
-    "ok": true,
-    "items": 10
+    "ok": false,
+    "items": 0,
+    "error": "zero items parsed (previously 10)"
    },
    {
     "name": "corporate.starto.jp",
