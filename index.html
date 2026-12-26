@@ -31,7 +31,7 @@ html[data-theme="dark"]{
 html{-webkit-text-size-adjust:100%}
 body{
   font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
-  background:var(--bg);color:var(--ink);font-size:17px;line-height:1.65;
+  background:var(--bg);color:var(--ink);font-size:18px;line-height:1.7;
   padding-bottom:calc(64px + env(safe-area-inset-bottom));
 }
 a{color:inherit}
@@ -49,16 +49,16 @@ header .sub{font-size:14px;color:#cccccc;margin-top:2px}
   align-items:center;justify-content:center;gap:1px;color:var(--bar-ink);
   border:1px solid #555555;font-size:11px;font-weight:700}
 .head-btn svg{width:20px;height:20px}
-main{max-width:720px;margin:0 auto;padding:16px 16px 32px}
-section{margin-bottom:32px}
-h2{font-size:20px;margin-bottom:12px;padding-bottom:6px;border-bottom:3px solid var(--ink)}
+main{max-width:720px;margin:0 auto;padding:20px 18px 40px}
+section{margin-bottom:44px}
+h2{font-size:22px;margin-bottom:16px;padding-bottom:6px;border-bottom:3px solid var(--ink)}
 h3{font-size:16px;margin:20px 0 8px}
-.date-head{font-size:15px;font-weight:700;color:var(--muted);margin:18px 0 4px}
+.date-head{font-size:16px;font-weight:700;color:var(--muted);margin:28px 0 2px}
 .card{background:var(--surface);padding:14px 16px;margin-bottom:10px}
-.item{display:block;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line)}
+.item{display:block;text-decoration:none;padding:16px 0;border-bottom:1px solid var(--line)}
 .item:last-child{border-bottom:none}
 .item .meta{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);flex-wrap:wrap}
-.item .title{display:block;font-size:17px;font-weight:600;margin-top:2px;line-height:1.55}
+.item .title{display:block;font-size:18px;font-weight:600;margin-top:4px;line-height:1.6}
 .marker{display:inline-block;width:14px;height:14px;flex:none;background:var(--gray-marker);border:1px solid var(--line)}
 .marker.two{background:linear-gradient(90deg,var(--c1) 50%,var(--c2) 50%)}
 .cat{background:var(--chip);padding:1px 8px;font-size:13px;font-weight:700;color:var(--ink)}
@@ -66,7 +66,7 @@ h3{font-size:16px;margin:20px 0 8px}
 .read .title{color:var(--muted);font-weight:500}
 .countdown{display:inline-block;background:var(--ink);color:var(--on-ink);font-weight:700;
   padding:2px 10px;font-size:15px;min-width:92px;text-align:center}
-.sched{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.sched{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none}
 .sched:last-child{border-bottom:none}
 .sched .when{flex:none;width:92px;text-align:center}
 .sched .when .d{display:block;font-size:14px;color:var(--muted);margin-top:4px}
@@ -82,9 +82,12 @@ h3{font-size:16px;margin:20px 0 8px}
   min-height:48px;padding:10px 20px;font-weight:700;text-decoration:none;font-size:16px}
 .btn svg{width:20px;height:20px}
 .btn.sub-btn{background:var(--surface);color:var(--ink);border:2px solid var(--ink)}
+.search-row{display:flex;gap:8px}
+.search-row .search{flex:1;min-width:0}
+.clear-btn{min-height:52px;padding:8px 16px;border:2px solid var(--ink);background:var(--surface);font-weight:700;font-size:16px;flex:none}
 .search,.select{width:100%;min-height:52px;font-size:17px;padding:12px 14px;
   border:2px solid var(--ink);background:var(--surface);color:var(--ink);border-radius:0}
-.row{display:flex;align-items:center;gap:8px;min-height:52px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:8px;min-height:60px;padding:10px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border-bottom:none}
 .row .name{flex:1;font-weight:600;text-align:left;min-height:44px;display:flex;align-items:center;gap:10px;min-width:0}
 .row .name .sub{font-size:13px;color:var(--muted);font-weight:500}
@@ -117,7 +120,7 @@ nav.tabs{
   padding-bottom:env(safe-area-inset-bottom);z-index:10;
 }
 nav.tabs button{flex:1;min-height:60px;display:flex;flex-direction:column;align-items:center;
-  justify-content:center;gap:2px;font-size:13px;font-weight:700;color:var(--muted);position:relative}
+  justify-content:center;gap:2px;font-size:14px;font-weight:700;color:var(--muted);position:relative}
 nav.tabs button svg{width:24px;height:24px}
 nav.tabs button.on{color:var(--ink);box-shadow:inset 0 3px 0 var(--ink)}
 .tab-badge{position:absolute;top:4px;right:calc(50% - 26px);background:var(--ink);
@@ -142,7 +145,7 @@ nav.tabs button.on{color:var(--ink);box-shadow:inset 0 3px 0 var(--ink)}
 .cal-nav svg{width:22px;height:22px}
 .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
 .cal-dow{text-align:center;font-size:13px;font-weight:700;color:var(--muted);padding:4px 0}
-.cal-cell{min-height:56px;background:var(--surface);border:1px solid var(--line);
+.cal-cell{min-height:52px;background:var(--surface);border:1px solid var(--line);
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
   font-size:16px;font-weight:600;padding:4px 2px}
 .cal-cell.other{color:var(--muted);opacity:.45}
@@ -154,7 +157,7 @@ nav.tabs button.on{color:var(--ink);box-shadow:inset 0 3px 0 var(--ink)}
 .step{background:var(--surface);padding:18px 16px;margin-bottom:14px}
 .step .step-num{display:inline-block;background:var(--ink);color:var(--on-ink);
   font-weight:700;font-size:14px;padding:2px 12px;margin-bottom:12px}
-.step svg.illus{display:block;width:100%;max-width:340px;height:auto;margin:0 auto 14px;color:var(--ink)}
+.step svg.illus{display:block;width:100%;max-width:300px;height:auto;margin:0 auto 14px;color:var(--ink)}
 .step h3{margin:0 0 6px;font-size:18px}
 .step p{color:var(--muted)}
 .illus .ln{stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:square}
@@ -260,13 +263,14 @@ function esc(s){
 function targets(){
   var list = [];
   state.data.groups.forEach(function(g){
-    list.push({id:g.id, name:g.name, kind:"group", group:g});
+    list.push({id:g.id, name:g.name, reading:g.reading || "", kind:"group", group:g});
     g.members.forEach(function(m){
-      list.push({id:g.id + ":" + m.name, name:m.name, kind:"member", group:g, member:m});
+      list.push({id:g.id + ":" + m.name, name:m.name, reading:m.reading || "",
+        kind:"member", group:g, member:m});
     });
   });
   state.data.solos.forEach(function(s){
-    list.push({id:s.id, name:s.name, kind:"solo"});
+    list.push({id:s.id, name:s.name, reading:s.reading || "", kind:"solo"});
   });
   return list;
 }
@@ -286,11 +290,41 @@ function markerHtml(t){
     return '<span class="marker" style="background:' + esc(m.color) + '"></span>';
   return '<span class="marker"></span>';
 }
-function isRegistered(id){ return state.registered.indexOf(id) >= 0; }
-function matchesRegistered(item){
-  if (!state.registered.length) return false;
-  return (item.targetIds || []).some(function(id){ return isRegistered(id); });
+function normalizeKana(text){
+  return String(text || "").replace(/[\u30a1-\u30f6]/g, function(c){
+    return String.fromCharCode(c.charCodeAt(0) - 0x60);
+  }).replace(/[\s　・]/g, "").toLowerCase();
 }
+function nameMatches(query, name, reading, groupName, groupReading){
+  var q = normalizeKana(query);
+  if (!q) return true;
+  return [name, reading, groupName, groupReading].some(function(v){
+    return v && normalizeKana(v).indexOf(q) >= 0;
+  });
+}
+function isRegistered(id){ return state.registered.indexOf(id) >= 0; }
+/* Matching rule: registering a group covers the group item and every
+   member item; registering a member covers that member and group items,
+   never another member's item. targetIds hold only the named people,
+   or the group id alone for group-wide items. */
+function expandedIds(ids){
+  var set = {};
+  ids.forEach(function(id){
+    set[id] = true;
+    var t = targetById(id);
+    if (!t) return;
+    if (t.kind === "group")
+      t.group.members.forEach(function(m){ set[t.group.id + ":" + m.name] = true; });
+    if (t.kind === "member") set[t.group.id] = true;
+  });
+  return set;
+}
+function itemMatchesIds(item, ids){
+  if (!ids.length) return false;
+  var set = expandedIds(ids);
+  return (item.targetIds || []).some(function(id){ return !!set[id]; });
+}
+function matchesRegistered(item){ return itemMatchesIds(item, state.registered); }
 function inDisplayScope(item){
   return state.displayMode === "all" || matchesRegistered(item);
 }
@@ -307,7 +341,8 @@ function personLabel(item){
       if (t) names.push(t.name);
     });
   }
-  return names.slice(0, 3).join("・") || "STARTO";
+  if (names.length > 3) return names.slice(0, 2).join("・") + " ほか" + (names.length - 2) + "人";
+  return names.join("・") || "STARTO";
 }
 function fmtDate(iso){
   var p = String(iso).split("-");
@@ -350,8 +385,6 @@ function statusHtml(){
   var d = state.data;
   var html = '<div class="status">最終更新 ' + esc(fmtDateTime(d.updatedAt));
   var meta = d.meta || {};
-  if (meta.lastFetchAt)
-    html += "<br>最終取得成功 " + esc(fmtDateTime(meta.lastFetchAt));
   var failed = (meta.sources || []).filter(function(s){ return !s.ok; });
   if (failed.length)
     html += '<span class="warn">一部の公式情報の取得に失敗しています。前回取得した情報を表示しています。</span>';
@@ -446,8 +479,9 @@ function advancedFiltersHtml(){
   }).join("");
   return '<div class="filter-box">' +
     '<label for="f-keyword">キーワード</label>' +
-    '<input class="search" id="f-keyword" type="search" placeholder="例: 西畑大吾" value="' +
-      esc(state.fKeyword) + '">' +
+    '<div class="search-row"><input class="search" id="f-keyword" type="search" placeholder="例: 西畑大吾" value="' +
+      esc(state.fKeyword) + '" autocomplete="off" autocapitalize="off" enterkeyhint="search">' +
+    '<button class="clear-btn" data-clear-keyword="1">消す</button></div>' +
     '<label for="f-person">グループ・メンバー</label>' +
     '<select class="select" id="f-person">' + personOptions + "</select>" +
     '<label for="f-month">年月</label>' +
@@ -468,7 +502,7 @@ function filteredUpdates(){
     .filter(inDisplayScope)
     .filter(function(u){ return state.category === "all" || u.category === state.category; })
     .filter(function(u){
-      return !state.fPerson || (u.targetIds || []).indexOf(state.fPerson) >= 0;
+      return !state.fPerson || itemMatchesIds(u, [state.fPerson]);
     })
     .filter(function(u){
       return !state.fMonth || String(u.date).slice(0, 7) === state.fMonth;
@@ -480,9 +514,14 @@ function filteredUpdates(){
       return true;
     })
     .filter(function(u){
-      return !kw || u.title.indexOf(kw) >= 0 || personLabel(u).indexOf(kw) >= 0;
+      return !kw || normalizeKana(u.title).indexOf(normalizeKana(kw)) >= 0 ||
+        normalizeKana(personLabel(u)).indexOf(normalizeKana(kw)) >= 0;
     })
     .sort(function(a,b){ return a.date < b.date ? 1 : -1; });
+}
+function homeResultsHtml(items){
+  return '<p class="result-count">' + items.length + "件</p>" +
+    timelineHtml(items, "条件に合う新着はありません。");
 }
 function homeHtml(){
   var html = statusHtml();
@@ -504,8 +543,7 @@ function homeHtml(){
     (state.filterOpen ? ' class="on"' : "") + ">絞り込み" +
     (n ? "（" + n + "件適用中）" : "") + "</button></div>" +
     (state.filterOpen ? advancedFiltersHtml() : "") +
-    '<p class="result-count">' + items.length + "件</p>" +
-    timelineHtml(items, "条件に合う新着はありません。") + "</section>";
+    '<div id="home-results">' + homeResultsHtml(items) + "</div></section>";
   return html;
 }
 function monthCells(ym){
@@ -631,14 +669,12 @@ function sortedRegistered(){
     return fa - fb;
   });
 }
-function registerHtml(){
+function registerResultsHtml(){
   var q = state.query.trim();
-  var html = "<section><h2>推し登録</h2>" +
-    '<input class="search" id="search" type="search" placeholder="例: 西畑大吾" value="' +
-    esc(state.query) + '" aria-label="名前で検索">';
-  if (state.message)
-    html += '<div class="notice" style="margin-top:16px"><p>' + esc(state.message) + "</p></div>";
-  function match(name){ return !q || name.indexOf(q) >= 0; }
+  var html = "";
+  function match(name, reading, groupName, groupReading){
+    return nameMatches(q, name, reading, groupName, groupReading);
+  }
   var reg = sortedRegistered();
   if (reg.length && !q) {
     html += "<h3>登録中</h3><p class=\"result-count\">星でお気に入りを上に固定、矢印で並び替えできます。</p>" +
@@ -648,8 +684,10 @@ function registerHtml(){
     var groups = state.data.groups.filter(function(g){ return g.section === sec[0]; });
     var body = "";
     groups.forEach(function(g){
-      var members = g.members.filter(function(m){ return match(m.name); });
-      if (!match(g.name) && !members.length) return;
+      var members = g.members.filter(function(m){
+        return match(m.name, m.reading, g.name, g.reading);
+      });
+      if (!match(g.name, g.reading) && !members.length) return;
       var open = q ? true : !!state.openGroups[g.id];
       var allOn = g.members.every(function(m){ return isRegistered(g.id + ":" + m.name); });
       body += '<div class="row"><button class="toggle' + (open ? " open" : "") +
@@ -667,14 +705,26 @@ function registerHtml(){
     });
     if (body) html += "<h3>" + sec[1] + "</h3>" + body;
   });
-  var solos = state.data.solos.filter(function(s){ return match(s.name); });
+  var solos = state.data.solos.filter(function(s){ return match(s.name, s.reading); });
   if (solos.length) {
     html += "<h3>ソロ・俳優</h3>" + solos.map(function(s){
       return rowHtml({id:s.id, name:s.name, kind:"solo"});
     }).join("");
   }
   if (q && html.indexOf('class="row"') < 0)
-    html += '<p class="empty">見つかりませんでした。</p>';
+    html += '<p class="empty">見つかりませんでした。ひらがなでも検索できます。</p>';
+  return html;
+}
+function registerHtml(){
+  var html = "<section><h2>推し登録</h2>" +
+    '<div class="search-row"><input class="search" id="search" type="search" ' +
+    'placeholder="例: 西畑大吾" value="' + esc(state.query) + '" aria-label="名前で検索" ' +
+    'autocomplete="off" autocapitalize="off" enterkeyhint="search">' +
+    '<button class="clear-btn" data-clear-search="1">消す</button></div>' +
+    '<p class="result-count">漢字でも、ひらがな（にしはただいご）でも検索できます。</p>';
+  if (state.message)
+    html += '<div class="notice" style="margin-top:16px"><p>' + esc(state.message) + "</p></div>";
+  html += '<div id="register-results">' + registerResultsHtml() + "</div>";
   html += "<h3>データ引き継ぎ</h3>" +
     '<div class="card"><p style="margin-bottom:12px">登録・既読・お気に入りをファイルに書き出して、別の端末で読み込めます。</p>' +
     '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
@@ -683,24 +733,41 @@ function registerHtml(){
     "</div></div>";
   return html + "</section>";
 }
+function linkLabel(l){
+  var host = "";
+  try { host = new URL(l.url).hostname; } catch (e) {}
+  var platform = "";
+  if (/instagram/.test(host)) platform = "Instagram";
+  else if (/youtube/.test(host)) platform = "YouTube";
+  else if (/tiktok/.test(host)) platform = "TikTok";
+  else if (/twitter|^x\.com$/.test(host)) platform = "X";
+  else if (/weibo/.test(host)) platform = "Weibo";
+  else if (/bilibili/.test(host)) platform = "bilibili";
+  if (platform && l.label.indexOf(platform) < 0) return l.label + "（" + platform + "）";
+  return l.label;
+}
 function personHtml(){
   var t = targetById(state.personId);
   if (!t) return '<p class="empty">見つかりませんでした。</p>';
   var key = t.kind === "solo" ? t.id : t.group.id;
   var links = state.data.links.filter(function(l){ return l.artistKey === key; });
+  if (t.kind === "member") {
+    /* Work links are stored per group; a member page shows only works
+       naming that member, not other members' works. */
+    links = links.filter(function(l){
+      return l.kind !== "work" || l.label.indexOf(t.name) >= 0;
+    });
+  }
   var html = '<button class="back" data-nav="register">' + ICONS.back + "戻る</button>" +
     '<div class="person-head">' + markerHtml(t) + "<h2>" + esc(t.name) + "</h2></div>" +
     (t.group && t.kind === "member" ? '<p style="color:var(--muted)">' + esc(t.group.name) + "</p>" : "") +
     '<p style="margin:12px 0 24px">' + regButton(t.id) + "</p>";
   var mine = state.data.updates.filter(function(u){
-    return (u.targetIds || []).indexOf(t.id) >= 0 ||
-      (t.kind === "member" && (u.targetIds || []).indexOf(t.group.id) >= 0);
+    return itemMatchesIds(u, [t.id]);
   }).sort(function(a,b){ return a.date < b.date ? 1 : -1; });
   if (mine.length) html += "<section><h2>新着</h2>" + timelineHtml(mine.slice(0, 20)) + "</section>";
   var mySchedules = state.data.schedules.filter(function(s){
-    return daysUntil(s.date) >= 0 &&
-      ((s.targetIds || []).indexOf(t.id) >= 0 ||
-       (t.kind === "member" && (s.targetIds || []).indexOf(t.group.id) >= 0));
+    return daysUntil(s.date) >= 0 && itemMatchesIds(s, [t.id]);
   }).sort(function(a,b){ return a.date < b.date ? -1 : 1; });
   if (mySchedules.length)
     html += "<section><h2>近い予定</h2>" + mySchedules.map(scheduleItemHtml).join("") + "</section>";
@@ -709,7 +776,7 @@ function personHtml(){
     if (!items.length) return;
     html += "<section><h2>" + sec[0] + "</h2>" + items.map(function(l){
       return '<a class="link-row" href="' + esc(l.url) + '" target="_blank" rel="noopener">' +
-        '<span class="label">' + esc(l.label) + "</span>" + ICONS.external + "</a>";
+        '<span class="label">' + esc(linkLabel(l)) + "</span>" + ICONS.external + "</a>";
     }).join("") + "</section>";
   });
   if (!links.length)
@@ -822,6 +889,20 @@ function renderHeadButtons(){
     (dark ? ICONS.sun : ICONS.moon) + "<span>" + (dark ? "ライト" : "ダーク") + "</span>";
   document.getElementById("share-btn").innerHTML = ICONS.share + "<span>共有</span>";
 }
+function bindSearchInput(id, onValue){
+  var input = document.getElementById(id);
+  if (!input) return;
+  var composing = false;
+  input.addEventListener("compositionstart", function(){ composing = true; });
+  input.addEventListener("compositionend", function(){
+    composing = false;
+    onValue(input.value);
+  });
+  input.addEventListener("input", function(){
+    if (composing || input.composing) return;
+    onValue(input.value);
+  });
+}
 function render(){
   var app = document.getElementById("app");
   var sub = document.getElementById("head-sub");
@@ -836,26 +917,19 @@ function render(){
   else if (state.view === "person") app.innerHTML = personHtml();
   else app.innerHTML = usageHtml();
   renderTabs();
-  var search = document.getElementById("search");
-  if (search) {
-    search.addEventListener("input", function(){
-      state.query = search.value;
-      var pos = search.selectionStart;
-      render();
-      var again = document.getElementById("search");
-      if (again) { again.focus(); again.setSelectionRange(pos, pos); }
-    });
-  }
-  var kw = document.getElementById("f-keyword");
-  if (kw) {
-    kw.addEventListener("input", function(){
-      state.fKeyword = kw.value;
-      var pos = kw.selectionStart;
-      render();
-      var again = document.getElementById("f-keyword");
-      if (again) { again.focus(); again.setSelectionRange(pos, pos); }
-    });
-  }
+  /* Typing must never rebuild the screen: recreating the input breaks
+     Japanese IME composition on iPhone. Only the results area updates,
+     and not while a composition is in progress. */
+  bindSearchInput("search", function(value){
+    state.query = value;
+    var box = document.getElementById("register-results");
+    if (box) box.innerHTML = registerResultsHtml();
+  });
+  bindSearchInput("f-keyword", function(value){
+    state.fKeyword = value;
+    var box = document.getElementById("home-results");
+    if (box) box.innerHTML = homeResultsHtml(filteredUpdates());
+  });
   var fp = document.getElementById("f-person");
   if (fp) fp.addEventListener("change", function(){ state.fPerson = fp.value; render(); });
   var fm = document.getElementById("f-month");
@@ -931,6 +1005,22 @@ document.addEventListener("click", function(e){
   if (fread) { state.fRead = fread.getAttribute("data-fread"); render(); return; }
   if (e.target.closest("[data-toggle-filters]")) {
     state.filterOpen = !state.filterOpen; render(); return;
+  }
+  if (e.target.closest("[data-clear-search]")) {
+    state.query = "";
+    var si = document.getElementById("search");
+    if (si) { si.value = ""; si.focus(); }
+    var rb = document.getElementById("register-results");
+    if (rb) rb.innerHTML = registerResultsHtml();
+    return;
+  }
+  if (e.target.closest("[data-clear-keyword]")) {
+    state.fKeyword = "";
+    var ki = document.getElementById("f-keyword");
+    if (ki) { ki.value = ""; ki.focus(); }
+    var hb = document.getElementById("home-results");
+    if (hb) hb.innerHTML = homeResultsHtml(filteredUpdates());
+    return;
   }
   if (e.target.closest("[data-clear-filters]")) {
     state.fKeyword = ""; state.fPerson = ""; state.fMonth = ""; state.fRead = "all";

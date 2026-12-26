@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T15:56:56.146Z",
+ "updatedAt": "2026-12-26T16:01:31.569Z",
  "groups": [
   {
    "id": "20th-century",
@@ -8,17 +8,21 @@
    "members": [
     {
      "name": "坂本昌行",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "さかもとまさゆき"
     },
     {
      "name": "長野博",
-     "color": "#7A3E9D"
+     "color": "#7A3E9D",
+     "reading": "ながのひろし"
     },
     {
      "name": "井ノ原快彦",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "いのはらよしひこ"
     }
-   ]
+   ],
+   "reading": "とぅえんてぃーすせんちゅりー"
   },
   {
    "id": "news",
@@ -30,23 +34,27 @@
      "colors": [
       "#7A3E9D",
       "#E60012"
-     ]
+     ],
+     "reading": "こやまけいいちろう"
     },
     {
      "name": "増田貴久",
      "colors": [
       "#FFD400",
       "#C9A227"
-     ]
+     ],
+     "reading": "ますだたかひさ"
     },
     {
      "name": "加藤シゲアキ",
      "colors": [
       "#009944",
       "#0068B7"
-     ]
+     ],
+     "reading": "かとうしげあき"
     }
-   ]
+   ],
+   "reading": "にゅーす"
   },
   {
    "id": "super-eight",
@@ -55,25 +63,31 @@
    "members": [
     {
      "name": "横山裕",
-     "color": "#000000"
+     "color": "#000000",
+     "reading": "よこやまゆう"
     },
     {
      "name": "村上信五",
-     "color": "#7A3E9D"
+     "color": "#7A3E9D",
+     "reading": "むらかみしんご"
     },
     {
      "name": "丸山隆平",
-     "color": "#F39800"
+     "color": "#F39800",
+     "reading": "まるやまりゅうへい"
     },
     {
      "name": "安田章大",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "やすだしょうた"
     },
     {
      "name": "大倉忠義",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "おおくらただよし"
     }
-   ]
+   ],
+   "reading": "すーぱーえいと"
   },
   {
    "id": "hey-say-jump",
@@ -82,33 +96,41 @@
    "members": [
     {
      "name": "山田涼介",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "やまだりょうすけ"
     },
     {
      "name": "知念侑李",
-     "color": "#FF7BAC"
+     "color": "#FF7BAC",
+     "reading": "ちねんゆうり"
     },
     {
      "name": "有岡大貴",
-     "color": "#F39800"
+     "color": "#F39800",
+     "reading": "ありおかだいき"
     },
     {
      "name": "伊野尾慧",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "いのおけい"
     },
     {
      "name": "髙木雄也",
-     "color": "#7A3E9D"
+     "color": "#7A3E9D",
+     "reading": "たかきゆうや"
     },
     {
      "name": "八乙女光",
-     "color": "#FFD400"
+     "color": "#FFD400",
+     "reading": "やおとめひかる"
     },
     {
      "name": "薮宏太",
-     "color": "#8CC63F"
+     "color": "#8CC63F",
+     "reading": "やぶこうた"
     }
-   ]
+   ],
+   "reading": "へいせいじゃんぷ"
   },
   {
    "id": "kis-my-ft2",
@@ -117,29 +139,36 @@
    "members": [
     {
      "name": "藤ヶ谷太輔",
-     "color": "#FF7BAC"
+     "color": "#FF7BAC",
+     "reading": "ふじがやたいすけ"
     },
     {
      "name": "玉森裕太",
-     "color": "#FFD400"
+     "color": "#FFD400",
+     "reading": "たまもりゆうた"
     },
     {
      "name": "宮田俊哉",
-     "color": "#7A3E9D"
+     "color": "#7A3E9D",
+     "reading": "みやたとしや"
     },
     {
      "name": "横尾渉",
-     "color": "#F39800"
+     "color": "#F39800",
+     "reading": "よこおわたる"
     },
     {
      "name": "二階堂高嗣",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "にかいどうたかし"
     },
     {
      "name": "千賀健永",
-     "color": "#6EC6E8"
+     "color": "#6EC6E8",
+     "reading": "せんがけんと"
     }
-   ]
+   ],
+   "reading": "きすまいふっとつー"
   },
   {
    "id": "timelesz",
@@ -148,37 +177,46 @@
    "members": [
     {
      "name": "佐藤勝利",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "さとうしょうり"
     },
     {
      "name": "菊池風磨",
-     "color": "#7A3E9D"
+     "color": "#7A3E9D",
+     "reading": "きくちふうま"
     },
     {
      "name": "松島聡",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "まつしまそう"
     },
     {
      "name": "寺西拓人",
-     "color": "#6EC6E8"
+     "color": "#6EC6E8",
+     "reading": "てらにしたくと"
     },
     {
      "name": "原嘉孝",
-     "color": "#8CC63F"
+     "color": "#8CC63F",
+     "reading": "はらよしたか"
     },
     {
      "name": "橋本将生",
-     "color": "#FF7BAC"
+     "color": "#FF7BAC",
+     "reading": "はしもとまさき"
     },
     {
      "name": "猪俣周杜",
-     "color": "#FFD400"
+     "color": "#FFD400",
+     "reading": "いのまたしゅうと"
     },
     {
      "name": "篠塚大輝",
-     "color": "#FFFFFF"
+     "color": "#FFFFFF",
+     "reading": "しのづかたいき"
     }
-   ]
+   ],
+   "reading": "たいむれす"
   },
   {
    "id": "abcz",
@@ -187,21 +225,26 @@
    "members": [
     {
      "name": "橋本良亮",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "はしもとりょうすけ"
     },
     {
      "name": "五関晃一",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "ごせきこういち"
     },
     {
      "name": "塚田僚一",
-     "color": "#FFD400"
+     "color": "#FFD400",
+     "reading": "つかだりょういち"
     },
     {
      "name": "戸塚祥太",
-     "color": "#FF7BAC"
+     "color": "#FF7BAC",
+     "reading": "とつかしょうた"
     }
-   ]
+   ],
+   "reading": "えーびーしーずぃー"
   },
   {
    "id": "twiine",
@@ -209,12 +252,15 @@
    "section": "debut",
    "members": [
     {
-     "name": "藤井流星"
+     "name": "藤井流星",
+     "reading": "ふじいりゅうせい"
     },
     {
-     "name": "小瀧望"
+     "name": "小瀧望",
+     "reading": "こたきのぞむ"
     }
-   ]
+   ],
+   "reading": "とぅいーん"
   },
   {
    "id": "sixtones",
@@ -223,29 +269,36 @@
    "members": [
     {
      "name": "ジェシー",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "じぇしー"
     },
     {
      "name": "京本大我",
-     "color": "#FF7BAC"
+     "color": "#FF7BAC",
+     "reading": "きょうもとたいが"
     },
     {
      "name": "松村北斗",
-     "color": "#000000"
+     "color": "#000000",
+     "reading": "まつむらほくと"
     },
     {
      "name": "髙地優吾",
-     "color": "#FFD400"
+     "color": "#FFD400",
+     "reading": "こうちゆうご"
     },
     {
      "name": "森本慎太郎",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "もりもとしんたろう"
     },
     {
      "name": "田中樹",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "たなかじゅり"
     }
-   ]
+   ],
+   "reading": "すとーんず"
   },
   {
    "id": "snow-man",
@@ -254,41 +307,51 @@
    "members": [
     {
      "name": "岩本照",
-     "color": "#FFD400"
+     "color": "#FFD400",
+     "reading": "いわもとひかる"
     },
     {
      "name": "深澤辰哉",
-     "color": "#7A3E9D"
+     "color": "#7A3E9D",
+     "reading": "ふかざわたつや"
     },
     {
      "name": "ラウール",
-     "color": "#FFFFFF"
+     "color": "#FFFFFF",
+     "reading": "らうーる"
     },
     {
      "name": "渡辺翔太",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "わたなべしょうた"
     },
     {
      "name": "向井康二",
-     "color": "#F39800"
+     "color": "#F39800",
+     "reading": "むかいこうじ"
     },
     {
      "name": "阿部亮平",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "あべりょうへい"
     },
     {
      "name": "目黒蓮",
-     "color": "#000000"
+     "color": "#000000",
+     "reading": "めぐろれん"
     },
     {
      "name": "宮舘涼太",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "みやだてりょうた"
     },
     {
      "name": "佐久間大介",
-     "color": "#FF7BAC"
+     "color": "#FF7BAC",
+     "reading": "さくまだいすけ"
     }
-   ]
+   ],
+   "reading": "すのーまん"
   },
   {
    "id": "naniwa-danshi",
@@ -297,33 +360,41 @@
    "members": [
     {
      "name": "西畑大吾",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "にしはただいご"
     },
     {
      "name": "大西流星",
-     "color": "#F39800"
+     "color": "#F39800",
+     "reading": "おおにしりゅうせい"
     },
     {
      "name": "道枝駿佑",
-     "color": "#FF7BAC"
+     "color": "#FF7BAC",
+     "reading": "みちえだしゅんすけ"
     },
     {
      "name": "高橋恭平",
-     "color": "#7A3E9D"
+     "color": "#7A3E9D",
+     "reading": "たかはしきょうへい"
     },
     {
      "name": "長尾謙杜",
-     "color": "#FFD400"
+     "color": "#FFD400",
+     "reading": "ながおけんと"
     },
     {
      "name": "藤原丈一郎",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "ふじわらじょういちろう"
     },
     {
      "name": "大橋和也",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "おおはしかずや"
     }
-   ]
+   ],
+   "reading": "なにわだんし"
   },
   {
    "id": "travis-japan",
@@ -332,33 +403,41 @@
    "members": [
     {
      "name": "宮近海斗",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "みやちかかいと"
     },
     {
      "name": "中村海人",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "なかむらかいと"
     },
     {
      "name": "七五三掛龍也",
-     "color": "#FF7BAC"
+     "color": "#FF7BAC",
+     "reading": "しめかけりゅうや"
     },
     {
      "name": "川島如恵留",
-     "color": "#FFFFFF"
+     "color": "#FFFFFF",
+     "reading": "かわしまのえる"
     },
     {
      "name": "吉澤閑也",
-     "color": "#FFD400"
+     "color": "#FFD400",
+     "reading": "よしざわしずや"
     },
     {
      "name": "松田元太",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "まつだげんた"
     },
     {
      "name": "松倉海斗",
-     "color": "#F39800"
+     "color": "#F39800",
+     "reading": "まつくらかいと"
     }
-   ]
+   ],
+   "reading": "とらびすじゃぱん"
   },
   {
    "id": "ae-group",
@@ -367,21 +446,26 @@
    "members": [
     {
      "name": "正門良規",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "まさかどよしのり"
     },
     {
      "name": "末澤誠也",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "すえざわせいや"
     },
     {
      "name": "小島健",
-     "color": "#7A3E9D"
+     "color": "#7A3E9D",
+     "reading": "こじまけん"
     },
     {
      "name": "佐野晶哉",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "さのまさや"
     }
-   ]
+   ],
+   "reading": "えぇぐるーぷ"
   },
   {
    "id": "four-yu",
@@ -390,21 +474,26 @@
    "members": [
     {
      "name": "福田悠太",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "ふくだゆうた"
     },
     {
      "name": "辰巳雄大",
-     "color": "#FFD400"
+     "color": "#FFD400",
+     "reading": "たつみゆうだい"
     },
     {
      "name": "越岡裕貴",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "こしおかゆうき"
     },
     {
      "name": "松崎祐介",
-     "color": "#7A3E9D"
+     "color": "#7A3E9D",
+     "reading": "まつざきゆうすけ"
     }
-   ]
+   ],
+   "reading": "ふぉーゆー"
   },
   {
    "id": "key-to-lit",
@@ -413,25 +502,31 @@
    "members": [
     {
      "name": "岩﨑大昇",
-     "color": "#FFFFFF"
+     "color": "#FFFFFF",
+     "reading": "いわさきたいしょう"
     },
     {
      "name": "井上瑞稀",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "いのうえみずき"
     },
     {
      "name": "中村嶺亜",
-     "color": "#FF7BAC"
+     "color": "#FF7BAC",
+     "reading": "なかむられいあ"
     },
     {
      "name": "猪狩蒼弥",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "いがりそうや"
     },
     {
      "name": "佐々木大光",
-     "color": "#00A6B6"
+     "color": "#00A6B6",
+     "reading": "ささきたいこう"
     }
-   ]
+   ],
+   "reading": "きーとぅりっと"
   },
   {
    "id": "king-and-prince",
@@ -440,13 +535,16 @@
    "members": [
     {
      "name": "永瀬廉",
-     "color": "#000000"
+     "color": "#000000",
+     "reading": "ながせれん"
     },
     {
      "name": "髙橋海人",
-     "color": "#FFB800"
+     "color": "#FFB800",
+     "reading": "たかはしかいと"
     }
-   ]
+   ],
+   "reading": "きんぐあんどぷりんす"
   },
   {
    "id": "acees",
@@ -455,25 +553,31 @@
    "members": [
     {
      "name": "浮所飛貴",
-     "color": "#FF7A00"
+     "color": "#FF7A00",
+     "reading": "うきしょひだか"
     },
     {
      "name": "那須雄登",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "なすゆうと"
     },
     {
      "name": "作間龍斗",
-     "color": "#7D3C98"
+     "color": "#7D3C98",
+     "reading": "さくまりゅうと"
     },
     {
      "name": "深田竜生",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "ふかだりゅうせい"
     },
     {
      "name": "佐藤龍我",
-     "color": "#FFD400"
+     "color": "#FFD400",
+     "reading": "さとうりゅうが"
     }
-   ]
+   ],
+   "reading": "えーしーず"
   },
   {
    "id": "bandzai",
@@ -482,37 +586,46 @@
    "members": [
     {
      "name": "橋本涼",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "はしもとりょう"
     },
     {
      "name": "矢花黎",
-     "color": "#FFFFFF"
+     "color": "#FFFFFF",
+     "reading": "やばなれい"
     },
     {
      "name": "今野大輝",
-     "color": "#F06292"
+     "color": "#F06292",
+     "reading": "こんのたいき"
     },
     {
      "name": "菅田琳寧",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "すがたりんね"
     },
     {
      "name": "本髙克樹",
-     "color": "#009944"
+     "color": "#009944",
+     "reading": "もとだかかつき"
     },
     {
      "name": "鈴木悠仁",
-     "color": "#FF7A00"
+     "color": "#FF7A00",
+     "reading": "すずきゆうじん"
     },
     {
      "name": "川﨑星輝",
-     "color": "#5BC2E7"
+     "color": "#5BC2E7",
+     "reading": "かわさきほしき"
     },
     {
      "name": "稲葉通陽",
-     "color": "#F2B705"
+     "color": "#F2B705",
+     "reading": "いなばみちはる"
     }
-   ]
+   ],
+   "reading": "ばんざい"
   },
   {
    "id": "ambitious",
@@ -521,33 +634,41 @@
    "members": [
     {
      "name": "真弓孟之",
-     "color": "#E60012"
+     "color": "#E60012",
+     "reading": "まゆみたけゆき"
     },
     {
      "name": "岡佑吏",
-     "color": "#FFD400"
+     "color": "#FFD400",
+     "reading": "おかゆうり"
     },
     {
      "name": "永岡蓮王",
-     "color": "#FFFFFF"
+     "color": "#FFFFFF",
+     "reading": "ながおかれお"
     },
     {
      "name": "井上一太",
-     "color": "#5BC2E7"
+     "color": "#5BC2E7",
+     "reading": "いのうえいちた"
     },
     {
      "name": "浦陸斗",
-     "color": "#F06292"
+     "color": "#F06292",
+     "reading": "うらりくと"
     },
     {
      "name": "大内リオン",
-     "color": "#0068B7"
+     "color": "#0068B7",
+     "reading": "おおうちりおん"
     },
     {
      "name": "山中一輝",
-     "color": "#C9A227"
+     "color": "#C9A227",
+     "reading": "やまなかいっき"
     }
-   ]
+   ],
+   "reading": "あんびしゃす"
   },
   {
    "id": "boys-be",
@@ -555,36 +676,47 @@
    "section": "junior",
    "members": [
     {
-     "name": "伊藤篤志"
+     "name": "伊藤篤志",
+     "reading": "いとうあつし"
     },
     {
-     "name": "池川侑希弥"
+     "name": "池川侑希弥",
+     "reading": "いけがわゆきや"
     },
     {
-     "name": "角紳太郎"
+     "name": "角紳太郎",
+     "reading": "すみしんたろう"
     },
     {
-     "name": "丸岡晃聖"
+     "name": "丸岡晃聖",
+     "reading": "まるおかこうせい"
     },
     {
-     "name": "北村仁太郎"
+     "name": "北村仁太郎",
+     "reading": "きたむらじんたろう"
     },
     {
-     "name": "中川惺太"
+     "name": "中川惺太",
+     "reading": "なかがわせいた"
     },
     {
-     "name": "亀井海聖"
+     "name": "亀井海聖",
+     "reading": "かめいかいり"
     },
     {
-     "name": "岩倉司"
+     "name": "岩倉司",
+     "reading": "いわくらつかさ"
     },
     {
-     "name": "上垣廣祐"
+     "name": "上垣廣祐",
+     "reading": "うえがきこうすけ"
     },
     {
-     "name": "千田藍生"
+     "name": "千田藍生",
+     "reading": "せんだあおい"
     }
-   ]
+   ],
+   "reading": "ぼーいずびー"
   },
   {
    "id": "howzit",
@@ -592,131 +724,164 @@
    "section": "junior",
    "members": [
     {
-     "name": "織山尚大"
+     "name": "織山尚大",
+     "reading": "おりやまなお"
     },
     {
-     "name": "西村拓哉"
+     "name": "西村拓哉",
+     "reading": "にしむらたくや"
     },
     {
-     "name": "黒田光輝"
+     "name": "黒田光輝",
+     "reading": "くろだこうき"
     },
     {
-     "name": "檜山光成"
+     "name": "檜山光成",
+     "reading": "ひやまこうせい"
     },
     {
-     "name": "ヴァサイェガ渉"
+     "name": "ヴァサイェガ渉",
+     "reading": "ゔぁさいぇがわたる"
     }
-   ]
+   ],
+   "reading": "はうじっと"
   }
  ],
  "solos": [
   {
    "id": "solo-kimura",
-   "name": "木村拓哉"
+   "name": "木村拓哉",
+   "reading": "きむらたくや"
   },
   {
    "id": "solo-koichi",
-   "name": "堂本光一"
+   "name": "堂本光一",
+   "reading": "どうもとこういち"
   },
   {
    "id": "solo-aiba",
-   "name": "相葉雅紀"
+   "name": "相葉雅紀",
+   "reading": "あいばまさき"
   },
   {
    "id": "solo-sakurai",
-   "name": "櫻井翔"
+   "name": "櫻井翔",
+   "reading": "さくらいしょう"
   },
   {
    "id": "solo-uchi",
-   "name": "内博貴"
+   "name": "内博貴",
+   "reading": "うちひろき"
   },
   {
    "id": "solo-ueda",
-   "name": "上田竜也"
+   "name": "上田竜也",
+   "reading": "うえだたつや"
   },
   {
    "id": "solo-nakamaru",
-   "name": "中丸雄一"
+   "name": "中丸雄一",
+   "reading": "なかまるゆういち"
   },
   {
    "id": "solo-yuto",
-   "name": "中島裕翔"
+   "name": "中島裕翔",
+   "reading": "なかじまゆうと"
   },
   {
    "id": "solo-shigeoka",
-   "name": "重岡大毅"
+   "name": "重岡大毅",
+   "reading": "しげおかだいき"
   },
   {
    "id": "solo-kiriyama",
-   "name": "桐山照史"
+   "name": "桐山照史",
+   "reading": "きりやまあきと"
   },
   {
    "id": "solo-nakama",
-   "name": "中間淳太"
+   "name": "中間淳太",
+   "reading": "なかまじゅんた"
   },
   {
    "id": "solo-kamiyama",
-   "name": "神山智洋"
+   "name": "神山智洋",
+   "reading": "かみやまともひろ"
   },
   {
    "id": "solo-hamada",
-   "name": "濵田崇裕"
+   "name": "濵田崇裕",
+   "reading": "はまだたかひろ"
   },
   {
    "id": "solo-hasegawa",
-   "name": "長谷川純"
+   "name": "長谷川純",
+   "reading": "はせがわじゅん"
   },
   {
    "id": "solo-okamoto",
-   "name": "岡本圭人"
+   "name": "岡本圭人",
+   "reading": "おかもとけいと"
   },
   {
    "id": "solo-kento",
-   "name": "中島健人"
+   "name": "中島健人",
+   "reading": "なかじまけんと"
   },
   {
    "id": "solo-kusama",
-   "name": "草間リチャード敬太"
+   "name": "草間リチャード敬太",
+   "reading": "くさまりちゃーどけいた"
   },
   {
    "id": "solo-hayashi",
-   "name": "林翔太"
+   "name": "林翔太",
+   "reading": "はやししょうた"
   },
   {
    "id": "solo-muro",
-   "name": "室龍太"
+   "name": "室龍太",
+   "reading": "むろりゅうた"
   },
   {
    "id": "solo-takada",
-   "name": "高田翔"
+   "name": "高田翔",
+   "reading": "たかだしょう"
   },
   {
    "id": "solo-imae",
-   "name": "今江大地"
+   "name": "今江大地",
+   "reading": "いまえだいち"
   },
   {
    "id": "solo-matsumoto-kota",
-   "name": "松本幸大"
+   "name": "松本幸大",
+   "reading": "まつもとこうた"
   },
   {
    "id": "solo-tomioka",
-   "name": "冨岡健翔"
+   "name": "冨岡健翔",
+   "reading": "とみおかけんと"
   },
   {
    "id": "solo-nozawa",
-   "name": "野澤祐樹"
+   "name": "野澤祐樹",
+   "reading": "のざわゆうき"
   },
   {
    "id": "solo-fujii",
-   "name": "藤井直樹"
+   "name": "藤井直樹",
+   "reading": "ふじいなおき"
   },
   {
    "id": "solo-utsumi",
-   "name": "内海光司"
+   "name": "内海光司",
+   "reading": "うつみこうじ"
   },
   {
    "id": "solo-sato-atsuhiro",
-   "name": "佐藤アツヒロ"
+   "name": "佐藤アツヒロ",
+   "reading": "さとうあつひろ"
   }
  ],
  "updates": [
@@ -728,10 +893,8 @@
    "url": "https://tdp.tv-asahi.co.jp/ambers2027/",
    "targetIds": [
     "news:加藤シゲアキ",
-    "news",
     "travis-japan:吉澤閑也",
-    "travis-japan:松倉海斗",
-    "travis-japan"
+    "travis-japan:松倉海斗"
    ]
   },
   {
@@ -741,8 +904,7 @@
    "title": "弊社契約タレント 加藤シゲアキ（NEWS）活動再開に関するご報告",
    "url": "https://starto.jp/s/p/news/detail/101158?page=0&artist=",
    "targetIds": [
-    "news:加藤シゲアキ",
-    "news"
+    "news:加藤シゲアキ"
    ]
   },
   {
@@ -752,8 +914,7 @@
    "title": "増田貴久 出演 映画「踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ！」2027年3月24日(水) Blu-ray/DVD 発売決定！",
    "url": "https://movie-product.ponycanyon.co.jp/item190/",
    "targetIds": [
-    "news:増田貴久",
-    "news"
+    "news:増田貴久"
    ]
   },
   {
@@ -773,9 +934,7 @@
    "title": "TWiiNEファンクラブ入会受付開始",
    "url": "https://www.familyclub.jp/information/view/id/2736",
    "targetIds": [
-    "twiine",
-    "twiine:藤井流星",
-    "twiine:小瀧望"
+    "twiine"
    ]
   },
   {
@@ -795,21 +954,7 @@
    "title": "藤井流星・小瀧望の新ユニット「TWiiNE」結成に関するお知らせ",
    "url": "https://starto.jp/s/p/news/detail/101155?page=0&artist=",
    "targetIds": [
-    "twiine:藤井流星",
-    "twiine:小瀧望",
     "twiine"
-   ]
-  },
-  {
-   "id": "u5",
-   "date": "2026-12-24",
-   "category": "info",
-   "title": "藤井流星・小瀧望の新ユニット「TWiiNE」結成に関するお知らせ",
-   "url": "https://starto.jp/s/p/news/detail/101155?artist=",
-   "targetIds": [
-    "twiine",
-    "twiine:藤井流星",
-    "twiine:小瀧望"
    ]
   },
   {
@@ -819,43 +964,17 @@
    "title": "TWiiNEファンクラブ発足のご案内",
    "url": "https://www.familyclub.jp/information/view/id/2735",
    "targetIds": [
-    "twiine",
-    "twiine:藤井流星",
-    "twiine:小瀧望"
-   ]
-  },
-  {
-   "id": "u-aHR0cHM6Ly9mYW1p",
-   "date": "2026-12-23",
-   "category": "goods",
-   "title": "NEW 【新写真情報】なにわ男子 新写真（「なにわ男子 DOME LIVE 2026-2027 「ND⁵⁺」 ～あけおめぇ 初夢ぇ Stay with MEE～」グッズオフショット）販売情報",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6171?cd=shop_info",
-   "targetIds": [
-    "naniwa-danshi",
-    "naniwa-danshi:西畑大吾",
-    "naniwa-danshi:大西流星",
-    "naniwa-danshi:道枝駿佑",
-    "naniwa-danshi:高橋恭平",
-    "naniwa-danshi:長尾謙杜",
-    "naniwa-danshi:藤原丈一郎",
-    "naniwa-danshi:大橋和也"
+    "twiine"
    ]
   },
   {
    "id": "u10",
    "date": "2026-12-23",
-   "category": "live",
+   "category": "goods",
    "title": "「Travis Japan Concert Tour 2027 Jewelry Basket」神奈川公演グッズ販売情報",
    "url": "https://starto.jp/s/p/live/10616?tab=goods",
    "targetIds": [
-    "travis-japan",
-    "travis-japan:宮近海斗",
-    "travis-japan:中村海人",
-    "travis-japan:七五三掛龍也",
-    "travis-japan:川島如恵留",
-    "travis-japan:吉澤閑也",
-    "travis-japan:松田元太",
-    "travis-japan:松倉海斗"
+    "travis-japan"
    ]
   },
   {
@@ -865,14 +984,7 @@
    "title": "なにわ男子 新写真12月31日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6171",
    "targetIds": [
-    "naniwa-danshi",
-    "naniwa-danshi:西畑大吾",
-    "naniwa-danshi:大西流星",
-    "naniwa-danshi:道枝駿佑",
-    "naniwa-danshi:高橋恭平",
-    "naniwa-danshi:長尾謙杜",
-    "naniwa-danshi:藤原丈一郎",
-    "naniwa-danshi:大橋和也"
+    "naniwa-danshi"
    ]
   },
   {
@@ -882,26 +994,17 @@
    "title": "King & Prince 8th Album「FUSION」2027年2月24日(水) 発売決定！",
    "url": "https://www.universal-music.co.jp/king-and-prince/news/2026-12-23/",
    "targetIds": [
-    "king-and-prince",
-    "king-and-prince:永瀬廉",
-    "king-and-prince:髙橋海人"
+    "king-and-prince"
    ]
   },
   {
    "id": "u8",
    "date": "2026-12-23",
-   "category": "live",
+   "category": "goods",
    "title": "「なにわ男子 DOME LIVE 2026-2027 「ND⁵⁺」 ～あけおめぇ 初夢ぇ Stay with MEE～」大阪公演グッズ販売情報",
    "url": "https://starto.jp/s/p/live/10617?tab=goods",
    "targetIds": [
-    "naniwa-danshi",
-    "naniwa-danshi:西畑大吾",
-    "naniwa-danshi:大西流星",
-    "naniwa-danshi:道枝駿佑",
-    "naniwa-danshi:高橋恭平",
-    "naniwa-danshi:長尾謙杜",
-    "naniwa-danshi:藤原丈一郎",
-    "naniwa-danshi:大橋和也"
+    "naniwa-danshi"
    ]
   },
   {
@@ -912,7 +1015,6 @@
    "url": "https://www.tbs.co.jp/onair/j3_tbs/",
    "targetIds": [
     "sixtones:ジェシー",
-    "sixtones",
     "sixtones:田中樹"
    ]
   },
@@ -923,35 +1025,17 @@
    "title": "松村北斗 出演 Netflixシリーズ「九条の大罪」2027年4月23日(金) Blu-ray/DVD BOX 発売決定！",
    "url": "https://sinsofkujo.toho-movie.jp/",
    "targetIds": [
-    "sixtones:松村北斗",
-    "sixtones"
+    "sixtones:松村北斗"
    ]
   },
   {
    "id": "u26",
    "date": "2026-12-22",
-   "category": "live",
+   "category": "goods",
    "title": "「 Hey! Say! JUMP DOME TOUR 2026-2027 Juliet」大阪公演グッズ販売情報",
    "url": "https://starto.jp/s/p/live/10602?tab=goods",
    "targetIds": [
-    "hey-say-jump",
-    "hey-say-jump:山田涼介",
-    "hey-say-jump:知念侑李",
-    "hey-say-jump:有岡大貴",
-    "hey-say-jump:髙木雄也",
-    "hey-say-jump:伊野尾慧",
-    "hey-say-jump:八乙女光",
-    "hey-say-jump:薮宏太"
-   ]
-  },
-  {
-   "id": "u-aHR0cHM6Ly9mYW1p",
-   "date": "2026-12-21",
-   "category": "goods",
-   "title": "NEW 【新写真情報】木村拓哉 新写真（オリジナルフォト）販売情報",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6165?cd=shop_info",
-   "targetIds": [
-    "solo-kimura"
+    "hey-say-jump"
    ]
   },
   {
@@ -961,11 +1045,7 @@
    "title": "Aぇ! group 3rd Album「ENJOYN」 2027年2月17日(水) 発売決定！",
    "url": "https://sp.universal-music.co.jp/aegroup/enjoyn/",
    "targetIds": [
-    "ae-group",
-    "ae-group:正門良規",
-    "ae-group:末澤誠也",
-    "ae-group:小島健",
-    "ae-group:佐野晶哉"
+    "ae-group"
    ]
   },
   {
@@ -975,14 +1055,7 @@
    "title": "なにわ男子 12th Single「Love Is Blind」2027年2月17日(水) 発売決定！",
    "url": "https://web.storm-labels.co.jp/s/st/discography/LCCA-6325",
    "targetIds": [
-    "naniwa-danshi",
-    "naniwa-danshi:西畑大吾",
-    "naniwa-danshi:大西流星",
-    "naniwa-danshi:道枝駿佑",
-    "naniwa-danshi:高橋恭平",
-    "naniwa-danshi:長尾謙杜",
-    "naniwa-danshi:藤原丈一郎",
-    "naniwa-danshi:大橋和也"
+    "naniwa-danshi"
    ]
   },
   {
@@ -992,28 +1065,17 @@
    "title": "「Aぇ! group LIVE TOUR 2027 ENJOYN」公演決定！",
    "url": "https://starto.jp/s/p/live/10642",
    "targetIds": [
-    "ae-group",
-    "ae-group:正門良規",
-    "ae-group:末澤誠也",
-    "ae-group:小島健",
-    "ae-group:佐野晶哉"
+    "ae-group"
    ]
   },
   {
    "id": "u28",
    "date": "2026-12-21",
-   "category": "live",
+   "category": "goods",
    "title": "「 Hey! Say! JUMP DOME TOUR 2026-2027 Juliet」東京公演グッズ販売情報",
    "url": "https://starto.jp/s/p/live/10602?tab=goods",
    "targetIds": [
-    "hey-say-jump",
-    "hey-say-jump:山田涼介",
-    "hey-say-jump:知念侑李",
-    "hey-say-jump:有岡大貴",
-    "hey-say-jump:髙木雄也",
-    "hey-say-jump:伊野尾慧",
-    "hey-say-jump:八乙女光",
-    "hey-say-jump:薮宏太"
+    "hey-say-jump"
    ]
   },
   {
@@ -1053,17 +1115,8 @@
    "title": "深澤辰哉 MC「カッコつけたい男たち」12月29日(火) TBSにて放送決定！",
    "url": "https://www.tbs.co.jp/onair/kakkotsuketaimens/",
    "targetIds": [
-    "snow-man:深澤辰哉",
-    "snow-man"
+    "snow-man:深澤辰哉"
    ]
-  },
-  {
-   "id": "u29",
-   "date": "2026-12-19",
-   "category": "live",
-   "title": "「COUNTDOWN CONCERT 2026-2027 STARTO to WORLD」 グッズ販売情報",
-   "url": "https://starto.jp/s/p/live/10631?tab=goods",
-   "targetIds": []
   },
   {
    "id": "u64",
@@ -1072,21 +1125,7 @@
    "title": "「横山裕の開運！SUPER新年会2027」カンテレ/フジテレビ系にて2027年1月3日(日) 放送決定！",
    "url": "https://www.ktv.jp/supershinnenkai/",
    "targetIds": [
-    "super-eight:横山裕",
-    "super-eight"
-   ]
-  },
-  {
-   "id": "u-aHR0cHM6Ly9mYW1p",
-   "date": "2026-12-18",
-   "category": "goods",
-   "title": "【新商品情報】20th Century Original Goods 2026",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6124?cd=shop_info",
-   "targetIds": [
-    "20th-century",
-    "20th-century:坂本昌行",
-    "20th-century:長野博",
-    "20th-century:井ノ原快彦"
+    "super-eight:横山裕"
    ]
   },
   {
@@ -1126,8 +1165,7 @@
    "title": "丸山隆平 出演「LOST10」2027年5月7日(金) Blu-ray/DVD BOX 発売決定！",
    "url": "https://www.tbs.co.jp/lost10/",
    "targetIds": [
-    "super-eight:丸山隆平",
-    "super-eight"
+    "super-eight:丸山隆平"
    ]
   },
   {
@@ -1137,8 +1175,7 @@
    "title": "西畑大吾 主演「時給三〇〇円の死神」2027年4月7日(水) Blu-ray/DVD 発売決定！",
    "url": "https://gaga.ne.jp/jikyu-300movie/",
    "targetIds": [
-    "naniwa-danshi:西畑大吾",
-    "naniwa-danshi"
+    "naniwa-danshi:西畑大吾"
    ]
   },
   {
@@ -1148,10 +1185,7 @@
    "title": "20th Century 新曲「表裏」テレビ東京系ドラマ9「地検のS」主題歌決定＆2027年1月15日(金) 配信リリース決定！",
    "url": "https://mentrecording.jp/20thcentury/news/detail.php?id=1137849",
    "targetIds": [
-    "20th-century",
-    "20th-century:坂本昌行",
-    "20th-century:長野博",
-    "20th-century:井ノ原快彦"
+    "20th-century"
    ]
   },
   {
@@ -1161,17 +1195,8 @@
    "title": "安田章大 主演「平行と垂直」2027年4月21日(水) Blu-ray/DVD 発売決定！",
    "url": "https://www.toei-video.co.jp/heikoutosuichoku/",
    "targetIds": [
-    "super-eight:安田章大",
-    "super-eight"
+    "super-eight:安田章大"
    ]
-  },
-  {
-   "id": "u35",
-   "date": "2026-12-18",
-   "category": "live",
-   "title": "「Endless SHOCK Memories -CONTINUE-」 長野公演(サントミューゼ（上田市交流文化芸術センター） 大ホール)グッズ販売情報",
-   "url": "https://starto.jp/s/p/live/10593?tab=goods",
-   "targetIds": []
   },
   {
    "id": "u55",
@@ -1180,42 +1205,17 @@
    "title": "20th Century 新商品12月26日(土)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6124",
    "targetIds": [
-    "20th-century",
-    "20th-century:坂本昌行",
-    "20th-century:長野博",
-    "20th-century:井ノ原快彦"
-   ]
-  },
-  {
-   "id": "u-aHR0cHM6Ly9mYW1p",
-   "date": "2026-12-17",
-   "category": "goods",
-   "title": "【新写真情報】Kis-My-Ft2 新写真（「Kis-My-Ft2 DOME TOUR 2026-2027 fan IS・・・・・・」グッズオフショット）販売情報",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6025?cd=shop_info",
-   "targetIds": [
-    "kis-my-ft2",
-    "kis-my-ft2:藤ヶ谷太輔",
-    "kis-my-ft2:玉森裕太",
-    "kis-my-ft2:宮田俊哉",
-    "kis-my-ft2:横尾渉",
-    "kis-my-ft2:二階堂高嗣",
-    "kis-my-ft2:千賀健永"
+    "20th-century"
    ]
   },
   {
    "id": "u30",
    "date": "2026-12-17",
-   "category": "live",
+   "category": "goods",
    "title": "「Kis-My-Ft2 DOME TOUR 2026-2027 fan IS・・・・・・」グッズ会場販売情報",
    "url": "https://starto.jp/s/p/live/10594?tab=goods",
    "targetIds": [
-    "kis-my-ft2",
-    "kis-my-ft2:千賀健永",
-    "kis-my-ft2:宮田俊哉",
-    "kis-my-ft2:横尾渉",
-    "kis-my-ft2:藤ヶ谷太輔",
-    "kis-my-ft2:玉森裕太",
-    "kis-my-ft2:二階堂高嗣"
+    "kis-my-ft2"
    ]
   },
   {
@@ -1225,13 +1225,7 @@
    "title": "Kis-My-Ft2 新写真12月25日(金)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6025",
    "targetIds": [
-    "kis-my-ft2",
-    "kis-my-ft2:千賀健永",
-    "kis-my-ft2:宮田俊哉",
-    "kis-my-ft2:横尾渉",
-    "kis-my-ft2:藤ヶ谷太輔",
-    "kis-my-ft2:玉森裕太",
-    "kis-my-ft2:二階堂高嗣"
+    "kis-my-ft2"
    ]
   },
   {
@@ -1241,18 +1235,7 @@
    "title": "猪狩蒼弥 2027年1月よりTBS系にて放送開始「台風の目」出演決定！",
    "url": "https://www.tbs.co.jp/taifunome_TBS/",
    "targetIds": [
-    "key-to-lit:猪狩蒼弥",
-    "key-to-lit"
-   ]
-  },
-  {
-   "id": "u-aHR0cHM6Ly9mYW1p",
-   "date": "2026-12-16",
-   "category": "goods",
-   "title": "【新写真情報】中島健人 新写真（「KENTY FRAGRANCE Winter Edition」オフショット）販売情報",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6143?cd=shop_info",
-   "targetIds": [
-    "solo-kento"
+    "key-to-lit:猪狩蒼弥"
    ]
   },
   {
@@ -1292,11 +1275,7 @@
    "title": "ふぉ～ゆ～ 新商品12月24日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6127",
    "targetIds": [
-    "four-yu",
-    "four-yu:福田悠太",
-    "four-yu:辰巳雄大",
-    "four-yu:越岡裕貴",
-    "four-yu:松崎祐介"
+    "four-yu"
    ]
   },
   {
@@ -1307,22 +1286,6 @@
    "url": "https://famikura-store.jp/s/j/diary/detail/6143",
    "targetIds": [
     "solo-kento"
-   ]
-  },
-  {
-   "id": "u-aHR0cHM6Ly9mYW1p",
-   "date": "2026-12-15",
-   "category": "goods",
-   "title": "【新写真情報】Kis-My-Ft2 新写真（シングル「La la la」MV＆ジャケ写オフショット）販売情報",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6069?cd=shop_info",
-   "targetIds": [
-    "kis-my-ft2",
-    "kis-my-ft2:藤ヶ谷太輔",
-    "kis-my-ft2:玉森裕太",
-    "kis-my-ft2:宮田俊哉",
-    "kis-my-ft2:横尾渉",
-    "kis-my-ft2:二階堂高嗣",
-    "kis-my-ft2:千賀健永"
    ]
   },
   {
@@ -1338,7 +1301,7 @@
   {
    "id": "u44",
    "date": "2026-12-15",
-   "category": "live",
+   "category": "appearance",
    "title": "佐藤アツヒロ FamiMallファンクラブ会員限定「アツヒロのクリスマス生配信」12月24日(木)19:00からFAMILY CLUB onlineにて生配信！",
    "url": "https://online.familyclub.jp/s/jno/page/fco_satoatsuhiro_Xmas",
    "targetIds": [
@@ -1352,13 +1315,7 @@
    "title": "Kis-My-Ft2 新写真12月23日(水)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6069",
    "targetIds": [
-    "kis-my-ft2",
-    "kis-my-ft2:千賀健永",
-    "kis-my-ft2:宮田俊哉",
-    "kis-my-ft2:横尾渉",
-    "kis-my-ft2:藤ヶ谷太輔",
-    "kis-my-ft2:玉森裕太",
-    "kis-my-ft2:二階堂高嗣"
+    "kis-my-ft2"
    ]
   },
   {
@@ -1368,50 +1325,17 @@
    "title": "【MERCH MARKET】「Travis Japan Concert Tour 2027 Jewelry Basket」オフィシャルグッズ",
    "url": "https://famikura-store.jp/s/j/diary/detail/6148?cd=shop_info",
    "targetIds": [
-    "travis-japan",
-    "travis-japan:宮近海斗",
-    "travis-japan:中村海人",
-    "travis-japan:七五三掛龍也",
-    "travis-japan:川島如恵留",
-    "travis-japan:吉澤閑也",
-    "travis-japan:松田元太",
-    "travis-japan:松倉海斗"
+    "travis-japan"
    ]
   },
   {
    "id": "u31",
    "date": "2026-12-14",
-   "category": "live",
+   "category": "goods",
    "title": "「Snow Man DOME TOUR 2026-2027 ALL SUITE」東京公演グッズ販売情報",
    "url": "https://starto.jp/s/p/live/10578?tab=goods",
    "targetIds": [
-    "snow-man",
-    "snow-man:岩本照",
-    "snow-man:深澤辰哉",
-    "snow-man:ラウール",
-    "snow-man:渡辺翔太",
-    "snow-man:向井康二",
-    "snow-man:阿部亮平",
-    "snow-man:目黒蓮",
-    "snow-man:宮舘涼太",
-    "snow-man:佐久間大介"
-   ]
-  },
-  {
-   "id": "u32",
-   "date": "2026-12-14",
-   "category": "live",
-   "title": "「Travis Japan Concert Tour 2027 Jewelry Basket」グッズ情報",
-   "url": "https://starto.jp/s/p/live/10616?tab=goods",
-   "targetIds": [
-    "travis-japan",
-    "travis-japan:宮近海斗",
-    "travis-japan:中村海人",
-    "travis-japan:七五三掛龍也",
-    "travis-japan:川島如恵留",
-    "travis-japan:吉澤閑也",
-    "travis-japan:松田元太",
-    "travis-japan:松倉海斗"
+    "snow-man"
    ]
   },
   {
@@ -1441,8 +1365,7 @@
    "title": "小島健 出演「DYS CASCADE-連鎖する猟奇殺人-」MBS/TBSにて2027年1月6日(水)より放送決定！",
    "url": "https://www.mbs.jp/dyscascade/",
    "targetIds": [
-    "ae-group:小島健",
-    "ae-group"
+    "ae-group:小島健"
    ]
   },
   {
@@ -1452,14 +1375,13 @@
    "title": "髙地優吾 2027年1月9日(土)より日本テレビ系で放送開始「カフネ」出演決定！",
    "url": "https://www.ntv.co.jp/cafune/",
    "targetIds": [
-    "sixtones:髙地優吾",
-    "sixtones"
+    "sixtones:髙地優吾"
    ]
   },
   {
    "id": "u38",
    "date": "2026-12-11",
-   "category": "live",
+   "category": "appearance",
    "title": "相葉雅紀 出演 READING HIGH noir『THANATOS～タナトス～』12月20日(日)17:00 最終公演をFAMILY CLUB onlineにて生配信！",
    "url": "https://online.familyclub.jp/s/jno/page/fco_RHnoir_thanatos2026",
    "targetIds": [
@@ -1473,14 +1395,7 @@
    "title": "Hey! Say! JUMP 新写真12月19日(土)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6077",
    "targetIds": [
-    "hey-say-jump",
-    "hey-say-jump:山田涼介",
-    "hey-say-jump:知念侑李",
-    "hey-say-jump:有岡大貴",
-    "hey-say-jump:髙木雄也",
-    "hey-say-jump:伊野尾慧",
-    "hey-say-jump:八乙女光",
-    "hey-say-jump:薮宏太"
+    "hey-say-jump"
    ]
   },
   {
@@ -1500,19 +1415,8 @@
    "title": "弊社契約タレント 加藤シゲアキ（NEWS）に関するご報告",
    "url": "https://starto.jp/s/p/news/detail/101099?artist=",
    "targetIds": [
-    "news",
-    "news:小山慶一郎",
-    "news:加藤シゲアキ",
-    "news:増田貴久"
+    "news:加藤シゲアキ"
    ]
-  },
-  {
-   "id": "u61",
-   "date": "2026-12-08",
-   "category": "goods",
-   "title": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080",
-   "targetIds": []
   },
   {
    "id": "u62",
@@ -1531,8 +1435,7 @@
    "title": "宮舘涼太 2027年1月よりテレビ朝日系にて放送開始「アンガー０～怒曜ワイド劇場～」出演決定！",
    "url": "https://www.tv-asahi.co.jp/anger-zero/",
    "targetIds": [
-    "snow-man:宮舘涼太",
-    "snow-man"
+    "snow-man:宮舘涼太"
    ]
   },
   {
@@ -1562,8 +1465,7 @@
    "title": "佐久間大介 主演「Reading Echoes『The Great Gatsby』― 彼が手に入れたすべては、たった一つの夢のためだった ―」公演決定！",
    "url": "https://starto.jp/s/p/live/10636",
    "targetIds": [
-    "snow-man:佐久間大介",
-    "snow-man"
+    "snow-man:佐久間大介"
    ]
   },
   {
@@ -1573,8 +1475,7 @@
    "title": "宮舘涼太 出演「다테님(ダテニム) Datenim」2027年1月3日(日) 日本テレビにて放送決定！",
    "url": "https://www.ntv.co.jp/topics/articles/19o0u8t6qc6ejbiup8.html",
    "targetIds": [
-    "snow-man:宮舘涼太",
-    "snow-man"
+    "snow-man:宮舘涼太"
    ]
   },
   {
@@ -1584,12 +1485,7 @@
    "title": "「KEY TO LITのオールナイトニッポンX」12月19日(土) 放送決定！",
    "url": "https://news.1242.com/article/557274",
    "targetIds": [
-    "key-to-lit",
-    "key-to-lit:岩﨑大昇",
-    "key-to-lit:井上瑞稀",
-    "key-to-lit:中村嶺亜",
-    "key-to-lit:猪狩蒼弥",
-    "key-to-lit:佐々木大光"
+    "key-to-lit"
    ]
   },
   {
@@ -1609,11 +1505,7 @@
    "title": "Aぇ! group 2027年2月7日(日) 開催「ユニ春！ライブ 2027」出演決定！",
    "url": "https://www.usj.co.jp/web/ja/jp/events/students/spring-2027/live",
    "targetIds": [
-    "ae-group",
-    "ae-group:正門良規",
-    "ae-group:末澤誠也",
-    "ae-group:小島健",
-    "ae-group:佐野晶哉"
+    "ae-group"
    ]
   },
   {
@@ -1623,8 +1515,7 @@
    "title": "加藤シゲアキがファシリテーターを務める音楽ライブ「S-POP LIVE」第3回 2027年2月6日(土) 開催決定！",
    "url": "https://s-poplive.jp/",
    "targetIds": [
-    "news:加藤シゲアキ",
-    "news"
+    "news:加藤シゲアキ"
    ]
   },
   {
@@ -1635,9 +1526,7 @@
    "url": "https://mashle.toho-movie.jp/",
    "targetIds": [
     "travis-japan:松田元太",
-    "travis-japan",
-    "key-to-lit:猪狩蒼弥",
-    "key-to-lit"
+    "key-to-lit:猪狩蒼弥"
    ]
   },
   {
@@ -1657,15 +1546,7 @@
    "title": "timeleszのカウントダウン公演への出演について",
    "url": "https://starto.jp/s/p/news/detail/101029?artist=",
    "targetIds": [
-    "timelesz",
-    "timelesz:佐藤勝利",
-    "timelesz:菊池風磨",
-    "timelesz:松島聡",
-    "timelesz:寺西拓人",
-    "timelesz:原嘉孝",
-    "timelesz:橋本将生",
-    "timelesz:猪俣周杜",
-    "timelesz:篠塚大輝"
+    "timelesz"
    ]
   },
   {
@@ -1675,8 +1556,7 @@
    "title": "ラウール 2027年3月12日(金) 公開「ダーウィンズゲーム」出演決定！",
    "url": "https://darwinsgame-movie.com/",
    "targetIds": [
-    "snow-man:ラウール",
-    "snow-man"
+    "snow-man:ラウール"
    ]
   },
   {
@@ -1686,11 +1566,7 @@
    "title": "「ふぉ〜ゆ〜シン喜劇2027」公演スケジュール&会員チケット情報",
    "url": "https://starto.jp/s/p/live/10629",
    "targetIds": [
-    "four-yu",
-    "four-yu:福田悠太",
-    "four-yu:辰巳雄大",
-    "four-yu:越岡裕貴",
-    "four-yu:松崎祐介"
+    "four-yu"
    ]
   },
   {
@@ -1700,8 +1576,7 @@
    "title": "原嘉孝 ナレーション出演「アジア制覇への軌跡 -バレーボール男子日本代表 GRIT-」2027年1月22日(金) 公開決定！",
    "url": "https://volley-movie.jp/",
    "targetIds": [
-    "timelesz:原嘉孝",
-    "timelesz"
+    "timelesz:原嘉孝"
    ]
   },
   {
@@ -1721,8 +1596,7 @@
    "title": "大橋和也 主演「踊れ！アニソンボーイズ」2027年5月14日(金) 公開決定！",
    "url": "https://www.culture-pub.jp/anisonboys_movie/",
    "targetIds": [
-    "naniwa-danshi:大橋和也",
-    "naniwa-danshi"
+    "naniwa-danshi:大橋和也"
    ]
   },
   {
@@ -1732,8 +1606,7 @@
    "title": "丸山隆平 主演 ブロードウェイミュージカル『ヘドウィグ・アンド・アングリーインチ』公演スケジュール&会員チケット情報",
    "url": "https://starto.jp/s/p/live/10628",
    "targetIds": [
-    "super-eight:丸山隆平",
-    "super-eight"
+    "super-eight:丸山隆平"
    ]
   },
   {
@@ -1743,8 +1616,7 @@
    "title": "加藤シゲアキに関するご報告",
    "url": "https://starto.jp/s/p/news/detail/100466?artist=",
    "targetIds": [
-    "news:加藤シゲアキ",
-    "news"
+    "news:加藤シゲアキ"
    ]
   },
   {
@@ -1754,11 +1626,7 @@
    "title": "ふぉ～ゆ～「あなたの空ケースに、CDを埋めさせてください。」開催決定！",
    "url": "https://www.teichiku.co.jp/artist/4U/",
    "targetIds": [
-    "four-yu",
-    "four-yu:福田悠太",
-    "four-yu:辰巳雄大",
-    "four-yu:越岡裕貴",
-    "four-yu:松崎祐介"
+    "four-yu"
    ]
   },
   {
@@ -1768,8 +1636,7 @@
    "title": "小山慶一郎「CHOI集会 〜ごちそうさま〜 全国!? Zeppツアー in クリスマス 2026」神奈川・大阪・福岡公演 一般プレイガイド情報",
    "url": "https://starto.jp/s/p/live/10585?tab=ticket",
    "targetIds": [
-    "news:小山慶一郎",
-    "news"
+    "news:小山慶一郎"
    ]
   },
   {
@@ -1779,11 +1646,6 @@
    "title": "佐々木大光（KEY TO LIT）に関するご報告",
    "url": "https://starto.jp/s/p/news/detail/100775?artist=",
    "targetIds": [
-    "key-to-lit",
-    "key-to-lit:岩﨑大昇",
-    "key-to-lit:井上瑞稀",
-    "key-to-lit:中村嶺亜",
-    "key-to-lit:猪狩蒼弥",
     "key-to-lit:佐々木大光"
    ]
   },
@@ -1794,8 +1656,7 @@
    "title": "松村北斗 主演「まだ見ぬ君へ」2027年4月2日(金) 公開決定！",
    "url": "https://movies.shochiku.co.jp/madaminukimie/",
    "targetIds": [
-    "sixtones:松村北斗",
-    "sixtones"
+    "sixtones:松村北斗"
    ]
   },
   {
@@ -1815,8 +1676,7 @@
    "title": "髙橋海人 初主演映画「プリズム」2027年3月5日(金) 公開決定！",
    "url": "https://www.culture-pub.jp/prism/",
    "targetIds": [
-    "king-and-prince:髙橋海人",
-    "king-and-prince"
+    "king-and-prince:髙橋海人"
    ]
   },
   {
@@ -1826,28 +1686,17 @@
    "title": "Aぇ! group「あっちこっちAぇ! 感謝祭 祝・全国制覇ニッポンAぇ! とこアワード」2027年1月28日(木) 公演決定！",
    "url": "https://www.asahi.co.jp/acchikocchi/event/",
    "targetIds": [
-    "ae-group",
-    "ae-group:正門良規",
-    "ae-group:末澤誠也",
-    "ae-group:小島健",
-    "ae-group:佐野晶哉"
+    "ae-group"
    ]
   },
   {
    "id": "u502",
    "date": "2026-10-23",
-   "category": "live",
+   "category": "appearance",
    "title": "なにわ男子「5th Anniversary なにわ男子とふぁむmeeting」11月12日(木) 18:00からFAMILY CLUB onlineにて生配信！",
    "url": "https://online.familyclub.jp/s/jno/page/fco_naniwatofammeeting",
    "targetIds": [
-    "naniwa-danshi",
-    "naniwa-danshi:西畑大吾",
-    "naniwa-danshi:大西流星",
-    "naniwa-danshi:道枝駿佑",
-    "naniwa-danshi:高橋恭平",
-    "naniwa-danshi:長尾謙杜",
-    "naniwa-danshi:藤原丈一郎",
-    "naniwa-danshi:大橋和也"
+    "naniwa-danshi"
    ]
   },
   {
@@ -1857,8 +1706,7 @@
    "title": "佐野晶哉 11月27日(金) 公開 映画「君の話」出演決定！",
    "url": "https://movies.shochiku.co.jp/kimino-hanashi/",
    "targetIds": [
-    "ae-group:佐野晶哉",
-    "ae-group"
+    "ae-group:佐野晶哉"
    ]
   },
   {
@@ -1868,8 +1716,7 @@
    "title": "永瀬廉 出演「ハッピーリスト」2027年2月5日(金) 公開決定！",
    "url": "https://happylist.asmik-ace.co.jp",
    "targetIds": [
-    "king-and-prince:永瀬廉",
-    "king-and-prince"
+    "king-and-prince:永瀬廉"
    ]
   },
   {
@@ -1879,9 +1726,7 @@
    "title": "弊社契約タレント藤井流星・小瀧望（WEST.）に関するご報告",
    "url": "https://starto.jp/s/p/news/detail/100714?artist=",
    "targetIds": [
-    "twiine:藤井流星",
-    "twiine",
-    "twiine:小瀧望"
+    "twiine"
    ]
   }
  ],
@@ -1893,8 +1738,7 @@
    "title": "深澤辰哉 MC「カッコつけたい男たち」12月29日(火) TBSにて放送決定！",
    "url": "https://www.tbs.co.jp/onair/kakkotsuketaimens/",
    "targetIds": [
-    "snow-man:深澤辰哉",
-    "snow-man"
+    "snow-man:深澤辰哉"
    ]
   },
   {
@@ -1905,7 +1749,6 @@
    "url": "https://www.tbs.co.jp/onair/j3_tbs/",
    "targetIds": [
     "sixtones:ジェシー",
-    "sixtones",
     "sixtones:田中樹"
    ]
   },
@@ -1916,8 +1759,7 @@
    "title": "「横山裕の開運！SUPER新年会2027」カンテレ/フジテレビ系にて2027年1月3日(日) 放送決定！",
    "url": "https://www.ktv.jp/supershinnenkai/",
    "targetIds": [
-    "super-eight:横山裕",
-    "super-eight"
+    "super-eight:横山裕"
    ]
   },
   {
@@ -1927,8 +1769,7 @@
    "title": "宮舘涼太 出演「다테님(ダテニム) Datenim」2027年1月3日(日) 日本テレビにて放送決定！",
    "url": "https://www.ntv.co.jp/topics/articles/19o0u8t6qc6ejbiup8.html",
    "targetIds": [
-    "snow-man:宮舘涼太",
-    "snow-man"
+    "snow-man:宮舘涼太"
    ]
   },
   {
@@ -1938,8 +1779,7 @@
    "title": "小島健 出演「DYS CASCADE-連鎖する猟奇殺人-」MBS/TBSにて2027年1月6日(水)より放送決定！",
    "url": "https://www.mbs.jp/dyscascade/",
    "targetIds": [
-    "ae-group:小島健",
-    "ae-group"
+    "ae-group:小島健"
    ]
   },
   {
@@ -1949,8 +1789,7 @@
    "title": "髙地優吾 2027年1月9日(土)より日本テレビ系で放送開始「カフネ」出演決定！",
    "url": "https://www.ntv.co.jp/cafune/",
    "targetIds": [
-    "sixtones:髙地優吾",
-    "sixtones"
+    "sixtones:髙地優吾"
    ]
   },
   {
@@ -1960,21 +1799,17 @@
    "title": "20th Century 新曲「表裏」テレビ東京系ドラマ9「地検のS」主題歌決定＆2027年1月15日(金) 配信リリース決定！",
    "url": "https://mentrecording.jp/20thcentury/news/detail.php?id=1137849",
    "targetIds": [
-    "20th-century",
-    "20th-century:坂本昌行",
-    "20th-century:長野博",
-    "20th-century:井ノ原快彦"
+    "20th-century"
    ]
   },
   {
    "id": "s21",
    "date": "2027-01-22",
-   "kind": "broadcast",
+   "kind": "appearance",
    "title": "原嘉孝 ナレーション出演「アジア制覇への軌跡 -バレーボール男子日本代表 GRIT-」2027年1月22日(金) 公開決定！",
    "url": "https://volley-movie.jp/",
    "targetIds": [
-    "timelesz:原嘉孝",
-    "timelesz"
+    "timelesz:原嘉孝"
    ]
   },
   {
@@ -1984,22 +1819,17 @@
    "title": "Aぇ! group「あっちこっちAぇ! 感謝祭 祝・全国制覇ニッポンAぇ! とこアワード」2027年1月28日(木) 公演決定！",
    "url": "https://www.asahi.co.jp/acchikocchi/event/",
    "targetIds": [
-    "ae-group",
-    "ae-group:正門良規",
-    "ae-group:末澤誠也",
-    "ae-group:小島健",
-    "ae-group:佐野晶哉"
+    "ae-group"
    ]
   },
   {
    "id": "s25",
    "date": "2027-02-05",
-   "kind": "broadcast",
+   "kind": "appearance",
    "title": "永瀬廉 出演「ハッピーリスト」2027年2月5日(金) 公開決定！",
    "url": "https://happylist.asmik-ace.co.jp",
    "targetIds": [
-    "king-and-prince:永瀬廉",
-    "king-and-prince"
+    "king-and-prince:永瀬廉"
    ]
   },
   {
@@ -2009,8 +1839,7 @@
    "title": "加藤シゲアキがファシリテーターを務める音楽ライブ「S-POP LIVE」第3回 2027年2月6日(土) 開催決定！",
    "url": "https://s-poplive.jp/",
    "targetIds": [
-    "news:加藤シゲアキ",
-    "news"
+    "news:加藤シゲアキ"
    ]
   },
   {
@@ -2020,22 +1849,18 @@
    "title": "Aぇ! group 2027年2月7日(日) 開催「ユニ春！ライブ 2027」出演決定！",
    "url": "https://www.usj.co.jp/web/ja/jp/events/students/spring-2027/live",
    "targetIds": [
-    "ae-group",
-    "ae-group:正門良規",
-    "ae-group:末澤誠也",
-    "ae-group:小島健",
-    "ae-group:佐野晶哉"
+    "ae-group"
    ]
   },
   {
    "id": "s26",
    "date": "2027-02-11",
-   "kind": "broadcast",
+   "kind": "appearance",
    "title": "道枝駿佑 主演 映画「リバイアサン」2027年2月11日(木・祝) 公開決定！",
    "url": "https://lev.toho-movie.jp/",
    "targetIds": [
     "naniwa-danshi:道枝駿佑",
-    "naniwa-danshi"
+    "acees:作間龍斗"
    ]
   },
   {
@@ -2045,11 +1870,7 @@
    "title": "Aぇ! group 3rd Album「ENJOYN」 2027年2月17日(水) 発売決定！",
    "url": "https://sp.universal-music.co.jp/aegroup/enjoyn/",
    "targetIds": [
-    "ae-group",
-    "ae-group:正門良規",
-    "ae-group:末澤誠也",
-    "ae-group:小島健",
-    "ae-group:佐野晶哉"
+    "ae-group"
    ]
   },
   {
@@ -2059,14 +1880,7 @@
    "title": "なにわ男子 12th Single「Love Is Blind」2027年2月17日(水) 発売決定！",
    "url": "https://web.storm-labels.co.jp/s/st/discography/LCCA-6325",
    "targetIds": [
-    "naniwa-danshi",
-    "naniwa-danshi:西畑大吾",
-    "naniwa-danshi:大西流星",
-    "naniwa-danshi:道枝駿佑",
-    "naniwa-danshi:高橋恭平",
-    "naniwa-danshi:長尾謙杜",
-    "naniwa-danshi:藤原丈一郎",
-    "naniwa-danshi:大橋和也"
+    "naniwa-danshi"
    ]
   },
   {
@@ -2076,20 +1890,17 @@
    "title": "King & Prince 8th Album「FUSION」2027年2月24日(水) 発売決定！",
    "url": "https://www.universal-music.co.jp/king-and-prince/news/2026-12-23/",
    "targetIds": [
-    "king-and-prince",
-    "king-and-prince:永瀬廉",
-    "king-and-prince:髙橋海人"
+    "king-and-prince"
    ]
   },
   {
    "id": "s24",
    "date": "2027-03-05",
-   "kind": "broadcast",
+   "kind": "appearance",
    "title": "髙橋海人 初主演映画「プリズム」2027年3月5日(金) 公開決定！",
    "url": "https://www.culture-pub.jp/prism/",
    "targetIds": [
-    "king-and-prince:髙橋海人",
-    "king-and-prince"
+    "king-and-prince:髙橋海人"
    ]
   },
   {
@@ -2105,25 +1916,22 @@
   {
    "id": "s20",
    "date": "2027-03-12",
-   "kind": "broadcast",
+   "kind": "appearance",
    "title": "ラウール 2027年3月12日(金) 公開「ダーウィンズゲーム」出演決定！",
    "url": "https://darwinsgame-movie.com/",
    "targetIds": [
-    "snow-man:ラウール",
-    "snow-man"
+    "snow-man:ラウール"
    ]
   },
   {
    "id": "s19",
    "date": "2027-03-19",
-   "kind": "broadcast",
+   "kind": "appearance",
    "title": "松田元太 猪狩蒼弥 2027年3月19日(金) 公開 映画「マッシュル」 出演決定！",
    "url": "https://mashle.toho-movie.jp/",
    "targetIds": [
     "travis-japan:松田元太",
-    "travis-japan",
-    "key-to-lit:猪狩蒼弥",
-    "key-to-lit"
+    "key-to-lit:猪狩蒼弥"
    ]
   },
   {
@@ -2133,19 +1941,17 @@
    "title": "増田貴久 出演 映画「踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ！」2027年3月24日(水) Blu-ray/DVD 発売決定！",
    "url": "https://movie-product.ponycanyon.co.jp/item190/",
    "targetIds": [
-    "news:増田貴久",
-    "news"
+    "news:増田貴久"
    ]
   },
   {
    "id": "s23",
    "date": "2027-04-02",
-   "kind": "broadcast",
+   "kind": "appearance",
    "title": "松村北斗 主演「まだ見ぬ君へ」2027年4月2日(金) 公開決定！",
    "url": "https://movies.shochiku.co.jp/madaminukimie/",
    "targetIds": [
-    "sixtones:松村北斗",
-    "sixtones"
+    "sixtones:松村北斗"
    ]
   },
   {
@@ -2155,8 +1961,7 @@
    "title": "西畑大吾 主演「時給三〇〇円の死神」2027年4月7日(水) Blu-ray/DVD 発売決定！",
    "url": "https://gaga.ne.jp/jikyu-300movie/",
    "targetIds": [
-    "naniwa-danshi:西畑大吾",
-    "naniwa-danshi"
+    "naniwa-danshi:西畑大吾"
    ]
   },
   {
@@ -2166,8 +1971,7 @@
    "title": "安田章大 主演「平行と垂直」2027年4月21日(水) Blu-ray/DVD 発売決定！",
    "url": "https://www.toei-video.co.jp/heikoutosuichoku/",
    "targetIds": [
-    "super-eight:安田章大",
-    "super-eight"
+    "super-eight:安田章大"
    ]
   },
   {
@@ -2177,8 +1981,7 @@
    "title": "松村北斗 出演 Netflixシリーズ「九条の大罪」2027年4月23日(金) Blu-ray/DVD BOX 発売決定！",
    "url": "https://sinsofkujo.toho-movie.jp/",
    "targetIds": [
-    "sixtones:松村北斗",
-    "sixtones"
+    "sixtones:松村北斗"
    ]
   },
   {
@@ -2188,29 +1991,21 @@
    "title": "丸山隆平 出演「LOST10」2027年5月7日(金) Blu-ray/DVD BOX 発売決定！",
    "url": "https://www.tbs.co.jp/lost10/",
    "targetIds": [
-    "super-eight:丸山隆平",
-    "super-eight"
+    "super-eight:丸山隆平"
    ]
   },
   {
    "id": "s22",
    "date": "2027-05-14",
-   "kind": "broadcast",
+   "kind": "appearance",
    "title": "大橋和也 主演「踊れ！アニソンボーイズ」2027年5月14日(金) 公開決定！",
    "url": "https://www.culture-pub.jp/anisonboys_movie/",
    "targetIds": [
-    "naniwa-danshi:大橋和也",
-    "naniwa-danshi"
+    "naniwa-danshi:大橋和也"
    ]
   }
  ],
  "links": [
-  {
-   "artistKey": "20th-century",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
-  },
   {
    "artistKey": "20th-century",
    "kind": "fc",
@@ -2310,32 +2105,14 @@
   {
    "artistKey": "20th-century",
    "kind": "work",
-   "label": "https://20thseiki.com/",
+   "label": "20th Century 公式サイト",
    "url": "https://20thseiki.com/"
-  },
-  {
-   "artistKey": "20th-century",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
   },
   {
    "artistKey": "20th-century",
    "kind": "goods",
    "label": "20th Century 新商品12月26日(土)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6124"
-  },
-  {
-   "artistKey": "20th-century",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "news",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "news",
@@ -2428,24 +2205,6 @@
    "url": "https://www.elov-label.jp/s/je/artist/J0005"
   },
   {
-   "artistKey": "news",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "news",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "super-eight",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
-  },
-  {
    "artistKey": "super-eight",
    "kind": "fc",
    "label": "ログイン",
@@ -2532,26 +2291,8 @@
   {
    "artistKey": "super-eight",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "super-eight",
-   "kind": "goods",
    "label": "「KAMIGATA EXPO PARK FES 2026」ファミクラストア オンライン限定商品 LIVE Blu-ray＆DVD 収録内容決定！",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0135"
-  },
-  {
-   "artistKey": "super-eight",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "hey-say-jump",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "hey-say-jump",
@@ -2664,26 +2405,8 @@
   {
    "artistKey": "hey-say-jump",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "hey-say-jump",
-   "kind": "goods",
    "label": "Hey! Say! JUMP 新写真12月19日(土)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6077"
-  },
-  {
-   "artistKey": "hey-say-jump",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "kis-my-ft2",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "kis-my-ft2",
@@ -2790,12 +2513,6 @@
   {
    "artistKey": "kis-my-ft2",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "kis-my-ft2",
-   "kind": "goods",
    "label": "Kis-My-Ft2 新写真12月25日(金)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6025"
   },
@@ -2804,18 +2521,6 @@
    "kind": "goods",
    "label": "Kis-My-Ft2 新写真12月23日(水)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6069"
-  },
-  {
-   "artistKey": "kis-my-ft2",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "timelesz",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "timelesz",
@@ -2944,24 +2649,6 @@
    "url": "https://ovtp.jp/"
   },
   {
-   "artistKey": "timelesz",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "timelesz",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "abcz",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
-  },
-  {
    "artistKey": "abcz",
    "kind": "fc",
    "label": "ログイン",
@@ -3070,24 +2757,6 @@
    "url": "https://abcz.ponycanyon.co.jp/"
   },
   {
-   "artistKey": "abcz",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "abcz",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "twiine",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
-  },
-  {
    "artistKey": "twiine",
    "kind": "fc",
    "label": "ログイン",
@@ -3150,12 +2819,6 @@
   {
    "artistKey": "twiine",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "twiine",
-   "kind": "goods",
    "label": "小瀧望 新写真12月10日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6110"
   },
@@ -3170,12 +2833,6 @@
    "kind": "goods",
    "label": "BD/DVD 2026.09.18 ほんまおおきに大阪松竹座 〜WE are 松竹座男子。今まで永らくお世話になりました。関ジュの頃、和室の楽屋で向き合った日々",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0105"
-  },
-  {
-   "artistKey": "sixtones",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "sixtones",
@@ -3314,24 +2971,6 @@
    "kind": "work",
    "label": "Sony Music公式サイト",
    "url": "https://www.sixtones.jp/"
-  },
-  {
-   "artistKey": "sixtones",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "sixtones",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "snow-man",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "snow-man",
@@ -3490,24 +3129,6 @@
    "url": "https://mentrecording.jp/snowman/"
   },
   {
-   "artistKey": "snow-man",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "snow-man",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "naniwa-danshi",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
-  },
-  {
    "artistKey": "naniwa-danshi",
    "kind": "fc",
    "label": "ログイン",
@@ -3642,12 +3263,6 @@
   {
    "artistKey": "naniwa-danshi",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "naniwa-danshi",
-   "kind": "goods",
    "label": "なにわ男子 新写真12月31日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6171"
   },
@@ -3656,12 +3271,6 @@
    "kind": "goods",
    "label": "「KAMIGATA EXPO PARK FES 2026」ファミクラストア オンライン限定商品 LIVE Blu-ray＆DVD 収録内容決定！",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0135"
-  },
-  {
-   "artistKey": "travis-japan",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "travis-japan",
@@ -3792,7 +3401,7 @@
   {
    "artistKey": "travis-japan",
    "kind": "work",
-   "label": "https://mimi-ni.com/travisjapan",
+   "label": "Travis Japan 耳に残る",
    "url": "https://mimi-ni.com/travisjapan"
   },
   {
@@ -3830,24 +3439,6 @@
    "kind": "work",
    "label": "UNIVERSAL MUSIC JAPAN公式サイト",
    "url": "https://www.universal-music.co.jp/travisjapan/"
-  },
-  {
-   "artistKey": "travis-japan",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "travis-japan",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "ae-group",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "ae-group",
@@ -3966,26 +3557,8 @@
   {
    "artistKey": "ae-group",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "ae-group",
-   "kind": "goods",
    "label": "「KAMIGATA EXPO PARK FES 2026」ファミクラストア オンライン限定商品 LIVE Blu-ray＆DVD 収録内容決定！",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0135"
-  },
-  {
-   "artistKey": "ae-group",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "four-yu",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "four-yu",
@@ -4026,7 +3599,7 @@
   {
    "artistKey": "four-yu",
    "kind": "fc",
-   "label": "https://www.fc-member.familyclub.jp/page/index/f/4U",
+   "label": "ファンクラブ",
    "url": "https://www.fc-member.familyclub.jp/page/index/f/4U"
   },
   {
@@ -4056,26 +3629,8 @@
   {
    "artistKey": "four-yu",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "four-yu",
-   "kind": "goods",
    "label": "ふぉ～ゆ～ 新商品12月24日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6127"
-  },
-  {
-   "artistKey": "four-yu",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "key-to-lit",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "key-to-lit",
@@ -4098,7 +3653,7 @@
   {
    "artistKey": "key-to-lit",
    "kind": "fc",
-   "label": "https://www.fc-member.familyclub.jp/page/index/f/KE",
+   "label": "ファンクラブ",
    "url": "https://www.fc-member.familyclub.jp/page/index/f/KE"
   },
   {
@@ -4160,24 +3715,6 @@
    "kind": "work",
    "label": "UNIVERSAL MUSIC JAPAN公式サイト",
    "url": "https://www.universal-music.co.jp/key-to-lit/"
-  },
-  {
-   "artistKey": "key-to-lit",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "key-to-lit",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "king-and-prince",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "king-and-prince",
@@ -4270,24 +3807,6 @@
    "url": "https://www.universal-music.co.jp/king-and-prince/"
   },
   {
-   "artistKey": "king-and-prince",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "king-and-prince",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-kimura",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
-  },
-  {
    "artistKey": "solo-kimura",
    "kind": "fc",
    "label": "ログイン",
@@ -4350,26 +3869,8 @@
   {
    "artistKey": "solo-kimura",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-kimura",
-   "kind": "goods",
    "label": "木村拓哉 新写真12月29日(火)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6165"
-  },
-  {
-   "artistKey": "solo-kimura",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-koichi",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-koichi",
@@ -4412,24 +3913,6 @@
    "kind": "work",
    "label": "BD/DVD 2026.01.07 Endless SHOCK 2024 the Last Year 堂本光一",
    "url": "https://www.elov-label.jp/s/je/discography/LCXN-0228"
-  },
-  {
-   "artistKey": "solo-koichi",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-koichi",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-aiba",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-aiba",
@@ -4484,24 +3967,6 @@
    "kind": "work",
    "label": "ALBUM 2026.05.01 ＜DIGITAL ALBUM＞We are ARASHI (Membersʼ selection) 嵐",
    "url": "https://www.storm-labels.co.jp/s/js/discography/LCDA-0394"
-  },
-  {
-   "artistKey": "solo-aiba",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-aiba",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-sakurai",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-sakurai",
@@ -4576,24 +4041,6 @@
    "url": "https://www.storm-labels.co.jp/s/js/discography/LCDA-0394"
   },
   {
-   "artistKey": "solo-sakurai",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-sakurai",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-uchi",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
-  },
-  {
    "artistKey": "solo-uchi",
    "kind": "fc",
    "label": "ログイン",
@@ -4656,26 +4103,8 @@
   {
    "artistKey": "solo-uchi",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-uchi",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-uchi",
-   "kind": "goods",
    "label": "「ほんまおおきに大阪松竹座 〜WE are 松竹座男子。今まで永らくお世話になりました。関ジュの頃、和室の楽屋で向き合った日々。そんな青春の場所でSUPER A",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0105"
-  },
-  {
-   "artistKey": "solo-ueda",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-ueda",
@@ -4712,18 +4141,6 @@
    "kind": "work",
    "label": "BD/DVD 2026.03.22 Break the KAT-TUN",
    "url": "https://www.storm-labels.co.jp/s/js/discography/LCNC-0089"
-  },
-  {
-   "artistKey": "solo-ueda",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-nakamaru",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-nakamaru",
@@ -4810,18 +4227,6 @@
    "url": "https://www.storm-labels.co.jp/s/js/discography/LCNC-0089"
   },
   {
-   "artistKey": "solo-nakamaru",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-yuto",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
-  },
-  {
    "artistKey": "solo-yuto",
    "kind": "fc",
    "label": "ログイン",
@@ -4862,24 +4267,6 @@
    "kind": "work",
    "label": "OTHER 2026.02.06 ゴールドサンセット 中島裕翔",
    "url": "https://www.wowow.co.jp/drama/original/goldsunset/"
-  },
-  {
-   "artistKey": "solo-yuto",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-yuto",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-shigeoka",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-shigeoka",
@@ -4932,18 +4319,6 @@
   {
    "artistKey": "solo-shigeoka",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-shigeoka",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-shigeoka",
-   "kind": "goods",
    "label": "重岡大毅 新写真12月10日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6070"
   },
@@ -4952,12 +4327,6 @@
    "kind": "goods",
    "label": "BD/DVD 2026.09.18 ほんまおおきに大阪松竹座 〜WE are 松竹座男子。今まで永らくお世話になりました。関ジュの頃、和室の楽屋で向き合った日々",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0105"
-  },
-  {
-   "artistKey": "solo-kiriyama",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-kiriyama",
@@ -5004,18 +4373,6 @@
   {
    "artistKey": "solo-kiriyama",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-kiriyama",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-kiriyama",
-   "kind": "goods",
    "label": "桐山照史 新写真12月10日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6104"
   },
@@ -5024,12 +4381,6 @@
    "kind": "goods",
    "label": "「ほんまおおきに大阪松竹座 〜WE are 松竹座男子。今まで永らくお世話になりました。関ジュの頃、和室の楽屋で向き合った日々。そんな青春の場所でSUPER A",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0105"
-  },
-  {
-   "artistKey": "solo-nakama",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-nakama",
@@ -5094,18 +4445,6 @@
   {
    "artistKey": "solo-nakama",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-nakama",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-nakama",
-   "kind": "goods",
    "label": "中間淳太 新写真12月10日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6105"
   },
@@ -5114,12 +4453,6 @@
    "kind": "goods",
    "label": "BD/DVD 2026.09.18 ほんまおおきに大阪松竹座 〜WE are 松竹座男子。今まで永らくお世話になりました。関ジュの頃、和室の楽屋で向き合った日々",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0105"
-  },
-  {
-   "artistKey": "solo-kamiyama",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-kamiyama",
@@ -5178,18 +4511,6 @@
   {
    "artistKey": "solo-kamiyama",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-kamiyama",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-kamiyama",
-   "kind": "goods",
    "label": "神山智洋 新写真12月10日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6106"
   },
@@ -5198,12 +4519,6 @@
    "kind": "goods",
    "label": "BD/DVD 2026.09.18 ほんまおおきに大阪松竹座 〜WE are 松竹座男子。今まで永らくお世話になりました。関ジュの頃、和室の楽屋で向き合った日々",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0105"
-  },
-  {
-   "artistKey": "solo-hamada",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-hamada",
@@ -5250,18 +4565,6 @@
   {
    "artistKey": "solo-hamada",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-hamada",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-hamada",
-   "kind": "goods",
    "label": "濵田崇裕 新写真12月10日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6108"
   },
@@ -5270,12 +4573,6 @@
    "kind": "goods",
    "label": "BD/DVD 2026.09.18 ほんまおおきに大阪松竹座 〜WE are 松竹座男子。今まで永らくお世話になりました。関ジュの頃、和室の楽屋で向き合った日々",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0105"
-  },
-  {
-   "artistKey": "solo-hasegawa",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-hasegawa",
@@ -5308,18 +4605,6 @@
    "url": "https://www.tv-asahi.co.jp/daitsuiseki2/"
   },
   {
-   "artistKey": "solo-hasegawa",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-okamoto",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
-  },
-  {
    "artistKey": "solo-okamoto",
    "kind": "fc",
    "label": "ログイン",
@@ -5342,18 +4627,6 @@
    "kind": "sns",
    "label": "岡本圭人",
    "url": "https://www.instagram.com/keitookamoto_"
-  },
-  {
-   "artistKey": "solo-okamoto",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-kento",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-kento",
@@ -5448,26 +4721,8 @@
   {
    "artistKey": "solo-kento",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-kento",
-   "kind": "goods",
    "label": "中島健人 新写真12月24日(木)より販売決定！",
    "url": "https://famikura-store.jp/s/j/diary/detail/6143"
-  },
-  {
-   "artistKey": "solo-kento",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-kusama",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-kusama",
@@ -5498,24 +4753,6 @@
    "kind": "work",
    "label": "Aぇ! group 草間リチャード敬太 主演 向井康二 出演 映画「おそ松さん 人類クズ化計画!!!!!?」12月23日(水) Blu-ray/DVD 発売決定",
    "url": "https://osomatsusan-movie.jp/"
-  },
-  {
-   "artistKey": "solo-kusama",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-kusama",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-hayashi",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-hayashi",
@@ -5552,24 +4789,6 @@
    "kind": "work",
    "label": "林翔太 出演「ホームズ＆アドラー -The Final Problem-」室龍太 出演決定＆公演日程解禁！",
    "url": "https://ame-tsuchi.co.jp/stage_holmes/"
-  },
-  {
-   "artistKey": "solo-hayashi",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-hayashi",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-muro",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-muro",
@@ -5622,26 +4841,8 @@
   {
    "artistKey": "solo-muro",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-muro",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-muro",
-   "kind": "goods",
    "label": "BD/DVD 2026.09.18 ほんまおおきに大阪松竹座 〜WE are 松竹座男子。今まで永らくお世話になりました。関ジュの頃、和室の楽屋で向き合った日々",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0105"
-  },
-  {
-   "artistKey": "solo-takada",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-takada",
@@ -5684,30 +4885,6 @@
    "kind": "work",
    "label": "室龍太 高田翔 出演「室高田のムロタカ座」TOKAI RADIOにて10月から放送決定！",
    "url": "https://www.tokairadio.co.jp/program/murotaka/"
-  },
-  {
-   "artistKey": "solo-takada",
-   "kind": "work",
-   "label": "堂本光一 作・構成・演出・主演「Endless SHOCK 2024 April/May」「Endless SHOCK -Eternal- 2024 April",
-   "url": "https://www.disneyplus.com/ja-jp/explore/endless-shock?cid=DTCI-OrganicSocial-DisneyJP-All-Engagement-NA-JP-DisneyPlus-NA-JA-SocialPost-yt_dplus-NA"
-  },
-  {
-   "artistKey": "solo-takada",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-takada",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-imae",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-imae",
@@ -5760,26 +4937,8 @@
   {
    "artistKey": "solo-imae",
    "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-imae",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-imae",
-   "kind": "goods",
    "label": "BD/DVD 2026.09.18 ほんまおおきに大阪松竹座 〜WE are 松竹座男子。今まで永らくお世話になりました。関ジュの頃、和室の楽屋で向き合った日々",
    "url": "https://famikura-store.jp/s/j/item/detail/LCNC-0105"
-  },
-  {
-   "artistKey": "solo-matsumoto-kota",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-matsumoto-kota",
@@ -5810,24 +4969,6 @@
    "kind": "sns",
    "label": "松本幸大",
    "url": "https://www.instagram.com/kota.matsumoto_vvv_0113"
-  },
-  {
-   "artistKey": "solo-matsumoto-kota",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-matsumoto-kota",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-tomioka",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-tomioka",
@@ -5878,24 +5019,6 @@
    "url": "https://naikon.jp/next.html"
   },
   {
-   "artistKey": "solo-tomioka",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-tomioka",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-nozawa",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
-  },
-  {
    "artistKey": "solo-nozawa",
    "kind": "fc",
    "label": "ログイン",
@@ -5924,24 +5047,6 @@
    "kind": "sns",
    "label": "野澤祐樹",
    "url": "https://www.instagram.com/yuki.nozawa_1230"
-  },
-  {
-   "artistKey": "solo-nozawa",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-nozawa",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-fujii",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-fujii",
@@ -5980,24 +5085,6 @@
    "url": "https://kbc.co.jp/asa-fes/"
   },
   {
-   "artistKey": "solo-fujii",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-fujii",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-utsumi",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
-  },
-  {
    "artistKey": "solo-utsumi",
    "kind": "fc",
    "label": "ログイン",
@@ -6026,24 +5113,6 @@
    "kind": "work",
    "label": "内海光司「佐藤寛之＆山本淳一 Billboard Live 2026 〜Thanks〜」ゲスト出演決定！",
    "url": "https://www.billboard-live.com/"
-  },
-  {
-   "artistKey": "solo-utsumi",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-utsumi",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
-   "artistKey": "solo-sato-atsuhiro",
-   "kind": "video",
-   "label": "https://www.youtube.com/@STARTO_official",
-   "url": "https://www.youtube.com/@STARTO_official"
   },
   {
    "artistKey": "solo-sato-atsuhiro",
@@ -6094,18 +5163,6 @@
    "url": "https://hatsugei.com/"
   },
   {
-   "artistKey": "solo-sato-atsuhiro",
-   "kind": "goods",
-   "label": "SHOP",
-   "url": "https://famikura-store.jp/s/j/"
-  },
-  {
-   "artistKey": "solo-sato-atsuhiro",
-   "kind": "goods",
-   "label": "ファミクラストア新商品「Holiday Greeting Collection 2026-2027」販売決定！",
-   "url": "https://famikura-store.jp/s/j/diary/detail/6080"
-  },
-  {
    "artistKey": "acees",
    "kind": "official",
    "label": "ジュニア Official Website",
@@ -6137,8 +5194,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2026-12-26T15:56:56.146Z",
-  "lastAttemptAt": "2026-12-26T15:56:56.146Z",
+  "lastFetchAt": "2026-12-26T16:01:31.569Z",
+  "lastAttemptAt": "2026-12-26T16:01:31.569Z",
   "sources": [
    {
     "name": "starto.jp news list",
@@ -6156,5 +5213,10 @@
     "items": 4
    }
   ]
- }
+ },
+ "denylist": [
+  "https://famikura-store.jp/s/j/diary/detail/6080",
+  "https://starto.jp/s/p/live/10631",
+  "https://starto.jp/s/p/live/10593"
+ ]
 }
