@@ -3,6 +3,7 @@
 // merges new ones into ../data.json, and preserves existing data on failure.
 // No external dependencies. Run: node scripts/update.mjs
 import { readFile, writeFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
@@ -59,14 +60,18 @@ function cleanTitle(text) {
   return text
     .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]/gu, "")
     .replace(/\s+/g, " ")
-    .replace(/^NEW\s+/, "")
+    .replace(/^NEW(?=[\s【])\s*/, "")
     .trim();
 }
 
 function normalizeUrl(url) {
   try {
     const u = new URL(url);
-    u.searchParams.delete("ima");
+    // Drop tracking params that do not change the page content.
+    // Content params such as ?tab=goods are kept.
+    for (const key of [...u.searchParams.keys()])
+      if (key === "ima" || key === "cd" || key.startsWith("utm_"))
+        u.searchParams.delete(key);
     return u.toString();
   } catch {
     return url;
@@ -230,8 +235,212 @@ function baseUrl(url) {
 // item. Different venues of the same tour share a page but are distinct.
 const VENUES = ["大阪", "東京", "神奈川", "名古屋", "福岡", "北海道", "宮城", "新潟", "静岡", "広島"];
 function dedupeKey(item) {
+  // Full URL including the query string: ?tab=goods and ?tab=ticket are
+  // different information. Same page announced twice (different titles)
+  // is one item; different venues of one tour stay distinct.
   const venue = VENUES.find((v) => item.title.includes(v + "公演")) || "";
-  return baseUrl(item.url) + "|" + venue;
+  return normalizeUrl(item.url) + "|" + venue;
+}
+
+// Unique, stable item id from the full URL and title. The old scheme
+// truncated a base64 of the URL, so different articles could share an id
+// and read state leaked between them.
+function itemId(prefix, url, title) {
+  return prefix + "-" + createHash("sha256")
+    .update(normalizeUrl(url) + "|" + title).digest("hex").slice(0, 16);
+}
+
+const PUBLISHERS = [
+  [/^starto\.jp$/, "STARTO公式"],
+  [/^corporate\.starto\.jp$/, "STARTO公式"],
+  [/famikura-store\.jp$/, "ファミクラストア"],
+  [/familyclub\.jp$/, "FAMILY CLUB"],
+  [/universal-music\.co\.jp$/, "ユニバーサルミュージック"],
+  [/storm-labels\.co\.jp$/, "Storm Labels"],
+  [/mentrecording\.jp$/, "MENT RECORDING"],
+  [/ponycanyon\.co\.jp$/, "ポニーキャニオン"],
+  [/tbs\.co\.jp$/, "TBS"],
+  [/ntv\.co\.jp$/, "日本テレビ"],
+  [/tv-asahi\.co\.jp$/, "テレビ朝日"],
+  [/fujitv\.co\.jp$/, "フジテレビ"],
+  [/mbs\.jp$/, "MBS"],
+  [/ktv\.jp$/, "カンテレ"],
+  [/toho-movie\.jp$|toho\.co\.jp$/, "東宝"],
+  [/shochiku\.co\.jp$/, "松竹"],
+  [/toei.*\.co\.jp$/, "東映"],
+  [/gaga\.ne\.jp$/, "ギャガ"],
+  [/culture-pub\.jp$/, "文化放送"],
+  [/1242\.com$/, "ニッポン放送"],
+];
+function publisherFor(url) {
+  try {
+    const host = new URL(url).hostname;
+    for (const [re, name] of PUBLISHERS) if (re.test(host)) return name;
+    return host.replace(/^www\./, "");
+  } catch { return "公式ページ"; }
+}
+
+const CAT_LABEL = {live:"ライブ・舞台", release:"リリース",
+  appearance:"出演", broadcast:"出演", goods:"グッズ", info:"お知らせ"};
+
+// Deterministic summary from title facts only, used when the source page
+// has no usable description. Never adds facts not in the title.
+function subjectNames(item, data) {
+  const names = [];
+  for (const id of item.targetIds || []) {
+    if (id.includes(":")) names.push(id.split(":")[1]);
+    else {
+      const g = data.groups.find((x) => x.id === id);
+      const solo = data.solos.find((x) => x.id === id);
+      if (g) names.push(g.name); else if (solo) names.push(solo.name);
+    }
+  }
+  return names;
+}
+function fallbackSummary(item, data) {
+  const names = subjectNames(item, data);
+  const who = names.length > 2
+    ? names.slice(0, 2).join("・") + "ほか" + (names.length - 2) + "人"
+    : names.join("・");
+  const work = item.title.match(/「([^」]{2,40})」/);
+  const cat = CAT_LABEL[item.category || item.kind] || "お知らせ";
+  let text = (who ? who + "の" : "") + cat + "情報";
+  if (work) text += "。「" + work[1] + "」について";
+  const dateM = item.title.match(/(20\d{2})年(\d{1,2})月(\d{1,2})日/);
+  if (dateM) text += "、" + dateM[1] + "年" + Number(dateM[2]) + "月" +
+    Number(dateM[3]) + "日の日程が案内されています";
+  return text + "。詳細は公式ページで確認できます。";
+}
+
+function decodeEntities(text) {
+  return text
+    .replace(/&hellip;/g, "…").replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
+}
+function metaContent(html, key) {
+  const patterns = [
+    new RegExp('<meta[^>]+(?:property|name)="' + key + '"[^>]+content="([^"]*)"', "i"),
+    new RegExp('<meta[^>]+content="([^"]*)"[^>]+(?:property|name)="' + key + '"', "i"),
+  ];
+  for (const re of patterns) {
+    const m = html.match(re);
+    if (m && m[1].trim()) return decodeEntities(m[1]).replace(/\s+/g, " ").trim();
+  }
+  return "";
+}
+function truncateSummary(text, max) {
+  let clean = cleanTitle(decodeEntities(text)).replace(/\s+/g, " ").trim();
+  // Source descriptions are sometimes cut mid-parenthesis.
+  if ((clean.match(/（/g) || []).length > (clean.match(/）/g) || []).length)
+    clean = clean.replace(/（[^）]*$/, "…");
+  if (clean.length <= max) return clean;
+  let cut = clean.slice(0, max);
+  const lastStop = Math.max(cut.lastIndexOf("。"), cut.lastIndexOf("、"));
+  if (lastStop > max * 0.5) cut = cut.slice(0, lastStop + 1);
+  else cut = cut.replace(/[（(：:・\s]+$/, "") + "…";
+  return cut;
+}
+const GENERIC_DESC = /番組情報ページです|公式サイトです|オフィシャルサイト|トップページ|ホームページです/;
+function extractSummary(html, item) {
+  let desc = metaContent(html, "og:description") || metaContent(html, "description");
+  if (!desc || desc.length < 15 || GENERIC_DESC.test(desc)) {
+    const paras = [...html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)]
+      .map((m) => stripTags(m[1]))
+      .filter((t) => t.length >= 30 && t.length <= 400 && !GENERIC_DESC.test(t));
+    desc = paras[0] || "";
+  }
+  // Drop greeting boilerplate sentences.
+  desc = desc.replace(/^平素より[^。]*。/, "").trim();
+  if (!desc || desc.length < 15) return "";
+  if (desc === item.title) return "";
+  // Reject English boilerplate descriptions (link-in-bio pages etc.).
+  const jp = (desc.match(/[\u3040-\u30ff\u4e00-\u9fff]/g) || []).length;
+  if (jp < desc.length * 0.3) return "";
+  return truncateSummary(desc, 80);
+}
+function extractAttachments(html, pageUrl) {
+  const out = [];
+  const seen = new Set([normalizeUrl(pageUrl)]);
+  function add(label, url, kind) {
+    let abs;
+    try { abs = new URL(decodeEntities(url), pageUrl).toString(); } catch { return; }
+    if (!/^https?:\/\//.test(abs) || seen.has(normalizeUrl(abs))) return;
+    seen.add(normalizeUrl(abs));
+    out.push({ label, url: abs, kind });
+  }
+  const ogImage = metaContent(html, "og:image");
+  if (ogImage && !/logo|ogp|default|noimage/i.test(ogImage))
+    add("画像", ogImage, "image");
+  const anchorRe = /<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
+  let m;
+  while ((m = anchorRe.exec(html)) !== null && out.length < 4) {
+    const href = decodeEntities(m[1]);
+    const text = stripTags(m[2]);
+    if (/\.pdf(\?|$)/i.test(href)) add(text.slice(0, 24) || "PDF資料", href, "pdf");
+    else if (/youtube\.com\/(watch|shorts|live)|youtu\.be\/|vimeo\.com\/\d/.test(href))
+      add("動画", href, "video");
+    else if (/eplus\.jp|pia\.jp|lawson-ticket|ticket\.|\/ticket/.test(href))
+      add("チケット", href, "ticket");
+    else if (/famikura-store\.jp|store\.|shop\./.test(href) &&
+             /グッズ|商品|ストア|購入|販売/.test(text))
+      add("グッズ", href, "goods");
+  }
+  return out.slice(0, 4);
+}
+// Fetch the item's official page once and fill summary/attachments.
+// Failure keeps the deterministic fallback summary; never throws.
+async function enrichItem(item, data) {
+  item.publisher = publisherFor(item.url);
+  if (!item.summary) {
+    item.summary = fallbackSummary(item, data);
+    item.summaryKind = "fallback";
+  }
+  if (!Array.isArray(item.attachments)) item.attachments = [];
+  try {
+    const res = await fetch(item.url, {
+      headers: { "user-agent": "STARTO.INFO updater (public official news check)" },
+      signal: AbortSignal.timeout(10000),
+      redirect: "follow",
+    });
+    if (!res.ok) return false;
+    const html = await res.text();
+    const summary = extractSummary(html, item);
+    if (summary) { item.summary = summary; item.summaryKind = "page"; }
+    const atts = extractAttachments(html, item.url);
+    if (atts.length) item.attachments = atts;
+    return true;
+  } catch { return false; }
+}
+async function enrichItems(items, data, limit) {
+  const byUrl = new Map();
+  for (const it of items) {
+    if (it.summaryKind === "page") continue;
+    if (!byUrl.has(it.url)) byUrl.set(it.url, []);
+    byUrl.get(it.url).push(it);
+  }
+  const queue = [...byUrl.values()].slice(0, limit);
+  let done = 0;
+  const workers = Array.from({length: Math.min(4, queue.length)}, async () => {
+    while (queue.length) {
+      const group = queue.shift();
+      const first = group[0];
+      if (await enrichItem(first, data)) done++;
+      for (const other of group.slice(1)) {
+        other.publisher = first.publisher;
+        if (first.summaryKind === "page") {
+          other.summary = first.summary;
+          other.summaryKind = "page";
+        }
+        if (first.attachments.length) other.attachments = first.attachments;
+      }
+    }
+  });
+  await Promise.all(workers);
+  return done;
 }
 
 // Re-apply attribution/category rules and drop duplicates, denylisted and
@@ -241,8 +450,13 @@ function cleanExisting(data) {
   const seen = new Set();
   const kept = [];
   for (const u of data.updates) {
-    u.title = u.title.replace(/^NEW\s+/, "").trim();
+    u.title = u.title.replace(/^NEW(?=[\s【])\s*/, "").trim();
+    const newId = itemId("u", u.url, u.title);
+    if (u.id !== newId) { u.legacyId = u.legacyId || u.id; u.id = newId; }
+    u.publisher = publisherFor(u.url);
+    if (!Array.isArray(u.attachments)) u.attachments = [];
     u.targetIds = targetIdsFor(u.title, data);
+    if (!u.summary) { u.summary = fallbackSummary(u, data); u.summaryKind = "fallback"; }
     u.category = categoryFix(u);
     if (!u.targetIds.length || deny.has(baseUrl(u.url))) continue;
     const key = dedupeKey(u);
@@ -256,6 +470,11 @@ function cleanExisting(data) {
       id.includes(":") && !s.title.includes(id.split(":")[1])
     );
     s.targetIds = [...new Set([...targetIdsFor(s.title, data), ...manual])];
+    const newSid = itemId("s", s.url, s.title + "|" + s.date);
+    if (s.id !== newSid) { s.legacyId = s.legacyId || s.id; s.id = newSid; }
+    s.publisher = publisherFor(s.url);
+    if (!s.summary) { s.summary = fallbackSummary(s, data); s.summaryKind = "fallback"; }
+    if (!Array.isArray(s.attachments)) s.attachments = [];
     if (s.kind === "broadcast" && s.title.includes("公開")) s.kind = "appearance";
     return s.targetIds.length > 0;
   });
@@ -271,12 +490,16 @@ function scheduleFrom(item, today) {
     m[1] + "-" + m[2].padStart(2, "0") + "-" + m[3].padStart(2, "0");
   if (date < today) return null;
   return {
-    id: "s-" + item.id,
+    id: itemId("s", item.url, item.title + "|" + date),
     date,
     kind: item.category,
     title: item.title,
     url: item.url,
     targetIds: item.targetIds,
+    summary: item.summary || "",
+    summaryKind: item.summaryKind || "fallback",
+    attachments: item.attachments || [],
+    publisher: item.publisher || publisherFor(item.url),
   };
 }
 
@@ -306,15 +529,27 @@ async function main() {
   const fetched = [];
   let okSources = 0;
   const sourceStatus = [];
+  const prevItems = {};
+  for (const ps of prevMeta.sources || []) prevItems[ps.name] = ps.items || 0;
   for (const source of SOURCES) {
     try {
+      if (process.env.UPDATE_SIMULATE_FAIL === "1")
+        throw new Error("simulated failure (UPDATE_SIMULATE_FAIL=1)");
       const items = await fetchSource(source);
+      // Zero parsed items where the source used to return some means the
+      // page structure changed or fetching broke: record as failure.
+      if (items.length === 0 && prevItems[source.name] > 0) {
+        sourceStatus.push({ name: source.name, ok: false, items: 0,
+          error: "zero items parsed (previously " + prevItems[source.name] + ")" });
+        console.error(source.name + ": zero items parsed, recorded as failure");
+        continue;
+      }
       okSources++;
       sourceStatus.push({ name: source.name, ok: true, items: items.length });
       console.log(source.name + ": " + items.length + " dated items");
       fetched.push(...items);
     } catch (err) {
-      sourceStatus.push({ name: source.name, ok: false });
+      sourceStatus.push({ name: source.name, ok: false, items: 0, error: err.message });
       console.error(source.name + " failed, keeping existing data: " + err.message);
     }
   }
@@ -331,13 +566,14 @@ async function main() {
     lastAttemptAt: nowIso,
     sources: sourceStatus,
   };
+  if (okSources === 0)
+    data.meta.lastError = "all sources failed or returned zero items";
   if (okSources === 0) {
-    if (statusChanged) {
-      await writeFile(dataPath, JSON.stringify(data, null, 1) + "\n", "utf8");
-      console.log("All sources failed. Failure status recorded, items preserved.");
-    } else {
-      console.log("All sources failed. data.json left unchanged.");
-    }
+    // Always record the failure in meta and fail the workflow visibly.
+    // Items themselves are preserved exactly as they were.
+    await writeFile(dataPath, JSON.stringify(data, null, 1) + "\n", "utf8");
+    console.error("All sources failed. Failure recorded in meta, items preserved.");
+    process.exitCode = 1;
     return;
   }
 
@@ -353,13 +589,18 @@ async function main() {
     if (!targetIds.length) continue;
     seen.add(key);
     const entry = {
-      id: "u-" + Buffer.from(item.url + "|" + item.title).toString("base64url").slice(0, 16),
+      id: itemId("u", item.url, item.title),
       date: item.date,
       category: categoryFix(item),
       title: item.title,
       url: item.url,
       targetIds,
+      summary: "",
+      summaryKind: "fallback",
+      attachments: [],
+      publisher: publisherFor(item.url),
     };
+    entry.summary = fallbackSummary(entry, data);
     data.updates.push(entry);
     const schedule = scheduleFrom(entry, today);
     if (
@@ -370,6 +611,11 @@ async function main() {
     }
     added++;
   }
+
+  const enrichLimit = Number(process.env.ENRICH_LIMIT || 30);
+  const enriched = await enrichItems(
+    [...data.updates, ...data.schedules], data, enrichLimit);
+  if (enriched) console.log("Enriched summaries from " + enriched + " official pages.");
 
   data.updates.sort((a, b) =>
     a.date === b.date ? String(a.id).localeCompare(String(b.id)) : a.date < b.date ? 1 : -1
@@ -396,8 +642,17 @@ async function main() {
   );
 }
 
-main().catch((err) => {
-  // Never break the scheduled run or corrupt data on unexpected errors.
-  console.error("Updater error, data.json preserved: " + err.message);
-  process.exit(0);
+main().catch(async (err) => {
+  // Record the failure in meta (items preserved) and fail visibly so the
+  // scheduled workflow shows red instead of silently succeeding.
+  console.error("Updater error, items preserved: " + err.message);
+  try {
+    const data = JSON.parse(await readFile(dataPath, "utf8"));
+    data.meta = Object.assign({}, data.meta, {
+      lastAttemptAt: new Date().toISOString(),
+      lastError: err.message,
+    });
+    await writeFile(dataPath, JSON.stringify(data, null, 1) + "\n", "utf8");
+  } catch {}
+  process.exit(1);
 });
