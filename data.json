@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T21:50:10.484Z",
+ "updatedAt": "2026-12-27T05:44:41.546Z",
  "groups": [
   {
    "id": "20th-century",
@@ -885,6 +885,26 @@
   }
  ],
  "updates": [
+  {
+   "id": "u-f0791064eb0cbd05",
+   "date": "2026-12-27",
+   "category": "goods",
+   "title": "NEW 【新写真情報】Travis Japan 新写真（「Travis Japan Concert Tour 2027 Jewelry Basket」グッズオフショット）販売情報",
+   "url": "https://famikura-store.jp/s/j/diary/detail/6170",
+   "targetIds": [
+    "travis-japan"
+   ],
+   "summary": "Travis Japanのグッズ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "publisher": "ファミクラストア"
+  },
   {
    "id": "u-141aa272e1549fe0",
    "date": "2026-12-26",
@@ -6418,8 +6438,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2026-12-26T21:50:10.484Z",
-  "lastAttemptAt": "2026-12-26T21:50:10.484Z",
+  "lastFetchAt": "2026-12-27T05:44:41.546Z",
+  "lastAttemptAt": "2026-12-27T05:44:41.546Z",
   "sources": [
    {
     "name": "starto.jp news list",
