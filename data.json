@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T05:44:41.546Z",
+ "updatedAt": "2026-12-28T06:32:01.827Z",
  "groups": [
   {
    "id": "20th-century",
@@ -886,10 +886,24 @@
  ],
  "updates": [
   {
-   "id": "u-f0791064eb0cbd05",
+   "id": "u-e4cfa7ecd8d6ec86",
+   "date": "2026-12-28",
+   "category": "live",
+   "title": "TWiiNE Greeting Event「ViViD」公演決定！",
+   "url": "https://starto.jp/s/p/live/10643",
+   "targetIds": [
+    "twiine"
+   ],
+   "summary": "【TWiiNE】日程：2027.03.30-2027.03.31／公演スケジュール・会場・チケット情報を掲載しております。",
+   "summaryKind": "page",
+   "attachments": [],
+   "publisher": "STARTO公式"
+  },
+  {
+   "id": "u-3ed44e5fd2d9e824",
    "date": "2026-12-27",
    "category": "goods",
-   "title": "NEW 【新写真情報】Travis Japan 新写真（「Travis Japan Concert Tour 2027 Jewelry Basket」グッズオフショット）販売情報",
+   "title": "【新写真情報】Travis Japan 新写真（「Travis Japan Concert Tour 2027 Jewelry Basket」グッズオフショット）販売情報",
    "url": "https://famikura-store.jp/s/j/diary/detail/6170",
    "targetIds": [
     "travis-japan"
@@ -903,7 +917,8 @@
      "kind": "image"
     }
    ],
-   "publisher": "ファミクラストア"
+   "publisher": "ファミクラストア",
+   "legacyId": "u-f0791064eb0cbd05"
   },
   {
    "id": "u-141aa272e1549fe0",
@@ -6438,8 +6453,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2026-12-27T05:44:41.546Z",
-  "lastAttemptAt": "2026-12-27T05:44:41.546Z",
+  "lastFetchAt": "2026-12-28T06:32:01.827Z",
+  "lastAttemptAt": "2026-12-28T06:32:01.827Z",
   "sources": [
    {
     "name": "starto.jp news list",
