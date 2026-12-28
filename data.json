@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T06:32:01.827Z",
+ "updatedAt": "2026-12-28T22:28:08.833Z",
  "groups": [
   {
    "id": "20th-century",
@@ -2064,9 +2064,15 @@
    ],
    "legacyId": "u69",
    "publisher": "テレビ朝日",
-   "attachments": [],
-   "summary": "宮舘涼太の出演情報。「アンガー０～怒曜ワイド劇場～」について。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback"
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "http://www.tv-asahi.co.jp/anger-zero/OG.jpg",
+     "kind": "image"
+    }
+   ],
+   "summary": "2027年１月７日スタート！ 【毎週木曜】よる9:00～放送！ テレビ朝日 木曜ドラマ『アンガー0～怒曜ワイド劇場～』番組サイト。",
+   "summaryKind": "page"
   },
   {
    "id": "u-2e21ab7c92c00a35",
@@ -6453,8 +6459,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2026-12-28T06:32:01.827Z",
-  "lastAttemptAt": "2026-12-28T06:32:01.827Z",
+  "lastFetchAt": "2026-12-28T22:28:08.833Z",
+  "lastAttemptAt": "2026-12-28T22:28:08.833Z",
   "sources": [
    {
     "name": "starto.jp news list",
@@ -6469,7 +6475,7 @@
    {
     "name": "corporate.starto.jp",
     "ok": true,
-    "items": 4
+    "items": 6
    }
   ]
  },
