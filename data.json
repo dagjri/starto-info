@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T22:28:08.833Z",
+ "updatedAt": "2026-12-29T07:06:35.205Z",
  "groups": [
   {
    "id": "20th-century",
@@ -885,6 +885,20 @@
   }
  ],
  "updates": [
+  {
+   "id": "u-5704a98255679778",
+   "date": "2026-12-28",
+   "category": "live",
+   "title": "「SixTONES STock アフターコンテンツ」FAMILY CLUB onlineにて2027年1月21日(木)23:59まで公開！",
+   "url": "https://online.familyclub.jp/s/jno/page/fco_SixTONES_STock",
+   "targetIds": [
+    "sixtones"
+   ],
+   "summary": "「SixTONES STock」のアフターコンテンツの公開が決定しました。 | FAMILY CLUB online",
+   "summaryKind": "page",
+   "attachments": [],
+   "publisher": "FAMILY CLUB"
+  },
   {
    "id": "u-e4cfa7ecd8d6ec86",
    "date": "2026-12-28",
@@ -2817,6 +2831,20 @@
      "kind": "image"
     }
    ]
+  },
+  {
+   "id": "s-8bcf15ffaa0ebc28",
+   "date": "2027-01-21",
+   "kind": "live",
+   "title": "「SixTONES STock アフターコンテンツ」FAMILY CLUB onlineにて2027年1月21日(木)23:59まで公開！",
+   "url": "https://online.familyclub.jp/s/jno/page/fco_SixTONES_STock",
+   "targetIds": [
+    "sixtones"
+   ],
+   "summary": "「SixTONES STock」のアフターコンテンツの公開が決定しました。 | FAMILY CLUB online",
+   "summaryKind": "page",
+   "attachments": [],
+   "publisher": "FAMILY CLUB"
   },
   {
    "id": "s-614dc1b2932d26c5",
@@ -6459,8 +6487,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2026-12-28T22:28:08.833Z",
-  "lastAttemptAt": "2026-12-28T22:28:08.833Z",
+  "lastFetchAt": "2026-12-29T07:06:35.205Z",
+  "lastAttemptAt": "2026-12-29T07:06:35.205Z",
   "sources": [
    {
     "name": "starto.jp news list",
