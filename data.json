@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T07:06:35.205Z",
+ "updatedAt": "2026-12-29T19:57:57.556Z",
  "groups": [
   {
    "id": "20th-century",
@@ -886,6 +886,51 @@
  ],
  "updates": [
   {
+   "id": "u-36ec0af2f234d96e",
+   "date": "2026-12-29",
+   "category": "appearance",
+   "title": "渡辺翔太 MC「今夜は５人で占います」TBSにて2027年1月5日(火) 放送決定！",
+   "url": "https://www.tbs.co.jp/tv/20270105_CCF6.html",
+   "targetIds": [
+    "snow-man:渡辺翔太"
+   ],
+   "summary": "今夜は５人で占います指原莉乃×渡辺翔太MCAぇ佐野・柏木由紀が占いに大興奮。2027年1月5日（火）よる11時56分放送！",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "動画",
+     "url": "https://www.youtube.com/watch?v=gCHk4cpuDTQ",
+     "kind": "video"
+    },
+    {
+     "label": "動画",
+     "url": "https://www.youtube.com/watch?v=RG_2kfw_1Ug",
+     "kind": "video"
+    }
+   ],
+   "publisher": "TBS"
+  },
+  {
+   "id": "u-c6021404299ec1a0",
+   "date": "2026-12-29",
+   "category": "live",
+   "title": "Hey! Say! JUMP 「JUMP in Stadium H.S.J」公演決定！",
+   "url": "https://starto.jp/s/p/live/10647",
+   "targetIds": [
+    "hey-say-jump"
+   ],
+   "summary": "【Hey! Say! JUMP】日程：2027.05.22-2027.06.20／公演スケジュール・会場情報を掲載しております。",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://starto.jp/images/81/3f2/7f9c822011c3d901b7fc5a366def0.png",
+     "kind": "image"
+    }
+   ],
+   "publisher": "STARTO公式"
+  },
+  {
    "id": "u-5704a98255679778",
    "date": "2026-12-28",
    "category": "live",
@@ -922,8 +967,8 @@
    "targetIds": [
     "travis-japan"
    ],
-   "summary": "Travis Japanのグッズ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback",
+   "summary": "いつもファミクラストアをご利用いただき、誠にありがとうございます。 ただいまのお時間はサービスを一時停止しております。 恐れ入りますが、",
+   "summaryKind": "page",
    "attachments": [
     {
      "label": "画像",
@@ -2774,6 +2819,31 @@
      "kind": "image"
     }
    ]
+  },
+  {
+   "id": "s-c721eae2f0bc115e",
+   "date": "2027-01-05",
+   "kind": "appearance",
+   "title": "渡辺翔太 MC「今夜は５人で占います」TBSにて2027年1月5日(火) 放送決定！",
+   "url": "https://www.tbs.co.jp/tv/20270105_CCF6.html",
+   "targetIds": [
+    "snow-man:渡辺翔太"
+   ],
+   "summary": "今夜は５人で占います指原莉乃×渡辺翔太MCAぇ佐野・柏木由紀が占いに大興奮。2027年1月5日（火）よる11時56分放送！",
+   "summaryKind": "page",
+   "attachments": [
+    {
+     "label": "動画",
+     "url": "https://www.youtube.com/watch?v=gCHk4cpuDTQ",
+     "kind": "video"
+    },
+    {
+     "label": "動画",
+     "url": "https://www.youtube.com/watch?v=RG_2kfw_1Ug",
+     "kind": "video"
+    }
+   ],
+   "publisher": "TBS"
   },
   {
    "id": "s-efed16e970e093a0",
@@ -6487,8 +6557,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2026-12-29T07:06:35.205Z",
-  "lastAttemptAt": "2026-12-29T07:06:35.205Z",
+  "lastFetchAt": "2026-12-29T19:57:57.556Z",
+  "lastAttemptAt": "2026-12-29T19:57:57.556Z",
   "sources": [
    {
     "name": "starto.jp news list",
@@ -6497,8 +6567,9 @@
    },
    {
     "name": "famikura-store",
-    "ok": true,
-    "items": 10
+    "ok": false,
+    "items": 0,
+    "error": "zero items parsed (previously 10)"
    },
    {
     "name": "corporate.starto.jp",
