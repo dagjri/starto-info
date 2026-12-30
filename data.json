@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T19:57:57.556Z",
+ "updatedAt": "2026-12-30T06:26:27.533Z",
  "groups": [
   {
    "id": "20th-century",
@@ -885,6 +885,40 @@
   }
  ],
  "updates": [
+  {
+   "id": "u-0ac3ab36242f6281",
+   "date": "2026-12-30",
+   "category": "goods",
+   "title": "NEW 【新商品情報】Travis Japan ファミクラストアアンバサダーグッズ Colorful",
+   "url": "https://famikura-store.jp/s/j/diary/detail/6192",
+   "targetIds": [
+    "travis-japan"
+   ],
+   "summary": "Travis Japanのグッズ情報。詳細は公式ページで確認できます。",
+   "summaryKind": "fallback",
+   "attachments": [
+    {
+     "label": "画像",
+     "url": "https://famikura-store.jp/images/40/e15/be31169d8e807763bf6f550779028.png",
+     "kind": "image"
+    }
+   ],
+   "publisher": "ファミクラストア"
+  },
+  {
+   "id": "u-725eb9ebc7854909",
+   "date": "2026-12-30",
+   "category": "info",
+   "title": "堂本光一に関するご報告",
+   "url": "https://starto.jp/s/p/news/detail/101181?page=0&artist=",
+   "targetIds": [
+    "solo-koichi"
+   ],
+   "summary": "歳末の候、皆様にはますますご清祥のこととお慶び申し上げます。 平素は格別のご⾼配を賜り、厚く御礼申し上げます。 私事で誠に恐縮ではござ",
+   "summaryKind": "page",
+   "attachments": [],
+   "publisher": "STARTO公式"
+  },
   {
    "id": "u-36ec0af2f234d96e",
    "date": "2026-12-29",
@@ -6557,8 +6591,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2026-12-29T19:57:57.556Z",
-  "lastAttemptAt": "2026-12-29T19:57:57.556Z",
+  "lastFetchAt": "2026-12-30T06:26:27.533Z",
+  "lastAttemptAt": "2026-12-30T06:26:27.533Z",
   "sources": [
    {
     "name": "starto.jp news list",
@@ -6567,9 +6601,8 @@
    },
    {
     "name": "famikura-store",
-    "ok": false,
-    "items": 0,
-    "error": "zero items parsed (previously 10)"
+    "ok": true,
+    "items": 10
    },
    {
     "name": "corporate.starto.jp",
