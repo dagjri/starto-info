@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T23:31:35.441Z",
+ "updatedAt": "2026-12-31T19:50:33.167Z",
  "groups": [
   {
    "id": "20th-century",
@@ -908,8 +908,8 @@
    "targetIds": [
     "travis-japan"
    ],
-   "summary": "Travis Japanのグッズ情報。詳細は公式ページで確認できます。",
-   "summaryKind": "fallback",
+   "summary": "いつもファミクラストアをご利用いただき、誠にありがとうございます。 ただいまのお時間はサービスを一時停止しております。 恐れ入りますが、",
+   "summaryKind": "page",
    "attachments": [
     {
      "label": "画像",
@@ -6592,8 +6592,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2026-12-30T23:31:35.441Z",
-  "lastAttemptAt": "2026-12-30T23:31:35.441Z",
+  "lastFetchAt": "2026-12-31T19:50:33.167Z",
+  "lastAttemptAt": "2026-12-31T19:50:33.167Z",
   "sources": [
    {
     "name": "starto.jp news list",
@@ -6602,13 +6602,14 @@
    },
    {
     "name": "famikura-store",
-    "ok": true,
-    "items": 10
+    "ok": false,
+    "items": 0,
+    "error": "zero items parsed (previously 10)"
    },
    {
     "name": "corporate.starto.jp",
     "ok": true,
-    "items": 6
+    "items": 8
    }
   ]
  },
