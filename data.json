@@ -6592,8 +6592,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2027-01-01T06:54:37.322Z",
-  "lastAttemptAt": "2027-01-01T06:54:37.322Z",
+  "lastFetchAt": "2027-01-01T19:51:48.078Z",
+  "lastAttemptAt": "2027-01-01T19:51:48.078Z",
   "sources": [
    {
     "name": "starto.jp news list",
@@ -6602,8 +6602,9 @@
    },
    {
     "name": "famikura-store",
-    "ok": true,
-    "items": 10
+    "ok": false,
+    "items": 0,
+    "error": "zero items parsed (previously 10)"
    },
    {
     "name": "corporate.starto.jp",
