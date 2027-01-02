@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:50:33.167Z",
+ "updatedAt": "2027-01-02T06:13:43.144Z",
  "groups": [
   {
    "id": "20th-century",
@@ -885,6 +885,20 @@
   }
  ],
  "updates": [
+  {
+   "id": "u-b895018c88a30129",
+   "date": "2027-01-02",
+   "category": "info",
+   "title": "ジェシー（SixTONES）に関するお知らせ",
+   "url": "https://starto.jp/s/p/news/detail/101182?page=0&artist=",
+   "targetIds": [
+    "sixtones:ジェシー"
+   ],
+   "summary": "応援してくださる皆さまへ 私事ではございますが、このたび綾瀬はるかさんと結婚いたしましたことをご報告いたします。 いつも応援してくださ",
+   "summaryKind": "page",
+   "attachments": [],
+   "publisher": "STARTO公式"
+  },
   {
    "id": "u-725eb9ebc7854909",
    "date": "2026-12-30",
@@ -6592,8 +6606,8 @@
   }
  ],
  "meta": {
-  "lastFetchAt": "2027-01-01T19:51:48.078Z",
-  "lastAttemptAt": "2027-01-01T19:51:48.078Z",
+  "lastFetchAt": "2027-01-02T06:13:43.144Z",
+  "lastAttemptAt": "2027-01-02T06:13:43.144Z",
   "sources": [
    {
     "name": "starto.jp news list",
@@ -6602,9 +6616,8 @@
    },
    {
     "name": "famikura-store",
-    "ok": false,
-    "items": 0,
-    "error": "zero items parsed (previously 10)"
+    "ok": true,
+    "items": 10
    },
    {
     "name": "corporate.starto.jp",
